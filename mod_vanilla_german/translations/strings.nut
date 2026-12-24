@@ -460,7 +460,7 @@ local pairs = [
 	}
 	{
 		en = "Zweihander"
-		de = ""
+		de = "Zweihänder"
 	}
 	{
 		en = "Billman"
@@ -476,7 +476,7 @@ local pairs = [
 	}
 	{
 		en = "Sergeant"
-		de = ""
+		de = "Feldwebel"
 	}
 	{
 		en = "Knight"
@@ -4156,247 +4156,247 @@ local pairs = [
 	}
 	{
 		en = "Bullseye"
-		de = ""
+		de = "Ins Schwarze"
 	}
 	{
 		en = "Ballistics"
-		de = ""
+		de = "Ballistik"
 	}
 	{
 		en = "Berserk"
-		de = ""
+		de = "Berserker"
 	}
 	{
 		en = "Devastating Strikes"
-		de = ""
+		de = "Verheerende Treffer"
 	}
 	{
 		en = "Killing Frenzy"
-		de = ""
+		de = "Blutrausch"
 	}
 	{
 		en = "Shield Bash"
-		de = ""
+		de = "Schildstoß"
 	}
 	{
 		en = "Brawny"
-		de = ""
+		de = "Breitschultrig"
 	}
 	{
 		en = "Stalwart"
-		de = ""
+		de = "Standhaft"
 	}
 	{
 		en = "Taunt"
-		de = ""
+		de = "Verspotten"
 	}
 	{
 		en = "Steadfast"
-		de = ""
+		de = "Unermüdlich"
 	}
 	{
 		en = "Colossus"
-		de = ""
+		de = "Koloss"
 	}
 	{
 		en = "Shield Expert"
-		de = ""
+		de = "Schildexperte"
 	}
 	{
 		en = "Nine Lives"
-		de = ""
+		de = "Neun Leben"
 	}
 	{
 		en = "Battering Ram"
-		de = ""
+		de = "Rammbock"
 	}
 	{
 		en = "Battle Forged"
-		de = ""
+		de = "Schlachterprobt"
 	}
 	{
 		en = "Bags and Belts"
-		de = ""
+		de = "Taschen und Gürtel"
 	}
 	{
 		en = "Student"
-		de = ""
+		de = "Schüler"
 	}
 	{
 		en = "Pathfinder"
-		de = ""
+		de = "Pfadfinder"
 	}
 	{
 		en = "Fortified Mind"
-		de = ""
+		de = "Gestärkter Wille"
 	}
 	{
 		en = "Inspiring Presence"
-		de = ""
+		de = "Geborener Anführer"
 	}
 	{
 		en = "Quick Hands"
-		de = ""
+		de = "Flinke Hände"
 	}
 	{
 		en = "Crippling Strikes"
-		de = ""
+		de = "Verkrüppelnde Treffer"
 	}
 	{
 		en = "Duelist"
-		de = ""
+		de = "Duellant"
 	}
 	{
 		en = "Nimble"
-		de = ""
+		de = "Leichtfüßig"
 	}
 	{
 		en = "Dodge"
-		de = ""
+		de = "Ausweichen"
 	}
 	{
 		en = "Resilient"
-		de = ""
+		de = "Abgehärtet"
 	}
 	{
 		en = "Anticipation"
-		de = ""
+		de = "Vorahnung"
 	}
 	{
 		en = "Steel Brow"
-		de = ""
+		de = "Dickschädel"
 	}
 	{
 		en = "Executioner"
-		de = ""
+		de = "Henker"
 	}
 	{
 		en = "Weaponmaster"
-		de = ""
+		de = "Waffenkünstler"
 	}
 	{
 		en = "Fast Adaptation"
-		de = ""
+		de = "Schnelle Anpassung"
 	}
 	{
 		en = "Sundering Strikes"
-		de = ""
+		de = "Zerschmetternde Treffer"
 	}
 	{
 		en = "Battle Flow"
-		de = ""
+		de = "Kampfrhythmus"
 	}
 	{
 		en = "Head Hunter"
-		de = ""
+		de = "Kopfjäger"
 	}
 	{
 		en = "Rally the Troops"
-		de = ""
+		de = "Eint die Mannen"
 	}
 	{
 		en = "Fearsome"
-		de = ""
+		de = "Furchterregend"
 	}
 	{
 		en = "Indomitable"
-		de = ""
+		de = "Unbeugsam"
 	}
 	{
 		en = "Debilitate"
-		de = ""
+		de = "Entkräften"
 	}
 	{
 		en = "Footwork"
-		de = ""
+		de = "Beinarbeit"
 	}
 	{
 		en = "Rotation"
-		de = ""
+		de = "Rotation"
 	}
 	{
 		en = "Underdog"
-		de = ""
+		de = "Außenseiter"
 	}
 	{
 		en = "Recover"
-		de = ""
+		de = "Erholung"
 	}
 	{
 		en = "Gifted"
-		de = ""
+		de = "Naturtalent"
 	}
 	{
 		en = "Adrenaline"
-		de = ""
+		de = "Adrenalin"
 	}
 	{
 		en = "Backstabber"
-		de = ""
+		de = "Hinterhältig"
 	}
 	{
 		en = "Lone Wolf"
-		de = ""
+		de = "Einsamer Wolf"
 	}
 	{
 		en = "Reach Advantage"
-		de = ""
+		de = "Reichweitenvorteil"
 	}
 	{
 		en = "Overwhelm"
-		de = ""
+		de = "Überwältigen"
 	}
 	{
 		en = "Relentless"
-		de = ""
+		de = "Beständig"
 	}
 	{
 		en = "Bow Mastery"
-		de = ""
+		de = "Bogen-Meister"
 	}
 	{
 		en = "Crossbow & Firearms Mastery"
-		de = ""
+		de = "Armbrust- & Feuerwaffen-Meister"
 	}
 	{
 		en = "Throwing Mastery"
-		de = ""
+		de = "Wurfwaffen-Meister"
 	}
 	{
 		en = "Axe Mastery"
-		de = ""
+		de = "Axt-Meister"
 	}
 	{
 		en = "Cleaver Mastery"
-		de = ""
+		de = "Hackmesser-Meister"
 	}
 	{
 		en = "Dagger Mastery"
-		de = ""
+		de = "Dolch-Meister"
 	}
 	{
 		en = "Sword Mastery"
-		de = ""
+		de = "Schwert-Meister"
 	}
 	{
 		en = "Spear Mastery"
-		de = ""
+		de = "Speer-Meister"
 	}
 	{
 		en = "Polearm Mastery"
-		de = ""
+		de = "Stangenwaffen-Meister"
 	}
 	{
 		en = "Hammer Mastery"
-		de = ""
+		de = "Hammer-Meister"
 	}
 	{
 		en = "Mace Mastery"
-		de = ""
+		de = "Kolben-Meister"
 	}
 	{
 		en = "Flail Mastery"
-		de = ""
+		de = "Flegel-Meister"
 	}
 	{
 		// Relentless = "Don\'t slow down! At all times your Initiative is reduced only by [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the \'Wait\' command will no longer give you a penalty to Initiative in the next round.",
