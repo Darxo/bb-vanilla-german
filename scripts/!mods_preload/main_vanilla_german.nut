@@ -8,6 +8,7 @@
 		author = "Darxo",
 		lang = "de",
 	},
+	CheckDuplicates = true, // Set to false for releases
 }
 
 ::VanillaGerman.HooksMod <- ::Hooks.register(::VanillaGerman.ID, ::VanillaGerman.Version, ::VanillaGerman.Name);
@@ -32,6 +33,39 @@
 			function choose( _n ) { return _n == 1 ? 1 : 2; }
 		},
 	});
+
+	// Development only: Report English texts that have more than one German translation, because only one of them would be used
+	local originalAdd = ::Rosetta.add;
+	if (::VanillaGerman.CheckDuplicates)
+	{
+		local seen = {};
+		::Rosetta.add = function( _def, _cond, _pairs = null )
+		{
+			foreach (pair in (_pairs == null ? _cond : _pairs))
+			{
+				if (!("en" in pair)) continue;
+
+				if (!(pair.en in seen))
+				{
+					seen[pair.en] <- pair;
+					continue;
+				}
+
+				local other = seen[pair.en];
+				foreach (key in ["de", "n1", "n2"])
+				{
+					local a = key in other ? other[key] : null;
+					local b = key in pair ? pair[key] : null;
+					if (a != b)
+					{
+						::logWarning("German Vanilla: conflicting translations for '" + pair.en + "' (" + key + "): '" + a + "' / '" + b + "'");
+					}
+				}
+			}
+
+			return originalAdd.call(this, _def, _cond, _pairs);
+		}
+	}
 
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/translations"));
 	::Rosetta.add = originalAdd;
