@@ -11,7 +11,7 @@ local pairs = [
 		//  "U"
 		// ]) ? "an " : "a ";
 		en = "an "
-		de = ""
+		de = "ein"
 	}
 	{
 		// return this.isFirstCharacter(_object, [
@@ -22,7 +22,7 @@ local pairs = [
 		//  "U"
 		// ]) ? "an " : "a ";
 		en = "a "
-		de = ""
+		de = "ein"
 	}
 	{
 		// return this.isFirstCharacter(_object, [
@@ -33,7 +33,7 @@ local pairs = [
 		//  "U"
 		// ]) ? "An " : "A ";
 		en = "An "
-		de = ""
+		de = "Ein"
 	}
 	{
 		// return this.isFirstCharacter(_object, [
@@ -44,419 +44,455 @@ local pairs = [
 		//  "U"
 		// ]) ? "An " : "A ";
 		en = "A "
-		de = ""
+		de = "Ein"
 	}
 	{
 		en = "1st"
-		de = ""
+		de = "1."
 	}
 	{
 		en = "2nd"
-		de = ""
+		de = "2."
 	}
 	{
 		en = "3rd"
-		de = ""
+		de = "3."
 	}
 	{
 		en = "4th"
-		de = ""
+		de = "4."
 	}
 	{
 		en = "5th"
-		de = ""
+		de = "5."
 	}
 	{
 		en = "6th"
-		de = ""
+		de = "6."
 	}
 	{
 		en = "7th"
-		de = ""
+		de = "7."
 	}
 	{
 		en = "8th"
-		de = ""
+		de = "8."
 	}
 	{
 		en = "9th"
-		de = ""
+		de = "9."
 	}
 	{
 		en = "10th"
-		de = ""
+		de = "10."
 	}
 	{
 		en = "11th"
-		de = ""
+		de = "11."
 	}
 	{
 		en = "12th"
-		de = ""
+		de = "12."
 	}
 	{
 		en = "13th"
-		de = ""
+		de = "13."
 	}
 	{
 		en = "14th"
-		de = ""
+		de = "14."
 	}
 	{
 		en = "15th"
-		de = ""
+		de = "15."
 	}
 	{
 		en = "16th"
-		de = ""
+		de = "16."
 	}
 	{
 		en = "17th"
-		de = ""
+		de = "17."
 	}
 	{
 		en = "18th"
-		de = ""
+		de = "18."
 	}
 	{
 		en = "19th"
-		de = ""
+		de = "19."
 	}
 	{
 		en = "20th"
-		de = ""
+		de = "20."
 	}
 	{
 		en = "no"
-		de = ""
+		de = "kein"
 	}
 	{
 		en = "one"
-		de = ""
+		de = "ein"
 	}
 	{
 		en = "two"
-		de = ""
+		de = "zwei"
 	}
 	{
 		en = "three"
-		de = ""
+		de = "drei"
 	}
 	{
 		en = "four"
-		de = ""
+		de = "vier"
 	}
 	{
 		en = "five"
-		de = ""
+		de = "fünf"
 	}
 	{
 		en = "six"
-		de = ""
+		de = "sechs"
 	}
 	{
 		en = "seven"
-		de = ""
+		de = "sieben"
 	}
 	{
 		en = "eight"
-		de = ""
+		de = "acht"
 	}
 	{
 		en = "nine"
-		de = ""
+		de = "neun"
 	}
 	{
 		en = "ten"
-		de = ""
+		de = "zehn"
 	}
 	{
 		en = "eleven"
-		de = ""
+		de = "elf"
 	}
 	{
 		en = "twelve"
-		de = ""
+		de = "zwölf"
 	}
 	{
 		en = "thirteen"
-		de = ""
+		de = "dreizehn"
 	}
 	{
 		en = "fourteen"
-		de = ""
+		de = "vierzehn"
 	}
 	{
 		en = "fifteen"
-		de = ""
+		de = "fünfzehn"
 	}
 	{
 		en = "sixteen"
-		de = ""
+		de = "sechzehn"
 	}
 	{
 		en = "seventeen"
-		de = ""
+		de = "siebzehn"
 	}
 	{
 		en = "eighteen"
-		de = ""
+		de = "achtzehn"
 	}
 	{
 		en = "nineteen"
-		de = ""
+		de = "neunzehn"
 	}
 	{
 		en = "twenty"
-		de = ""
+		de = "zwanzig"
+	}
+	{
+		en = "twenty-one"
+		de = "einundzwanzig"
+	}
+	{
+		en = "twenty-two"
+		de = "zweiundzwanzig"
+	}
+	{
+		en = "twenty-three"
+		de = "dreiundzwanzig"
+	}
+	{
+		en = "twenty-four"
+		de = "vierundzwanzig"
+	}
+	{
+		en = "twenty-five"
+		de = "fünfundzwanzig"
+	}
+	{
+		en = "twenty-six"
+		de = "sechsundzwanzig"
+	}
+	{
+		en = "twenty-seven"
+		de = "siebenundzwanzig"
+	}
+	{
+		en = "twenty-eight"
+		de = "achtundzwanzig"
+	}
+	{
+		en = "twenty-nine"
+		de = "neunundzwanzig"
 	}
 	{
 		en = "thirty"
-		de = ""
+		de = "dreißig"
 	}
 	{
 		en = "No"
-		de = ""
+		de = "Kein"
 	}
 	{
 		en = "One"
-		de = ""
+		de = "Ein"
 	}
 	{
 		en = "Two"
-		de = ""
+		de = "Zwei"
 	}
 	{
 		en = "Three"
-		de = ""
+		de = "Drei"
 	}
 	{
 		en = "Four"
-		de = ""
+		de = "Vier"
 	}
 	{
 		en = "Five"
-		de = ""
+		de = "Fünf"
 	}
 	{
 		en = "Six"
-		de = ""
+		de = "Sechs"
 	}
 	{
 		en = "Seven"
-		de = ""
+		de = "Sieben"
 	}
 	{
 		en = "Eight"
-		de = ""
+		de = "Acht"
 	}
 	{
 		en = "Nine"
-		de = ""
+		de = "Neun"
 	}
 	{
 		en = "Ten"
-		de = ""
+		de = "Zehn"
 	}
 	{
 		en = "Eleven"
-		de = ""
+		de = "Elf"
 	}
 	{
 		en = "Twelve"
-		de = ""
+		de = "Zwölf"
 	}
 	{
 		en = "Thirteen"
-		de = ""
+		de = "Dreizehn"
 	}
 	{
 		en = "Fourteen"
-		de = ""
+		de = "Vierzehn"
 	}
 	{
 		en = "Fifteen"
-		de = ""
+		de = "Fünfzehn"
 	}
 	{
 		en = "Sixteen"
-		de = ""
+		de = "Sechzehn"
 	}
 	{
 		en = "Seventeen"
-		de = ""
+		de = "Siebzehn"
 	}
 	{
 		en = "Eighteen"
-		de = ""
+		de = "Achtzehn"
 	}
 	{
 		en = "Nineteen"
-		de = ""
+		de = "Neunzehn"
 	}
 	{
 		en = "Twenty"
-		de = ""
+		de = "Zwanzig"
 	}
 	{
 		en = "Twenty-one"
-		de = ""
+		de = "Einundzwanzig"
 	}
 	{
 		en = "Twenty-two"
-		de = ""
+		de = "Zweiundzwanzig"
 	}
 	{
 		en = "Twenty-three"
-		de = ""
+		de = "Dreiundzwanzig"
 	}
 	{
 		en = "Twenty-four"
-		de = ""
+		de = "Vierundzwanzig"
 	}
 	{
 		en = "Twenty-five"
-		de = ""
+		de = "Fünfundzwanzig"
 	}
 	{
 		en = "Twenty-six"
-		de = ""
+		de = "Sechsundzwanzig"
 	}
 	{
 		en = "Twenty-seven"
-		de = ""
+		de = "Siebenundzwanzig"
 	}
 	{
 		en = "Twenty-eight"
-		de = ""
+		de = "Achtundzwanzig"
 	}
 	{
 		en = "Twenty-nine"
-		de = ""
+		de = "Neunundzwanzig"
 	}
 	{
 		en = "Thirty"
-		de = ""
+		de = "Dreißig"
 	}
 	{
 		en = "Beginner"
-		de = ""
+		de = "Anfänger"
 	}
 	{
 		en = "Veteran"
-		de = ""
+		de = "Veteran"
 	}
 	{
 		en = "Expert"
-		de = ""
+		de = "Experte"
 	}
 	{
 		en = "Necromancer"
-		de = ""
+		de = "Nekromant"
 	}
 	{
 		en = "Wiederganger"
-		de = ""
+		de = "Wiedergänger"
 	}
 	{
 		en = "Armored Wiederganger"
-		de = ""
+		de = "Gepanzerter Wiedergänger"
 	}
 	{
 		en = "Fallen Hero"
-		de = ""
+		de = "Gefallener Held"
 	}
 	{
 		en = "Rachegeist"
-		de = ""
+		de = "Rachegeist"
 	}
 	{
 		en = "Ancient Auxiliary"
-		de = ""
+		de = "Antiker Hilfssoldat"
 	}
 	{
 		en = "Ancient Legionary"
-		de = ""
+		de = "Antiker Legionär"
 	}
 	{
 		en = "Ancient Honor Guard"
-		de = ""
+		de = "Antiker Ehrengardist"
 	}
 	{
 		en = "Ancient Priest"
-		de = ""
+		de = "Antiker Priester"
 	}
 	{
 		en = "The Conqueror"
-		de = ""
+		de = "Der Eroberer"
 	}
 	{
 		en = "Necrosavant"
-		de = ""
+		de = "Nekrosavant"
 	}
 	{
 		en = "Geist"
-		de = ""
+		de = "Geist"
 	}
 	{
 		en = "Nachzehrer"
-		de = ""
+		de = "Nachzehrer"
 	}
 	{
 		en = "Orc Young"
-		de = ""
+		de = "Ork Junge"
 	}
 	{
 		en = "Orc Berserker"
-		de = ""
+		de = "Ork Berserker"
 	}
 	{
 		en = "Orc Warrior"
-		de = ""
+		de = "Ork Krieger"
 	}
 	{
 		en = "Orc Warlord"
-		de = ""
+		de = "Ork Kriegsherr"
 	}
 	{
 		en = "Militia"
-		de = ""
+		de = "Milizionär"
 	}
 	{
 		en = "Militia Marksman"
-		de = ""
+		de = "Miliz Schütze"
 	}
 	{
 		en = "Militia Veteran"
-		de = ""
+		de = "Miliz Veteran"
 	}
 	{
 		en = "Militia Captain"
-		de = ""
+		de = "Miliz Hauptmann"
 	}
 	{
 		en = "Bounty Hunter"
-		de = ""
+		de = "Kopfgeldjäger"
 	}
 	{
 		en = "Peasant"
-		de = ""
+		de = "Bauer"
 	}
 	{
 		en = "Caravan Hand"
-		de = ""
+		de = "Karawanen Helfer"
 	}
 	{
 		en = "Caravan Guard"
-		de = ""
+		de = "Karawanen Wache"
 	}
 	{
 		en = "Caravan Cart"
-		de = ""
+		de = "Karawanen Wagen"
 	}
 	{
 		en = "Footman"
-		de = ""
+		de = "Fußsoldat"
 	}
 	{
 		en = "Zweihander"
@@ -464,15 +500,15 @@ local pairs = [
 	}
 	{
 		en = "Billman"
-		de = ""
+		de = "Hippenträger"
 	}
 	{
 		en = "Arbalester"
-		de = ""
+		de = "Armbrustschütze"
 	}
 	{
 		en = "Standard Bearer"
-		de = ""
+		de = "Bannerträger"
 	}
 	{
 		en = "Sergeant"
@@ -480,1935 +516,1951 @@ local pairs = [
 	}
 	{
 		en = "Knight"
-		de = ""
+		de = "Ritter"
 	}
 	{
 		en = "Donkey"
-		de = ""
+		de = "Esel"
 	}
 	{
 		en = "Brigand Thug"
-		de = ""
+		de = "Banditen Schläger"
 	}
 	{
 		en = "Brigand Poacher"
-		de = ""
+		de = "Banditen Wilderer"
 	}
 	{
 		en = "Brigand Marksman"
-		de = ""
+		de = "Banditen Schütze"
 	}
 	{
 		en = "Brigand Raider"
-		de = ""
+		de = "Banditen Plünderer"
 	}
 	{
 		en = "Brigand Leader"
-		de = ""
+		de = "Banditen Anführer"
 	}
 	{
 		en = "Goblin Ambusher"
-		de = ""
+		de = "Goblin Lauerer"
 	}
 	{
 		en = "Goblin Skirmisher"
-		de = ""
+		de = "Goblin Plänkler"
 	}
 	{
 		en = "Goblin Overseer"
-		de = ""
+		de = "Goblin Aufseher"
 	}
 	{
 		en = "Goblin Shaman"
-		de = ""
+		de = "Goblin Schamane"
 	}
 	{
 		en = "Goblin Wolfrider"
-		de = ""
+		de = "Goblin Wolfreiter"
 	}
 	{
 		en = "Wolf"
-		de = ""
+		de = "Wolf"
 	}
 	{
 		en = "Wardog"
-		de = ""
+		de = "Kriegshund"
 	}
 	{
 		en = "Armored Wardog"
-		de = ""
+		de = "Gepanzerter Kriegshund"
 	}
 	{
 		en = "Mercenary"
-		de = ""
+		de = "Söldner"
 	}
 	{
 		en = "Swordmaster"
-		de = ""
+		de = "Schwertmeister"
 	}
 	{
 		en = "Hedge Knight"
-		de = ""
+		de = "Heckenritter"
 	}
 	{
 		en = "Master Archer"
-		de = ""
+		de = "Meisterschütze"
 	}
 	{
 		en = "Greenskin Catapult"
-		de = ""
+		de = "Grünhaut Katapult"
 	}
 	{
 		en = "Cultist"
-		de = ""
+		de = "Kultist"
 	}
 	{
 		en = "Direwolf"
-		de = ""
+		de = "Düsterwolf"
 	}
 	{
 		en = "Lindwurm"
-		de = ""
+		de = "Lindwurm"
 	}
 	{
 		en = "Unhold"
-		de = ""
+		de = "Unhold"
 	}
 	{
 		en = "Webknecht"
-		de = ""
+		de = "Webknecht"
 	}
 	{
 		en = "Webknecht Eggs"
-		de = ""
+		de = "Webknecht Eier"
 	}
 	{
 		en = "Alp"
-		de = ""
+		de = "Alp"
 	}
 	{
 		en = "Hexe"
-		de = ""
+		de = "Hexe"
 	}
 	{
 		en = "Schrat"
-		de = ""
+		de = "Schrat"
 	}
 	{
 		en = "Sapling"
-		de = ""
+		de = "Setzling"
 	}
 	{
 		en = "Wildman"
-		de = ""
+		de = "Wildmann"
 	}
 	{
 		en = "Kraken"
-		de = ""
+		de = "Kraken"
 	}
 	{
 		en = "Irrlicht"
-		de = ""
+		de = "Irrlicht"
 	}
 	{
 		en = "Fallen Betrayer"
-		de = ""
+		de = "Gefallener Verräter"
 	}
 	{
 		en = "Nightmare"
-		de = ""
+		de = "Albtraum"
 	}
 	{
 		en = "Barbarian Thrall"
-		de = ""
+		de = "Barbaren Knecht"
 	}
 	{
 		en = "Barbarian Reaver"
-		de = ""
+		de = "Barbaren Krieger"
 	}
 	{
 		en = "Barbarian Chosen"
-		de = ""
+		de = "Barbaren Auserwählter"
 	}
 	{
 		en = "Barbarian Drummer"
-		de = ""
+		de = "Barbaren Trommler"
 	}
 	{
 		en = "Barbarian Beastmaster"
-		de = ""
+		de = "Barbaren Bestienmeister"
 	}
 	{
 		en = "Armored Unhold"
-		de = ""
+		de = "Gepanzerter Unhold"
 	}
 	{
 		en = "Barbarian King"
-		de = ""
+		de = "Barbaren König"
 	}
 	{
 		en = "Warhound"
-		de = ""
+		de = "Schlachthund"
 	}
 	{
 		en = "The Ijirok"
-		de = ""
+		de = "Der Ijirok"
 	}
 	{
 		en = "Barbarian Madman"
-		de = ""
+		de = "Barbaren Wahnsinniger"
 	}
 	{
 		en = "Serpent"
-		de = ""
+		de = "Schlange"
 	}
 	{
 		en = "Ifrit"
-		de = ""
+		de = "Ifrit"
 	}
 	{
 		en = "Hyena"
-		de = ""
+		de = "Hyäne"
 	}
 	{
 		en = "Conscript"
-		de = ""
+		de = "Zwangsrekrut"
 	}
 	{
 		en = "Gunner"
-		de = ""
+		de = "Büchsenschütze"
 	}
 	{
 		en = "Officer"
-		de = ""
+		de = "Offizier"
 	}
 	{
 		en = "Engineer"
-		de = ""
+		de = "Ingenieur"
 	}
 	{
 		en = "Assassin"
-		de = ""
+		de = "Assassine"
 	}
 	{
 		en = "Indebted"
-		de = ""
+		de = "Schuldsklave"
 	}
 	{
 		en = "Gladiator"
-		de = ""
+		de = "Gladiator"
 	}
 	{
 		en = "Mortar"
-		de = ""
+		de = "Mörser"
 	}
 	{
 		en = "Nomad Cutthroat"
-		de = ""
+		de = "Nomaden Halsabschneider"
 	}
 	{
 		en = "Nomad Outlaw"
-		de = ""
+		de = "Nomaden Gesetzloser"
 	}
 	{
 		en = "Nomad Slinger"
-		de = ""
+		de = "Nomaden Schleuderer"
 	}
 	{
 		en = "Nomad Archer"
-		de = ""
+		de = "Nomaden Bogenschütze"
 	}
 	{
 		en = "Nomad Leader"
-		de = ""
+		de = "Nomaden Anführer"
 	}
 	{
 		en = "Desert Stalker"
-		de = ""
+		de = "Wüstenjäger"
 	}
 	{
 		en = "Nomad Executioner"
-		de = ""
+		de = "Nomaden Henker"
 	}
 	{
 		en = "Blade Dancer"
-		de = ""
+		de = "Klingentänzer"
 	}
 	{
 		en = "Citizen"
-		de = ""
+		de = "Bürger"
 	}
 	{
 		en = "The Lorekeeper"
-		de = ""
+		de = "Der Wissenshüter"
 	}
 	{
 		en = "Lorekeeper's Apparition"
-		de = ""
+		de = "Erscheinung des Wissenshüters"
 	}
 	{
 		en = "Phylactery"
-		de = ""
+		de = "Phylakterium"
 	}
 	{
 		en = "Lost Treasure Hunter"
-		de = ""
+		de = "Verschollener Schatzsucher"
 	}
 	{
 		en = "Screaming Skull"
-		de = ""
+		de = "Schreiender Schädel"
 	}
 	{
 		en = "Oathbringer"
-		de = ""
+		de = "Eidbringer"
 	}
 	{
 		en = "Flesh Golem"
-		de = ""
+		de = "Fleischgolem"
 	}
 	{
 		en = "Greater Flesh Golem"
-		de = ""
+		de = "Großer Fleischgolem"
 	}
 	{
 		en = "Fault Finder"
-		de = ""
+		de = "Makelsucher"
 	}
 	{
 		en = "The Grand Diviner"
-		de = ""
+		de = "Der Große Seher"
 	}
 	{
 		en = "Flesh Cradle"
-		de = ""
+		de = "Fleischwiege"
 	}
 	{
 		en = "Brigand Marauder"
-		de = ""
+		de = "Banditen Marodeur"
 	}
 	{
 		en = "Man-at-Arms"
-		de = ""
+		de = "Gewappneter"
 	}
 	{
 		en = "Necromancers"
-		de = ""
+		de = "Nekromanten"
 	}
 	{
 		en = "Wiedergangers"
-		de = ""
+		de = "Wiedergänger"
 	}
 	{
 		en = "Armored Wiedergangers"
-		de = ""
+		de = "Gepanzerte Wiedergänger"
 	}
 	{
 		en = "Fallen Heroes"
-		de = ""
+		de = "Gefallene Helden"
 	}
 	{
 		en = "Rachegeists"
-		de = ""
+		de = "Rachegeister"
 	}
 	{
 		en = "Ancient Auxiliaries"
-		de = ""
+		de = "Antike Hilfssoldaten"
 	}
 	{
 		en = "Ancient Legionaries"
-		de = ""
+		de = "Antike Legionäre"
 	}
 	{
 		en = "Ancient Honor Guards"
-		de = ""
+		de = "Antike Ehrengardisten"
 	}
 	{
 		en = "Ancient Priests"
-		de = ""
+		de = "Antike Priester"
 	}
 	{
 		en = "Necrosavants"
-		de = ""
+		de = "Nekrosavants"
 	}
 	{
 		en = "Geists"
-		de = ""
+		de = "Geister"
 	}
 	{
 		en = "Nachzehrers"
-		de = ""
+		de = "Nachzehrer"
 	}
 	{
 		en = "Orc Berserkers"
-		de = ""
+		de = "Ork Berserker"
 	}
 	{
 		en = "Orc Warriors"
-		de = ""
+		de = "Ork Krieger"
 	}
 	{
 		en = "Orc Warlords"
-		de = ""
+		de = "Ork Kriegsherren"
 	}
 	{
 		en = "Militia Marksmen"
-		de = ""
+		de = "Miliz Schützen"
 	}
 	{
 		en = "Militia Veterans"
-		de = ""
+		de = "Miliz Veteranen"
 	}
 	{
 		en = "Militia Captains"
-		de = ""
+		de = "Miliz Hauptmänner"
 	}
 	{
 		en = "Bounty Hunters"
-		de = ""
+		de = "Kopfgeldjäger"
 	}
 	{
 		en = "Peasants"
-		de = ""
+		de = "Bauern"
 	}
 	{
 		en = "Caravan Hands"
-		de = ""
+		de = "Karawanen Helfer"
 	}
 	{
 		en = "Caravan Guards"
-		de = ""
+		de = "Karawanen Wachen"
 	}
 	{
 		en = "Caravan Carts"
-		de = ""
+		de = "Karawanen Wagen"
 	}
 	{
 		en = "Footmen"
-		de = ""
+		de = "Fußsoldaten"
 	}
 	{
 		en = "Zweihanders"
-		de = ""
+		de = "Zweihänder"
 	}
 	{
 		en = "Billmen"
-		de = ""
+		de = "Hippenträger"
 	}
 	{
 		en = "Arbalesters"
-		de = ""
+		de = "Armbrustschützen"
 	}
 	{
 		en = "Standard Bearers"
-		de = ""
+		de = "Bannerträger"
 	}
 	{
 		en = "Sergeants"
-		de = ""
+		de = "Feldwebel"
 	}
 	{
 		en = "Knights"
-		de = ""
+		de = "Ritter"
 	}
 	{
 		en = "Donkeys"
-		de = ""
+		de = "Esel"
 	}
 	{
 		en = "Brigand Thugs"
-		de = ""
+		de = "Banditen Schläger"
 	}
 	{
 		en = "Brigand Poachers"
-		de = ""
+		de = "Banditen Wilderer"
 	}
 	{
 		en = "Brigand Marksmen"
-		de = ""
+		de = "Banditen Schützen"
 	}
 	{
 		en = "Brigand Raiders"
-		de = ""
+		de = "Banditen Plünderer"
 	}
 	{
 		en = "Brigand Leaders"
-		de = ""
+		de = "Banditen Anführer"
 	}
 	{
 		en = "Goblin Ambushers"
-		de = ""
+		de = "Goblin Lauerer"
 	}
 	{
 		en = "Goblin Skirmishers"
-		de = ""
+		de = "Goblin Plänkler"
 	}
 	{
 		en = "Goblin Overseers"
-		de = ""
+		de = "Goblin Aufseher"
 	}
 	{
 		en = "Goblin Shamans"
-		de = ""
+		de = "Goblin Schamanen"
 	}
 	{
 		en = "Goblin Wolfriders"
-		de = ""
+		de = "Goblin Wolfreiter"
 	}
 	{
 		en = "Wolves"
-		de = ""
+		de = "Wölfe"
 	}
 	{
 		en = "Wardogs"
-		de = ""
+		de = "Kriegshunde"
 	}
 	{
 		en = "Armored Wardogs"
-		de = ""
+		de = "Gepanzerte Kriegshunde"
 	}
 	{
 		en = "Mercenaries"
-		de = ""
+		de = "Söldner"
 	}
 	{
 		en = "Swordmasters"
-		de = ""
+		de = "Schwertmeister"
 	}
 	{
 		en = "Hedge Knights"
-		de = ""
+		de = "Heckenritter"
 	}
 	{
 		en = "Master Archers"
-		de = ""
+		de = "Meisterschützen"
 	}
 	{
 		en = "Greenskin Catapults"
-		de = ""
+		de = "Grünhaut Katapulte"
 	}
 	{
 		en = "Cultists"
-		de = ""
+		de = "Kultisten"
 	}
 	{
 		en = "Direwolves"
-		de = ""
+		de = "Düsterwölfe"
 	}
 	{
 		en = "Lindwurms"
-		de = ""
+		de = "Lindwürmer"
 	}
 	{
 		en = "Unholds"
-		de = ""
+		de = "Unholde"
 	}
 	{
 		en = "Webknechts"
-		de = ""
+		de = "Webknechte"
 	}
 	{
 		en = "Alps"
-		de = ""
+		de = "Alps"
 	}
 	{
 		en = "Hexen"
-		de = ""
+		de = "Hexen"
 	}
 	{
 		en = "Schrats"
-		de = ""
+		de = "Schrats"
 	}
 	{
 		en = "Saplings"
-		de = ""
+		de = "Setzlinge"
 	}
 	{
 		en = "Wildmen"
-		de = ""
+		de = "Wildmänner"
 	}
 	{
 		en = "Fallen Betrayers"
-		de = ""
+		de = "Gefallene Verräter"
 	}
 	{
 		en = "Nightmares"
-		de = ""
+		de = "Albträume"
 	}
 	{
 		en = "Barbarian Thralls"
-		de = ""
+		de = "Barbaren Knechte"
 	}
 	{
 		en = "Barbarian Reavers"
-		de = ""
+		de = "Barbaren Krieger"
 	}
 	{
 		en = "Barbarian Drummers"
-		de = ""
+		de = "Barbaren Trommler"
 	}
 	{
 		en = "Barbarian Beastmasters"
-		de = ""
+		de = "Barbaren Bestienmeister"
 	}
 	{
 		en = "Armored Unholds"
-		de = ""
+		de = "Gepanzerte Unholde"
 	}
 	{
 		en = "Barbarian Kings"
-		de = ""
+		de = "Barbaren Könige"
 	}
 	{
 		en = "Warhounds"
-		de = ""
+		de = "Schlachthunde"
 	}
 	{
 		en = "Beasts of Winter"
-		de = ""
+		de = "Bestien des Winters"
 	}
 	{
 		en = "Barbarian Madmen"
-		de = ""
+		de = "Barbaren Wahnsinnige"
 	}
 	{
 		en = "Serpents"
-		de = ""
+		de = "Schlangen"
 	}
 	{
 		en = "Ifrits"
-		de = ""
+		de = "Ifrits"
 	}
 	{
 		en = "Hyenas"
-		de = ""
+		de = "Hyänen"
 	}
 	{
 		en = "Conscripts"
-		de = ""
+		de = "Zwangsrekruten"
 	}
 	{
 		en = "Gunners"
-		de = ""
+		de = "Büchsenschützen"
 	}
 	{
 		en = "Officers"
-		de = ""
+		de = "Offiziere"
 	}
 	{
 		en = "Engineers"
-		de = ""
+		de = "Ingenieure"
 	}
 	{
 		en = "Assassins"
-		de = ""
+		de = "Assassinen"
 	}
 	{
 		en = "Gladiators"
-		de = ""
+		de = "Gladiatoren"
 	}
 	{
 		en = "Mortars"
-		de = ""
+		de = "Mörser"
 	}
 	{
 		en = "Nomad Cutthroats"
-		de = ""
+		de = "Nomaden Halsabschneider"
 	}
 	{
 		en = "Nomad Outlaws"
-		de = ""
+		de = "Nomaden Gesetzlose"
 	}
 	{
 		en = "Nomad Slingers"
-		de = ""
+		de = "Nomaden Schleuderer"
 	}
 	{
 		en = "Nomad Archers"
-		de = ""
+		de = "Nomaden Bogenschützen"
 	}
 	{
 		en = "Nomad Leaders"
-		de = ""
+		de = "Nomaden Anführer"
 	}
 	{
 		en = "Desert Stalkers"
-		de = ""
+		de = "Wüstenjäger"
 	}
 	{
 		en = "Nomad Executioners"
-		de = ""
+		de = "Nomaden Henker"
 	}
 	{
 		en = "Blade Dancers"
-		de = ""
+		de = "Klingentänzer"
 	}
 	{
 		en = "Citizens"
-		de = ""
+		de = "Bürger"
 	}
 	{
 		en = "Phylacteries"
-		de = ""
+		de = "Phylakterien"
 	}
 	{
 		en = "Lost Treasure Hunters"
-		de = ""
+		de = "Verschollene Schatzsucher"
 	}
 	{
 		en = "Screaming Skulls"
-		de = ""
+		de = "Schreiende Schädel"
 	}
 	{
 		en = "Oathbringers"
-		de = ""
+		de = "Eidbringer"
 	}
 	{
 		en = "Flesh Golems"
-		de = ""
+		de = "Fleischgolems"
 	}
 	{
 		en = "Greater Flesh Golems"
-		de = ""
+		de = "Große Fleischgolems"
 	}
 	{
 		en = "Fault Finders"
-		de = ""
+		de = "Makelsucher"
 	}
 	{
 		en = "Flesh Cradles"
-		de = ""
+		de = "Fleischwiegen"
 	}
 	{
 		en = "Brigand Marauders"
-		de = ""
+		de = "Banditen Marodeure"
 	}
 	{
 		en = "Men-at-Arms"
-		de = ""
+		de = "Gewappnete"
 	}
 	{
 		en = "Boulder"
-		de = ""
+		de = "Felsbrocken"
 	}
 	{
 		en = "Ruin"
-		de = ""
+		de = "Ruine"
 	}
 	{
 		en = "Shrubbery"
-		de = ""
+		de = "Buschwerk"
 	}
 	{
 		en = "Tree"
-		de = ""
+		de = "Baum"
 	}
 	{
 		en = "Brush"
-		de = ""
+		de = "Gestrüpp"
 	}
 	{
 		en = "Old Cartwheel"
-		de = ""
+		de = "Altes Wagenrad"
 	}
 	{
 		en = "Ruined Pillar"
-		de = ""
+		de = "Zerfallene Säule"
 	}
 	{
 		en = "Plant"
-		de = ""
+		de = "Pflanze"
 	}
 	{
 		en = "A large stone boulder. Blocks movement and line of sight."
-		de = ""
+		de = "Ein großer Felsbrocken. Versperrt den Weg und die Sicht."
 	}
 	{
 		en = "Ruins from an age long past."
-		de = ""
+		de = "Ruinen aus längst vergangener Zeit."
 	}
 	{
 		en = "Very dense shrubbery that blocks movement and line of sight."
-		de = ""
+		de = "Sehr dichtes Buschwerk, das den Weg und die Sicht versperrt."
 	}
 	{
 		en = "A large tree with a massive trunk."
-		de = ""
+		de = "Ein großer Baum mit mächtigem Stamm."
 	}
 	{
 		en = "This tree is rotten and long dead."
-		de = ""
+		de = "Dieser Baum ist morsch und längst abgestorben."
 	}
 	{
 		en = "A treetrunk half covered in foul water."
-		de = ""
+		de = "Ein Baumstamm, der halb in fauligem Wasser liegt."
 	}
 	{
 		en = "The old and broken wheel of an oxcart."
-		de = ""
+		de = "Das alte, zerbrochene Rad eines Ochsenkarrens."
 	}
 	{
 		en = "TODO"
-		de = ""
+		de = "TODO"
 	}
 	{
 		en = "A cart full of trading goods."
-		de = ""
+		de = "Ein Wagen voller Handelswaren."
 	}
 	{
 		en = "A donkey used for pulling heavy carts."
-		de = ""
+		de = "Ein Esel, der schwere Wagen zieht."
 	}
 	{
 		en = "An exotic plant that blocks movement and line of sight."
-		de = ""
+		de = "Eine exotische Pflanze, die den Weg und die Sicht versperrt."
 	}
 	{
 		en = "Northern soldiers"
-		de = ""
+		de = "Soldaten aus dem Norden"
 	}
 	{
 		en = "Gilded soldiers"
-		de = ""
+		de = "Soldaten des Vergolders"
 	}
 	{
 		en = "A caravan"
-		de = ""
+		de = "Eine Karawane"
 	}
 	{
 		en = "Refugees"
-		de = ""
+		de = "Flüchtlinge"
 	}
 	{
 		en = "Brigands"
-		de = ""
+		de = "Banditen"
 	}
 	{
 		en = "Undead"
-		de = ""
+		de = "Untote"
 	}
 	{
 		en = "Orcs"
-		de = ""
+		de = "Orks"
 	}
 	{
 		en = "Goblins"
-		de = ""
+		de = "Goblins"
 	}
 	{
 		en = "Barbarians"
-		de = ""
+		de = "Barbaren"
 	}
 	{
 		en = "Nomads"
-		de = ""
+		de = "Nomaden"
 	}
 	{
 		en = "A Kraken"
-		de = ""
+		de = "Ein Kraken"
 	}
 	{
 		en = "Summer Daze"
-		de = ""
+		de = "Sommerrausch"
 	}
 	{
 		en = "Merry Mist"
-		de = ""
+		de = "Heiterer Nebel"
 	}
 	{
 		en = "Howl of the Sea"
-		de = ""
+		de = "Heulen der See"
 	}
 	{
 		en = "Coral Secret"
-		de = ""
+		de = "Korallengeheimnis"
 	}
 	{
 		en = "Sandy Bay"
-		de = ""
+		de = "Sandbucht"
 	}
 	{
 		en = "Lady of the Sea"
-		de = ""
+		de = "Herrin der See"
 	}
 	{
 		en = "Solitaire"
-		de = ""
+		de = "Solitär"
 	}
 	{
 		en = "Brunhild"
-		de = ""
+		de = "Brunhild"
 	}
 	{
 		en = "Mathilda"
-		de = ""
+		de = "Mathilda"
 	}
 	{
 		en = "Comet"
-		de = ""
+		de = "Komet"
 	}
 	{
 		en = "Tetrarch"
-		de = ""
+		de = "Tetrarch"
 	}
 	{
 		en = "Lofjord"
-		de = ""
+		de = "Lofjord"
 	}
 	{
 		en = "Autumn Wind"
-		de = ""
+		de = "Herbstwind"
 	}
 	{
 		en = "Poundmaker"
-		de = ""
+		de = "Goldmacher"
 	}
 	{
 		en = "Brakel"
-		de = ""
+		de = "Brakel"
 	}
 	{
 		en = "Seven Stars"
-		de = ""
+		de = "Siebengestirn"
 	}
 	{
 		en = "Dark Omen"
-		de = ""
+		de = "Dunkles Omen"
 	}
 	{
 		en = "Concord"
-		de = ""
+		de = "Eintracht"
 	}
 	{
 		en = "Albatros"
-		de = ""
+		de = "Albatros"
 	}
 	{
 		en = "Golden Horse"
-		de = ""
+		de = "Goldenes Pferd"
 	}
 	{
 		en = "Sea Nymph"
-		de = ""
+		de = "Seenymphe"
 	}
 	{
 		en = "Twisted Fate"
-		de = ""
+		de = "Verworrenes Schicksal"
 	}
 	{
 		en = "King's Bounty"
-		de = ""
+		de = "Gunst des Königs"
 	}
 	{
 		en = "Bald Monk"
-		de = ""
+		de = "Kahler Mönch"
 	}
 	{
 		en = "Golden Sun"
-		de = ""
+		de = "Goldene Sonne"
 	}
 	{
 		en = "Vanity"
-		de = ""
+		de = "Eitelkeit"
 	}
 	{
 		en = "Brazen"
-		de = ""
+		de = "Dreistigkeit"
 	}
 	{
 		en = "Tiger's Claw"
-		de = ""
+		de = "Tigerkralle"
 	}
 	{
 		en = "Sycamore"
-		de = ""
+		de = "Bergahorn"
 	}
 	{
 		en = "Noble Runner"
-		de = ""
+		de = "Edler Renner"
 	}
 	{
 		en = "Bleak Moon"
-		de = ""
+		de = "Fahler Mond"
 	}
 	{
 		en = "Clansman"
-		de = ""
+		de = "Clankrieger"
 	}
 	{
 		en = "Whale's Voyage"
-		de = ""
+		de = "Reise des Wals"
 	}
 	{
 		en = "Quickmatch"
-		de = ""
+		de = "Zündschnur"
 	}
 	{
 		en = "Blackfly"
-		de = ""
+		de = "Kriebelmücke"
 	}
 	{
 		en = "Ejnar Erikson"
-		de = ""
+		de = "Ejnar Erikson"
 	}
 	{
 		en = "Supreme"
-		de = ""
+		de = "Erhabene"
 	}
 	{
 		en = "Griffon"
-		de = ""
+		de = "Greif"
 	}
 	{
 		en = "Axford"
-		de = ""
+		de = "Axford"
 	}
 	{
 		en = "Bertha"
-		de = ""
+		de = "Bertha"
 	}
 	{
 		en = "Seagull"
-		de = ""
+		de = "Möwe"
 	}
 	{
 		en = "Belzebub"
-		de = ""
+		de = "Beelzebub"
 	}
 	{
 		en = "Iron Ravens"
-		de = ""
+		de = "Eisenraben"
 	}
 	{
 		en = "Golden Order"
-		de = ""
+		de = "Goldene Ritterschaft"
 	}
 	{
 		en = "Swords of the South"
-		de = ""
+		de = "Schwerter des Südens"
 	}
 	{
 		en = "Wolves of Bleak Forest"
-		de = ""
+		de = "Wölfe vom Fahlen Wald"
 	}
 	{
 		en = "Black Shields"
-		de = ""
+		de = "Schwarzschilde"
 	}
 	{
 		en = "Iron Crown Company"
-		de = ""
+		de = "Kompanie der Eisernen Krone"
 	}
 	{
 		en = "Radobrecht's Swords"
-		de = ""
+		de = "Radobrechts Schwerter"
 	}
 	{
 		en = "Whistling Arrows"
-		de = ""
+		de = "Heulpfeile"
 	}
 	{
 		en = "Azure Boars"
-		de = ""
+		de = "Blaueber"
 	}
 	{
 		en = "Fang and Coin"
-		de = ""
+		de = "Kompanie Zahn und Münze"
 	}
 	{
 		en = "Red Legion"
-		de = ""
+		de = "Rote Legion"
 	}
 	{
 		en = "Hungry Hounds"
-		de = ""
+		de = "Hungerhunde"
 	}
 	{
 		en = "Crimson Daggers"
-		de = ""
+		de = "Blutdolche"
 	}
 	{
 		en = "King's End Company"
-		de = ""
+		de = "Kompanie Königsende"
 	}
 	{
 		en = "Black Company"
-		de = ""
+		de = "Schwarze Kompanie"
 	}
 	{
 		en = "Second Sons"
-		de = ""
+		de = "Zweitsöhne"
 	}
 	{
 		en = "Walther's Fellowship"
-		de = ""
+		de = "Walthers Gefährten"
 	}
 	{
 		en = "Grudgebringers"
-		de = ""
+		de = "Grollbringer"
 	}
 	{
 		en = "Bernhard's Bears"
-		de = ""
+		de = "Bernhards Bären"
 	}
 	{
 		en = "Silver Claw"
-		de = ""
+		de = "Silberklaue"
 	}
 	{
 		en = "Iron Brotherhood"
-		de = ""
+		de = "Eisenbruderschaft"
 	}
 	{
 		en = "Orcbane Company"
-		de = ""
+		de = "Kompanie Orkschreck"
 	}
 	{
 		en = "Iron Covenant"
-		de = ""
+		de = "Eisengefährten"
 	}
 	{
 		en = "Unbroken Third"
-		de = ""
+		de = "Ungebrochene Dritte"
 	}
 	{
 		en = "Dogs of War"
-		de = ""
+		de = "Hunde des Krieges"
 	}
 	{
 		en = "Falkenberg's Legion"
-		de = ""
+		de = "Falkenbergs Legion"
 	}
 	{
 		en = "Free Men"
-		de = ""
+		de = "Freimänner"
 	}
 	{
 		en = "Lords of War"
-		de = ""
+		de = "Kriegsherren"
 	}
 	{
 		en = "Northern Company"
-		de = ""
+		de = "Nordkompanie"
 	}
 	{
 		en = "Forsaken Returned"
-		de = ""
+		de = "Heimkehrer"
 	}
 	{
 		en = "White Company"
-		de = ""
+		de = "Weiße Kompanie"
 	}
 	{
 		en = "Widowmakers"
-		de = ""
+		de = "Witwenmacher"
 	}
 	{
 		en = "Cold Hearts Company"
-		de = ""
+		de = "Kompanie der Kalten Herzen"
 	}
 	{
 		en = "Burning Sun Company"
-		de = ""
+		de = "Kompanie der Brennenden Sonne"
 	}
 	{
 		en = "Chosen Few"
-		de = ""
+		de = "Auserwählte Schar"
 	}
 	{
 		en = "Dead Men"
-		de = ""
+		de = "Totenmänner"
 	}
 	{
 		en = "Bronzeheads"
-		de = ""
+		de = "Bronzeköpfe"
 	}
 	{
 		en = "Markland Pikes"
-		de = ""
+		de = "Piken von Markland"
 	}
 	{
 		en = "Hammerguard"
-		de = ""
+		de = "Hammergarde"
 	}
 	{
 		en = "Crowntakers"
-		de = ""
+		de = "Kronenräuber"
 	}
 	{
 		en = "Silverreach Spears"
-		de = ""
+		de = "Speere der Silbermark"
 	}
 	{
 		en = "Iron Pact"
-		de = ""
+		de = "Paktbrüder"
 	}
 	{
 		en = "Blood Bound"
-		de = ""
+		de = "Blutsbrüder"
 	}
 	{
 		en = "Bulwark"
-		de = ""
+		de = "Kompanie Bollwerk"
 	}
 	{
 		en = "Dawn's March"
-		de = ""
+		de = "Kompanie Morgenrot"
 	}
 	{
 		en = "Sons of Winter"
-		de = ""
+		de = "Söhne des Winters"
 	}
 	{
 		en = "Company of the River House"
-		de = ""
+		de = "Kompanie vom Flusshaus"
 	}
 	{
 		en = "Flaming Comet Company"
-		de = ""
+		de = "Kompanie des Flammenden Kometen"
 	}
 	{
 		en = "Grand Company"
-		de = ""
+		de = "Große Kompanie"
 	}
 	{
 		en = "Rightful Ravagers"
-		de = ""
+		de = "Verwüster im Recht"
 	}
 	{
 		en = "Forsaken Brigade"
-		de = ""
+		de = "Verlorene Brigade"
 	}
 	{
 		en = "Battle's Chosen"
-		de = ""
+		de = "Günstlinge der Schlacht"
 	}
 	{
 		en = "Bringers of Peace"
-		de = ""
+		de = "Friedensbringer"
 	}
 	{
 		en = "Shields of the Night"
-		de = ""
+		de = "Schilde der Nacht"
 	}
 	{
 		en = "Mongrels"
-		de = ""
+		de = "Straßenköter"
 	}
 	{
 		en = "Bone Wardens"
-		de = ""
+		de = "Knochenwächter"
 	}
 	{
 		en = "Lost Legion"
-		de = ""
+		de = "Verlorene Legion"
 	}
 	{
 		en = "Grimmund"
-		de = ""
+		de = "Grimmund"
 	}
 	{
 		en = "Weilburg"
-		de = ""
+		de = "Weilburg"
 	}
 	{
 		en = "Armsberg"
-		de = ""
+		de = "Armsberg"
 	}
 	{
 		en = "Gota"
-		de = ""
+		de = "Gota"
 	}
 	{
 		en = "Eisenstein"
-		de = ""
+		de = "Eisenstein"
 	}
 	{
 		en = "Grauwall"
-		de = ""
+		de = "Grauwall"
 	}
 	{
 		en = "Rabenholt"
-		de = ""
+		de = "Rabenholt"
 	}
 	{
 		en = "Sommerwein"
-		de = ""
+		de = "Sommerwein"
 	}
 	{
 		en = "Winterhall"
-		de = ""
+		de = "Winterhall"
 	}
 	{
 		en = "Ruhmolt"
-		de = ""
+		de = "Ruhmolt"
 	}
 	{
 		en = "Adelreich"
-		de = ""
+		de = "Adelreich"
 	}
 	{
 		en = "Perowinger"
-		de = ""
+		de = "Perowinger"
 	}
 	{
 		en = "Eiglof"
-		de = ""
+		de = "Eiglof"
 	}
 	{
 		en = "Berengar"
-		de = ""
+		de = "Berengar"
 	}
 	{
 		en = "Gunbald"
-		de = ""
+		de = "Gunbald"
 	}
 	{
 		en = "Goswin"
-		de = ""
+		de = "Goswin"
 	}
 	{
 		en = "Adelheim"
-		de = ""
+		de = "Adelheim"
 	}
 	{
 		en = "Ammondt"
-		de = ""
+		de = "Ammondt"
 	}
 	{
 		en = "Bartholin"
-		de = ""
+		de = "Bartholin"
 	}
 	{
 		en = "Eberlin"
-		de = ""
+		de = "Eberlin"
 	}
 	{
 		en = "Folsach"
-		de = ""
+		de = "Folsach"
 	}
 	{
 		en = "Hedin"
-		de = ""
+		de = "Hedin"
 	}
 	{
 		en = "Horn"
-		de = ""
+		de = "Horn"
 	}
 	{
 		en = "Niedergard"
-		de = ""
+		de = "Niedergard"
 	}
 	{
 		en = "Rosenving"
-		de = ""
+		de = "Rosenving"
 	}
 	{
 		en = "Thurah"
-		de = ""
+		de = "Thurah"
 	}
 	{
 		en = "Kaltenborn"
-		de = ""
+		de = "Kaltenborn"
 	}
 	{
 		en = "Krieger"
-		de = ""
+		de = "Krieger"
 	}
 	{
 		en = "Steinwall"
-		de = ""
+		de = "Steinwall"
 	}
 	{
 		en = "Harkon"
-		de = ""
+		de = "Harkon"
 	}
 	{
 		en = "Osten"
-		de = ""
+		de = "Osten"
 	}
 	{
 		en = "Dahab"
-		de = ""
+		de = "Dahab"
 	}
 	{
 		en = "Kabira"
-		de = ""
+		de = "Kabira"
 	}
 	{
 		en = "Ras Sanan"
-		de = ""
+		de = "Ras Sanan"
 	}
 	{
 		en = "Tanwir"
-		de = ""
+		de = "Tanwir"
 	}
 	{
 		en = "Azim Shab"
-		de = ""
+		de = "Azim Shab"
 	}
 	{
 		en = "Tarwa"
-		de = ""
+		de = "Tarwa"
 	}
 	{
 		en = "Hakim Al Ramal"
-		de = ""
+		de = "Hakim Al Ramal"
 	}
 	{
 		en = "Karrakan"
-		de = ""
+		de = "Karrakan"
 	}
 	{
 		en = "Al-Hazred"
-		de = ""
+		de = "Al-Hazred"
 	}
 	{
 		en = "Al-Hazif"
-		de = ""
+		de = "Al-Hazif"
 	}
 	{
 		en = "Quadim"
-		de = ""
+		de = "Quadim"
 	}
 	{
 		en = "Hikma"
-		de = ""
+		de = "Hikma"
 	}
 	{
 		en = "El-Hadet"
-		de = ""
+		de = "El-Hadet"
 	}
 	{
 		en = "Al-Anwar"
-		de = ""
+		de = "Al-Anwar"
 	}
 	{
 		en = "City State of"
-		de = ""
+		de = "Stadtstaat"
 	}
 	{
 		en = "City of"
-		de = ""
+		de = "Stadt"
 	}
 	{
 		en = "Protectorate of"
-		de = ""
+		de = "Protektorat"
 	}
 	{
 		en = "Realm of"
-		de = ""
+		de = "Reich"
 	}
 	{
 		en = "Grand City of"
-		de = ""
+		de = "Großstadt"
 	}
 	{
 		en = "Free City of"
-		de = ""
+		de = "Freie Stadt"
 	}
 	{
 		en = "Holy City of"
-		de = ""
+		de = "Heilige Stadt"
 	}
 	{
 		en = "Treacherous"
-		de = ""
+		de = "Verräterisch"
 	}
 	{
 		en = "Incompetent"
-		de = ""
+		de = "Unfähig"
 	}
 	{
 		en = "Unreliable"
-		de = ""
+		de = "Unzuverlässig"
 	}
 	{
 		en = "Unknown"
-		de = ""
+		de = "Unbekannt"
 	}
 	{
 		en = "Recognized"
-		de = ""
+		de = "Bekannt"
 	}
 	{
 		en = "Reliable"
-		de = ""
+		de = "Zuverlässig"
 	}
 	{
 		en = "Competent"
-		de = ""
+		de = "Fähig"
 	}
 	{
 		en = "Professional"
-		de = ""
+		de = "Professionell"
 	}
 	{
 		en = "Reputable"
-		de = ""
+		de = "Angesehen"
 	}
 	{
 		en = "Famed"
-		de = ""
+		de = "Berühmt"
 	}
 	{
 		en = "Great"
-		de = ""
+		de = "Großartig"
 	}
 	{
 		en = "Glorious"
-		de = ""
+		de = "Glorreich"
 	}
 	{
 		en = "Fabled"
-		de = ""
+		de = "Sagenhaft"
 	}
 	{
 		en = "Legendary"
-		de = ""
+		de = "Legendär"
 	}
 	{
 		en = "Invincible"
-		de = ""
+		de = "Unbesiegbar"
 	}
 	{
 		en = "Immortal"
-		de = ""
+		de = "Unsterblich"
 	}
 	{
 		en = "Dreaded"
-		de = ""
+		de = "Gefürchtet"
 	}
 	{
 		en = "Cruel"
-		de = ""
+		de = "Grausam"
 	}
 	{
 		en = "Merciless"
-		de = ""
+		de = "Gnadenlos"
 	}
 	{
 		en = "Notorious"
-		de = ""
+		de = "Berüchtigt"
 	}
 	{
 		en = "Neutral"
-		de = ""
+		de = "Neutral"
 	}
 	{
 		en = "Kind"
-		de = ""
+		de = "Gütig"
 	}
 	{
 		en = "Good"
-		de = ""
+		de = "Gut"
 	}
 	{
 		en = "Chivalrous"
-		de = ""
+		de = "Ritterlich"
 	}
 	{
 		en = "Saintly"
-		de = ""
+		de = "Heilig"
 	}
 	{
 		en = "Hostile"
-		de = ""
+		de = "Feindselig"
 	}
 	{
 		en = "Threatening"
-		de = ""
+		de = "Bedrohlich"
 	}
 	{
 		en = "Unfriendly"
-		de = ""
+		de = "Unfreundlich"
 	}
 	{
 		en = "Cold"
-		de = ""
+		de = "Kühl"
 	}
 	{
 		en = "Open"
-		de = ""
+		de = "Aufgeschlossen"
 	}
 	{
 		en = "Friendly"
-		de = ""
+		de = "Freundlich"
 	}
 	{
 		en = "Very Friendly"
-		de = ""
+		de = "Sehr freundlich"
 	}
 	{
 		en = "Allied"
-		de = ""
+		de = "Verbündet"
 	}
 	{
 		en = "None"
-		de = ""
+		de = "Nichts"
 	}
 	{
 		en = "Dirt Road"
-		de = ""
+		de = "Feldweg"
 	}
 	{
 		en = "Clay Road"
-		de = ""
+		de = "Lehmstraße"
 	}
 	{
 		en = "Cobblestone Road"
-		de = ""
+		de = "Pflasterstraße"
 	}
 	{
 		en = "Grassland"
-		de = ""
+		de = "Grasland"
 	}
 	{
 		en = "Dirt"
-		de = ""
+		de = "Erde"
 	}
 	{
 		en = "Forest"
-		de = ""
+		de = "Wald"
 	}
 	{
 		en = "Muddy Earth"
-		de = ""
+		de = "Schlammige Erde"
 	}
 	{
 		en = "Plashy Grass"
-		de = ""
+		de = "Sumpfiges Gras"
 	}
 	{
 		en = "Murky Water"
-		de = ""
+		de = "Trübes Wasser"
 	}
 	{
 		en = "Steppe"
-		de = ""
+		de = "Steppe"
 	}
 	{
 		en = "Dry Steppe"
-		de = ""
+		de = "Trockene Steppe"
 	}
 	{
 		en = "Tundra"
-		de = ""
+		de = "Tundra"
 	}
 	{
 		en = "Snow"
-		de = ""
+		de = "Schnee"
 	}
 	{
 		en = "Light Snow"
-		de = ""
+		de = "Leichter Schnee"
 	}
 	{
 		en = "Stone"
-		de = ""
+		de = "Stein"
 	}
 	{
 		en = "Sand"
-		de = ""
+		de = "Sand"
 	}
 	{
 		en = "Shallow Water"
-		de = ""
+		de = "Seichtes Wasser"
 	}
 	{
 		en = "A dirt road originating from constant use by humans and animals."
-		de = ""
+		de = "Ein Weg, den Menschen und Tiere mit der Zeit ausgetreten haben."
 	}
 	{
 		en = "A primitve road consisting of tamped clay."
-		de = ""
+		de = "Eine einfache Straße aus gestampftem Lehm."
 	}
 	{
 		en = "A cobblestone road used for carriages and larger vehicles."
-		de = ""
+		de = "Eine Pflasterstraße für Kutschen und größere Wagen."
 	}
 	{
 		en = "Short grass on flat and solid ground."
-		de = ""
+		de = "Kurzes Gras auf flachem, festem Boden."
 	}
 	{
 		en = "Bare and flat earth with barely any vegetation."
-		de = ""
+		de = "Kahle, flache Erde, auf der kaum etwas wächst."
 	}
 	{
 		en = "Forest ground covered in a thick and soft mossy layer."
-		de = ""
+		de = "Waldboden mit einer dicken, weichen Moosschicht."
 	}
 	{
 		en = "Dark and muddy earth."
-		de = ""
+		de = "Dunkle, schlammige Erde."
 	}
 	{
 		en = "Mostly firm ground covered in tall and soft grass."
-		de = ""
+		de = "Meist fester Boden mit hohem, weichem Gras."
 	}
 	{
 		en = "Shallow, murky water covering a soft and muddy ground."
-		de = ""
+		de = "Seichtes, trübes Wasser über weichem, schlammigem Grund."
 	}
 	{
 		en = "Flat and firm ground covered with dry and shriveled grass."
-		de = ""
+		de = "Flacher, fester Boden mit trockenem, verdorrtem Gras."
 	}
 	{
 		en = "Hard patches of earth completely dried out by sun and heat."
-		de = ""
+		de = "Harte Erde, von Sonne und Hitze völlig ausgetrocknet."
 	}
 	{
 		en = "Flat and arid ground covered in rough grasses and weeds."
-		de = ""
+		de = "Flacher, karger Boden mit rauem Gras und Unkraut."
 	}
 	{
 		en = "Frozen ground covered in a thick layer of snow."
-		de = ""
+		de = "Gefrorener Boden unter einer dicken Schneedecke."
 	}
 	{
 		en = "Frozen ground covered in a light layer of snow."
-		de = ""
+		de = "Gefrorener Boden unter einer dünnen Schneedecke."
 	}
 	{
 		en = "Smooth stone ground granting a good footing."
-		de = ""
+		de = "Glatter Steinboden, auf dem man sicher steht."
 	}
 	{
 		en = "Rough stone ground."
-		de = ""
+		de = "Rauer Steinboden."
 	}
 	{
 		en = "Burning hot desert sand."
-		de = ""
+		de = "Glühend heißer Wüstensand."
 	}
 	{
 		en = "Clear and shallow water."
-		de = ""
+		de = "Klares, seichtes Wasser."
 	}
 	{
 		en = "You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with whom you've fought before side by side in the shieldwall. You are their commander now, the leader of the %companyname%.\n\nAs you travel the lands you should hire new men in the villages and cities to fill your ranks. Many who offer their services will have never picked up a real weapon before. Maybe they are desperate, maybe they are greedy for quick spoils of war. Most of them will die on the battlefield. But do not be discouraged. Such is the mercenary life, and the next village will always have new men eagerly looking for a new start in life.\n\nThe lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless in the swamps to the east. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages, cities and strongholds all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now.\n\n[color=#bd9d71]EARLY ACCESS DISCLAIMER: This version is still heavily work in progress and does not represent the final quality of the product. Features may be incomplete or missing, the UI is unskinned as of yet, there will be bugs, and the balancing and progression of the economy, resources and enemies may need tweaking and can be too challenging or easy occasionally. A lot of additional content will be added over the course of the Early Access, including more enemies, items, contracts, terrain types, unique locations, story events and other features.[/color]"
-		de = ""
+		de = "Du atmest die kühle Morgenluft ein. Langsam geht die Sonne auf, und mit ihr beginnt ein neues Kapitel in deinem Leben. Jahrelang hast du dein Schwert für mageren Sold mit Blut besudelt, und nun hast du genug Kronen gespart, um deine eigene Söldnerkompanie zu gründen. Bei dir sind %allbrothers%, mit denen du schon Seite an Seite im Schildwall gekämpft hast. Du bist nun ihr Kommandant, der Anführer der %companyname%.\n\nAuf deinen Reisen durchs Land solltest du in Dörfern und Städten neue Männer anheuern, um deine Reihen zu füllen. Viele, die dir ihre Dienste anbieten, hatten noch nie eine richtige Waffe in der Hand. Vielleicht sind sie verzweifelt, vielleicht gieren sie nach schneller Kriegsbeute. Die meisten von ihnen werden auf dem Schlachtfeld sterben. Doch lass dich davon nicht entmutigen. So ist das Söldnerleben, und im nächsten Dorf warten schon neue Männer, die auf einen Neuanfang hoffen.\n\nDie Zeiten sind gefährlich. Räuber und Plünderer lauern an den Straßen, wilde Bestien streifen durch die dunklen Wälder, und in den Sümpfen im Osten werden die Orkstämme unruhig. Es gibt sogar Gerüchte über dunkle Magie und über Tote, die aus ihren Gräbern steigen und wieder umgehen. Gutes Geld lässt sich überall verdienen, ob mit Aufträgen aus den Dörfern, Städten und Festungen im ganzen Land oder indem du auf eigene Faust losziehst, um zu erkunden und zu plündern.\n\nDeine Männer warten auf deinen Befehl. Sie leben und sterben nun für die %companyname%.\n\n[color=#bd9d71]HINWEIS ZUM EARLY ACCESS: Diese Version ist noch mitten in der Entwicklung und entspricht nicht der endgültigen Qualität des Spiels. Funktionen können unvollständig sein oder fehlen, die Benutzeroberfläche ist noch nicht gestaltet, es wird Fehler geben, und die Balance von Wirtschaft, Ressourcen und Gegnern muss womöglich noch angepasst werden und kann gelegentlich zu schwer oder zu leicht sein. Im Lauf des Early Access kommen noch viele Inhalte hinzu, darunter weitere Gegner, Gegenstände, Aufträge, Geländearten, einzigartige Orte, Ereignisse und andere Funktionen.[/color]"
 	}
 	{
 		en = "Sometimes it's better to do a tactical retreat in order to live and fight another day. The men will attempt to reach the edges of the map by themselves and then safely retreat. However, the enemy may catch up, and anyone currently engaged may not be able to get away unscathed or even alive."
-		de = ""
+		de = "Manchmal ist ein taktischer Rückzug besser, um zu überleben und an einem anderen Tag zu kämpfen. Die Männer versuchen dann selbstständig, den Rand der Karte zu erreichen und sich in Sicherheit zu bringen. Der Feind kann sie jedoch einholen, und wer gerade im Nahkampf verwickelt ist, kommt vielleicht nicht unverletzt oder nicht einmal lebend davon."
 	}
 	{
 		en = "The enemy is battered and beaten. Those few still alive scatter away in all directions. Will you hunt them down to claim their heads and possessions, or declare the battle won?"
-		de = ""
+		de = "Der Feind ist geschlagen. Die wenigen Überlebenden fliehen in alle Richtungen. Willst du sie jagen und dir ihre Köpfe und ihr Hab und Gut holen, oder erklärst du die Schlacht für gewonnen?"
 	}
 	{
 		en = "Existing partly in dreams"
-		de = ""
+		de = "Existiert teilweise in Träumen"
 	}
 	{
 		en = "Existing mostly in dreams"
-		de = ""
+		de = "Existiert größtenteils in Träumen"
 	}
 	{
 		en = "body"
-		de = ""
+		de = "Körper"
 	}
 	{
 		en = "head"
-		de = ""
+		de = "Kopf"
 	}
 	{
 		en = "Body"
-		de = ""
+		de = "Körper"
 	}
 	{
 		en = "Head"
-		de = ""
+		de = "Kopf"
 	}
 	{
 		en = "Mainhand"
-		de = ""
+		de = "Haupthand"
 	}
 	{
 		en = "Offhand"
-		de = ""
+		de = "Nebenhand"
 	}
 	{
 		en = "Accessory"
-		de = ""
+		de = "Zubehör"
 	}
 	{
 		en = "Bag"
-		de = ""
+		de = "Tasche"
 	}
 	{
 		en = "Dawn"
-		de = ""
+		de = "Morgendämmerung"
 	}
 	{
 		en = "Morning"
-		de = ""
+		de = "Morgen"
 	}
 	{
 		en = "Midday"
-		de = ""
+		de = "Mittag"
 	}
 	{
 		en = "Afternoon"
-		de = ""
+		de = "Nachmittag"
 	}
 	{
 		en = "Evening"
-		de = ""
+		de = "Abend"
 	}
 	{
 		en = "Dusk"
-		de = ""
+		de = "Abenddämmerung"
 	}
 	{
 		en = "Night"
-		de = ""
+		de = "Nacht"
 	}
 	{
 		en = "north"
-		de = ""
+		de = "nördlich"
 	}
 	{
 		en = "south"
-		de = ""
+		de = "südlich"
 	}
 	{
 		en = "east"
-		de = ""
+		de = "östlich"
 	}
 	{
 		en = "west"
-		de = ""
+		de = "westlich"
+	}
+	{
+		en = "north-east"
+		de = "nordöstlich"
+	}
+	{
+		en = "south-east"
+		de = "südöstlich"
+	}
+	{
+		en = "south-west"
+		de = "südwestlich"
+	}
+	{
+		en = "north-west"
+		de = "nordwestlich"
 	}
 	{
 		en = "in the ocean"
-		de = ""
+		de = "im Meer"
 	}
 	{
 		en = "on the plains"
-		de = ""
+		de = "in den Ebenen"
 	}
 	{
 		en = "in the swamps"
-		de = ""
+		de = "in den Sümpfen"
 	}
 	{
 		en = "on the hills"
-		de = ""
+		de = "in den Hügeln"
 	}
 	{
 		en = "in the forest"
-		de = ""
+		de = "im Wald"
 	}
 	{
 		en = "in the mountains"
-		de = ""
+		de = "in den Bergen"
 	}
 	{
 		en = "in the snow"
-		de = ""
+		de = "im Schnee"
 	}
 	{
 		en = "in the wastelands"
-		de = ""
+		de = "im Ödland"
 	}
 	{
 		en = "in the tundra"
-		de = ""
+		de = "in der Tundra"
 	}
 	{
 		en = "in the steppe"
-		de = ""
+		de = "in der Steppe"
 	}
 	{
 		en = "on the shore"
-		de = ""
+		de = "an der Küste"
 	}
 	{
 		en = "in the desert"
-		de = ""
+		de = "in der Wüste"
 	}
 	{
 		en = "in the wetlands"
-		de = ""
+		de = "in den Feuchtgebieten"
 	}
 	{
 		en = "on plains"
-		de = ""
+		de = "in der Ebene"
 	}
 	{
 		en = "in the swamp"
-		de = ""
+		de = "im Sumpf"
 	}
 	{
 		en = "on a hill"
-		de = ""
+		de = "auf einem Hügel"
 	}
 	{
 		en = "on a mountain"
-		de = ""
+		de = "auf einem Berg"
 	}
 	{
 		en = "on steppe"
-		de = ""
+		de = "in der Steppe"
 	}
 	{
 		en = "in wetlands"
-		de = ""
+		de = "in einem Feuchtgebiet"
 	}
 	{
 		en = "bay"
-		de = ""
+		de = "Bucht"
 	}
 	{
 		en = "plains"
-		de = ""
+		de = "Ebene"
 	}
 	{
 		en = "swamp"
-		de = ""
+		de = "Sumpf"
 	}
 	{
 		en = "hills"
-		de = ""
+		de = "Hügel"
 	}
 	{
 		en = "forest"
-		de = ""
+		de = "Wald"
 	}
 	{
 		en = "mountain"
-		de = ""
+		de = "Gebirge"
 	}
 	{
 		en = "snow"
-		de = ""
+		de = "Schnee"
 	}
 	{
 		en = "wastelands"
-		de = ""
+		de = "Ödland"
 	}
 	{
 		en = "tundra"
-		de = ""
+		de = "Tundra"
 	}
 	{
 		en = "steppe"
-		de = ""
+		de = "Steppe"
 	}
 	{
 		en = "shore"
-		de = ""
+		de = "Küste"
 	}
 	{
 		en = "desert"
-		de = ""
+		de = "Wüste"
 	}
 	{
 		en = "wetlands"
-		de = ""
+		de = "Feuchtgebiet"
 	}
 	{
 		en = "Stormy Sea"
@@ -4052,107 +4104,107 @@ local pairs = [
 	}
 	{
 		en = "close by"
-		de = ""
+		de = "ganz in der Nähe"
 	}
 	{
 		en = "not far"
-		de = ""
+		de = "nicht weit"
 	}
 	{
 		en = "some way"
-		de = ""
+		de = "ein Stück"
 	}
 	{
 		en = "a long way"
-		de = ""
+		de = "ein gutes Stück"
 	}
 	{
 		en = "far"
-		de = ""
+		de = "weit"
 	}
 	{
 		en = "far away"
-		de = ""
+		de = "weit entfernt"
 	}
 	{
 		en = "Puny"
-		de = ""
+		de = "Mickrig"
 	}
 	{
 		en = "Weak"
-		de = ""
+		de = "Schwach"
 	}
 	{
 		en = "Average"
-		de = ""
+		de = "Durchschnittlich"
 	}
 	{
 		en = "Strong"
-		de = ""
+		de = "Stark"
 	}
 	{
 		en = "Dangerous"
-		de = ""
+		de = "Gefährlich"
 	}
 	{
 		en = "Deadly"
-		de = ""
+		de = "Tödlich"
 	}
 	{
 		en = "A few"
-		de = ""
+		de = "Ein paar"
 	}
 	{
 		en = "Some"
-		de = ""
+		de = "Einige"
 	}
 	{
 		en = "Many"
-		de = ""
+		de = "Viele"
 	}
 	{
 		en = "Lots of"
-		de = ""
+		de = "Sehr viele"
 	}
 	{
 		en = "A plethora of"
-		de = ""
+		de = "Unzählige"
 	}
 	{
 		en = "Cart"
-		de = ""
+		de = "Karren"
 	}
 	{
 		en = "Wagon"
-		de = ""
+		de = "Wagen"
 	}
 	{
 		en = "Big Wagon"
-		de = ""
+		de = "Großer Wagen"
 	}
 	{
 		en = "Buy a Cart"
-		de = ""
+		de = "Einen Karren kaufen"
 	}
 	{
 		en = "Buy a Wagon"
-		de = ""
+		de = "Einen Wagen kaufen"
 	}
 	{
 		en = "Buy a Big Wagon"
-		de = ""
+		de = "Einen großen Wagen kaufen"
 	}
 	{
 		en = "buy a cart"
-		de = ""
+		de = "einen Karren kaufen"
 	}
 	{
 		en = "buy a wagon"
-		de = ""
+		de = "einen Wagen kaufen"
 	}
 	{
 		en = "buy a big wagon"
-		de = ""
+		de = "einen großen Wagen kaufen"
 	}
 	{
 		en = "Bullseye"
@@ -4746,23 +4798,23 @@ local pairs = [
 	}
 	{
 		en = "Click to focus party"
-		de = ""
+		de = "Klicken, um zum Trupp zu springen"
 	}
 	{
 		en = "Click to focus location"
-		de = ""
+		de = "Klicken, um zum Ort zu springen"
 	}
 	{
 		en = "Click to focus character"
-		de = ""
+		de = "Klicken, um zum Charakter zu springen"
 	}
 	{
 		en = "Can not be changed in combat"
-		de = ""
+		de = "Kann im Kampf nicht gewechselt werden"
 	}
 	{
 		en = "Only the character whose turn it is right now can change items"
-		de = ""
+		de = "Nur der Charakter, der gerade am Zug ist, kann Gegenstände wechseln"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
