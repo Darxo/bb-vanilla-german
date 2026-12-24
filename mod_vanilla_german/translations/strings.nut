@@ -4401,348 +4401,348 @@ local pairs = [
 	{
 		// Relentless = "Don\'t slow down! At all times your Initiative is reduced only by [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the \'Wait\' command will no longer give you a penalty to Initiative in the next round.",
 		mode = "pattern"
-		en = "Don't slow down! At all times your Initiative is reduced only by [color=<this.Const.UI.Color.NegativeValue>]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round."
-		de = ""
+		en = "Don't slow down! At all times your Initiative is reduced only by <value:val_tag> of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round."
+		de = "Nicht nachlassen! Deine Initiative sinkt nur noch um <value> deiner angesammelten Erschöpfung statt um den vollen Wert. Außerdem verringert der Befehl 'Warten' deine Initiative in der nächsten Runde nicht mehr."
 	}
 	{
 		en = "Unlocks the 'Rotation' skill which allows two characters to switch places while ignoring Zone of Control as long as neither character is stunned, rooted or otherwise disabled."
-		de = ""
+		de = "Schaltet die Fähigkeit 'Rotation' frei, mit der zwei Charaktere die Plätze tauschen können, ohne Kontrollzonen zu beachten. Keiner der beiden darf dabei betäubt, festgehalten oder anderweitig handlungsunfähig sein."
 	}
 	{
 		en = "Unlocks the 'Footwork' skill which allows you to leave a Zone of Control without triggering free attacks by using skillful footwork."
-		de = ""
+		de = "Schaltet die Fähigkeit 'Beinarbeit' frei, mit der du durch geschickte Schritte eine Kontrollzone verlassen kannst, ohne Gelegenheitsangriffe auszulösen."
 	}
 	{
 		// Debilitate = "Unlocks the \'Debilitate\' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=" + this.Const.UI.Color.NegativeValue + "]-50%[/color].",
 		mode = "pattern"
-		en = "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=<this.Const.UI.Color.NegativeValue>]-50%[/color]."
-		de = ""
+		en = "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by <value:val_tag>."
+		de = "Schaltet die Fähigkeit 'Entkräften' frei, mit der dein nächster Angriff das Ziel für einen Zug schwächt. Es verursacht dann <value> Schaden."
 	}
 	{
 		// Indomitable = "Unlocks the \'Indomitable\' skill which grants a [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.",
 		mode = "pattern"
-		en = "Unlocks the 'Indomitable' skill which grants a [color=<this.Const.UI.Color.PositiveValue>]50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn."
-		de = ""
+		en = "Unlocks the 'Indomitable' skill which grants a <value:val_tag> damage reduction and immunity to being stunned, knocked back or grabbed for one turn."
+		de = "Schaltet die Fähigkeit 'Unbeugsam' frei, die für einen Zug den erlittenen Schaden um <value> verringert und dich davor schützt, betäubt, zurückgestoßen oder gepackt zu werden."
 	}
 	{
 		en = "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed."
-		de = ""
+		de = "Schaltet die Fähigkeit 'Eint die Mannen' frei, die fliehende Verbündete wieder sammelt und die Moral aller Verbündeten in der Nähe auf 'Gefestigt' anhebt. Je höher die Willenskraft des Anwenders, desto höher die Erfolgschance."
 	}
 	{
 		en = "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!"
-		de = ""
+		de = "Schaltet die Fähigkeit 'Adrenalin' frei, die dich in der nächsten Runde an die Spitze der Zugreihenfolge setzt, damit du noch vor deinen Gegnern wieder am Zug bist. Spüre, wie das Adrenalin durch deine Adern schießt!"
 	}
 	{
 		// Fearsome = "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=" + this.Const.UI.Color.NegativeValue + "]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage.",
 		mode = "pattern"
-		en = "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=<this.Const.UI.Color.NegativeValue>]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage."
-		de = ""
+		en = "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to <value:val_tag> of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage."
+		de = "Schlag sie in die Flucht! Jeder Angriff, der mindestens 1 Lebenspunkt Schaden verursacht, löst beim Gegner eine Moralprobe aus, erschwert um <value> deiner Willenskraft. Normalerweise geschieht das erst ab 15 Schaden und ohne Erschwernis."
 	}
 	{
 		en = "Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect."
-		de = ""
+		de = "Ziele auf den Kopf! Triffst du den Kopf eines Gegners, trifft auch dein nächster Angriff garantiert den Kopf. Sobald er trifft, endet der Effekt."
 	}
 	{
 		// SunderingStrikes = "Effectiveness vs. Armor is increased by [color=" + this.Const.UI.Color.PositiveValue + "]+20%[/color] for any weapon used.",
 		mode = "pattern"
-		en = "Effectiveness vs. Armor is increased by [color=<this.Const.UI.Color.PositiveValue>]+20%[/color] for any weapon used."
-		de = ""
+		en = "Effectiveness vs. Armor is increased by <value:val_tag> for any weapon used."
+		de = "Alle Waffen verursachen <value> Schaden an Rüstung."
 	}
 	{
 		// FastAdaption = "Adapt to your opponent\'s moves! Gain an additional stacking [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.",
 		mode = "pattern"
-		en = "Adapt to your opponent's moves! Gain an additional stacking [color=<this.Const.UI.Color.PositiveValue>]+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit."
-		de = ""
+		en = "Adapt to your opponent's moves! Gain an additional stacking <v1:val_tag> chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit."
+		de = "Stell dich auf deinen Gegner ein! Jeder Angriff, der sein Ziel verfehlt, erhöht deine Trefferchance um weitere <v1>. Nach einem Treffer verfällt der Bonus."
 	}
 	{
 		// Weaponmaster = "All attacks cost [color=" + this.Const.UI.Color.NegativeValue + "]-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. ",
 		mode = "pattern"
-		en = "All attacks cost [color=<this.Const.UI.Color.NegativeValue>]-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. "
-		de = ""
+		en = "All attacks cost <v1:val_tag> Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. "
+		de = "Alle Angriffe kosten <v1> Erschöpfung, und deine Waffe nutzt sich nur halb so schnell ab. Tanze anmutig mit deiner Waffe und lass jeden Treffer zählen."
 	}
 	{
 		// CoupDeGrace = "Inflict additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] damage against targets that have sustained any injury effects, like a broken arm.",
 		mode = "pattern"
-		en = "Inflict additional [color=<this.Const.UI.Color.PositiveValue>]20%[/color] damage against targets that have sustained any injury effects, like a broken arm."
-		de = ""
+		en = "Inflict additional <v1:val_tag> damage against targets that have sustained any injury effects, like a broken arm."
+		de = "Verursache <v1> mehr Schaden bei Zielen, die eine Verletzung erlitten haben, zum Beispiel einen gebrochenen Arm."
 	}
 	{
 		en = "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly."
-		de = ""
+		de = "Treffer am Kopf verursachen bei diesem Charakter keinen kritischen Schaden mehr. Das senkt auch das Risiko schwerer Kopfverletzungen erheblich."
 	}
 	{
 		// Anticipation = "When being attacked with ranged weapons, gain [color=" + this.Const.UI.Color.PositiveValue + "]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=" + this.Const.UI.Color.PositiveValue + "]+10[/color] to Ranged Defense.",
 		mode = "pattern"
-		en = "When being attacked with ranged weapons, gain [color=<this.Const.UI.Color.PositiveValue>]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=<this.Const.UI.Color.PositiveValue>]+10[/color] to Ranged Defense."
-		de = ""
+		en = "When being attacked with ranged weapons, gain <open:tag>1 + 10% of your base Ranged Defense<close:tag> as additional Ranged Defense per tile that the attacker is away, and always at least <v1:val_tag> to Ranged Defense."
+		de = "Wirst du mit Fernkampfwaffen angegriffen, erhältst du pro Feld Entfernung zum Angreifer <open>1 + 10% deines Grundwerts an Fernabwehr<close> als zusätzliche Fernabwehr, mindestens aber <v1>."
 	}
 	{
 		// HoldOut = "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=" + this.Const.UI.Color.NegativeValue + "]1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.",
 		mode = "pattern"
-		en = "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=<this.Const.UI.Color.NegativeValue>]1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start."
-		de = ""
+		en = "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to <v1:val_tag> turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start."
+		de = "Reiß dich zusammen! Jeder negative Statuseffekt mit begrenzter Dauer (z. B. Blutung, Verzauberung) hält nur noch <v1> Zug an. Statuseffekte, die über mehrere Züge schwächer werden (z. B. Goblingift), wirken von Anfang an in ihrer schwächsten Form."
 	}
 	{
 		// Dodge = "Too fast for you! Gain [color=" + this.Const.UI.Color.PositiveValue + "]15%[/color] of the character\'s current Initiative as a bonus to Melee and Ranged Defense.",
 		mode = "pattern"
-		en = "Too fast for you! Gain [color=<this.Const.UI.Color.PositiveValue>]15%[/color] of the character's current Initiative as a bonus to Melee and Ranged Defense."
-		de = ""
+		en = "Too fast for you! Gain <v1:val_tag> of the character's current Initiative as a bonus to Melee and Ranged Defense."
+		de = "Zu schnell für dich! Erhalte <v1> der aktuellen Initiative dieses Charakters als Bonus auf Nahabwehr und Fernabwehr."
 	}
 	{
 		// Nimble = "Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=" + this.Const.UI.Color.PositiveValue + "]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=" + this.Const.UI.Color.PositiveValue + "]15[/color]. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
 		mode = "pattern"
-		en = "Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=<this.Const.UI.Color.PositiveValue>]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=<this.Const.UI.Color.PositiveValue>]15[/color]. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them."
-		de = ""
+		en = "Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to <v1:val_tag>, but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above <v2:val_tag>. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them."
+		de = "Spezialisiere dich auf leichte Rüstung! Durch flinkes Ausweichen und Ablenken werden alle Treffer zu Streiftreffern. Der Schaden an deinen Lebenspunkten sinkt um bis zu <v1>. Dieser Wert nimmt exponentiell ab, je weiter der gesamte Ausdauerabzug durch Rüstung und Helm über <v2> liegt. Je leichter Rüstung und Helm, desto mehr profitierst du.\n\n'Breitschultrig' hat keinen Einfluss auf dieses Talent.\n\nWirkt nicht gegen Schaden durch geistige Angriffe oder Statuseffekte, kann aber helfen, diese gar nicht erst zu erleiden."
 	}
 	{
 		// BattleForged = "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=" + this.Const.UI.Color.PositiveValue + "]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
 		mode = "pattern"
-		en = "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=<this.Const.UI.Color.PositiveValue>]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them."
-		de = ""
+		en = "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to <v1:val_tag> of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them."
+		de = "Spezialisiere dich auf schwere Rüstung! Der Schaden an deiner Rüstung sinkt um einen Prozentsatz, der <v1> des aktuellen Rüstungswerts von Rüstung und Helm zusammen entspricht. Je schwerer Rüstung und Helm, desto mehr profitierst du.\n\nWirkt nicht gegen Schaden durch geistige Angriffe oder Statuseffekte, kann aber helfen, diese gar nicht erst zu erleiden."
 	}
 	{
 		// Duelist = "Become one with your weapon and go for the weak spots! With the offhand free or carrying a buckler or throwable tool (e.g. throwing net), an additional [color=" + this.Const.UI.Color.PositiveValue + "]+25%[/color] of any damage ignores armor. Does not work with two-handed weapons.",
 		mode = "pattern"
-		en = "Become one with your weapon and go for the weak spots! With the offhand free or carrying a buckler or throwable tool (e.g. throwing net), an additional [color=<this.Const.UI.Color.PositiveValue>]+25%[/color] of any damage ignores armor. Does not work with two-handed weapons."
-		de = ""
+		en = "Become one with your weapon and go for the weak spots! With the offhand free or carrying a buckler or throwable tool (e.g. throwing net), an additional <v1:val_tag> of any damage ignores armor. Does not work with two-handed weapons."
+		de = "Werde eins mit deiner Waffe und ziele auf die Schwachstellen! Ist deine Nebenhand frei oder trägt sie einen Faustschild oder ein Werkzeug (z. B. ein Wurfnetz), erhältst du <v1> Rüstungsdurchschlag. Wirkt nicht mit Zweihandwaffen."
 	}
 	{
 		// CripplingStrikes = "Cripple your enemies! Lowers the threshold to inflict injuries by [color=" + this.Const.UI.Color.NegativeValue + "]33%[/color] for both melee and ranged attacks.",
 		mode = "pattern"
-		en = "Cripple your enemies! Lowers the threshold to inflict injuries by [color=<this.Const.UI.Color.NegativeValue>]33%[/color] for both melee and ranged attacks."
-		de = ""
+		en = "Cripple your enemies! Lowers the threshold to inflict injuries by <v1:val_tag> for both melee and ranged attacks."
+		de = "Verkrüpple deine Feinde! Die Schwelle, ab der deine Angriffe Verletzungen verursachen, sinkt um <v1>, im Nahkampf wie im Fernkampf."
 	}
 	{
 		en = "Looking for this? Swapping any item in battle except for shields becomes a free action with no Action Point cost once every turn."
-		de = ""
+		de = "Suchst du das hier? Einmal pro Zug kannst du im Kampf einen beliebigen Gegenstand außer Schilden wechseln, ohne Aktionspunkte zu verbrauchen."
 	}
 	{
 		// Bullseye = "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=" + this.Const.UI.Color.NegativeValue + "]75%[/color] to [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] for ranged weapons.",
 		mode = "pattern"
-		en = "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=<this.Const.UI.Color.NegativeValue>]75%[/color] to [color=<this.Const.UI.Color.NegativeValue>]50%[/color] for ranged weapons."
-		de = ""
+		en = "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from <v1:val_tag> to <v2:val_tag> for ranged weapons."
+		de = "Volltreffer! Schießt du mit Fernkampfwaffen auf ein Ziel ohne freie Schusslinie, sinkt der Abzug auf die Trefferchance von <v1> auf <v2>."
 	}
 	{
 		// Ballistics = "The range penalty to hitchance is reduced by [color=" + this.Const.UI.Color.NegativeValue + "]-1[/color] per tile.",
 		mode = "pattern"
-		en = "The range penalty to hitchance is reduced by [color=<this.Const.UI.Color.NegativeValue>]-1[/color] per tile."
-		de = ""
+		en = "The range penalty to hitchance is reduced by <v1:val_tag> per tile."
+		de = "Der Entfernungsabzug auf die Trefferchance verändert sich pro Feld um <v1>."
 	}
 	{
 		// Berserk = "RAAARGH! Once per turn, upon killing an enemy, [color=" + this.Const.UI.Color.PositiveValue + "]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
 		mode = "pattern"
-		en = "RAAARGH! Once per turn, upon killing an enemy, [color=<this.Const.UI.Color.PositiveValue>]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack."
-		de = ""
+		en = "RAAARGH! Once per turn, upon killing an enemy, <v1:val_tag> Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack."
+		de = "RAAARGH! Tötest du einen Gegner, erhältst du einmal pro Zug sofort <v1> Aktionspunkte zurück. Du kannst dabei nie über deine maximalen Aktionspunkte hinauskommen und pro Angriff höchstens 4 zurückerhalten."
 	}
 	{
 		// BattleFlow = "Once per turn, killing an opponent reduces current fatigue by [color=" + this.Const.UI.Color.NegativeValue + "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
 		mode = "pattern"
-		en = "Once per turn, killing an opponent reduces current fatigue by [color=<this.Const.UI.Color.NegativeValue>]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied)."
-		de = ""
+		en = "Once per turn, killing an opponent reduces current fatigue by <v1:val_tag> of the base maximum fatigue (before penalties due to armor are applied)."
+		de = "Tötest du einen Gegner, verändert sich deine aktuelle Erschöpfung einmal pro Zug um <v1> deiner Grundausdauer (vor Abzügen durch Rüstung)."
 	}
 	{
 		// DevastatingStrikes = "All damage inflicted is increased by [color=" + this.Const.UI.Color.PositiveValue + "]+20%[/color] for any weapon used. What could stand before you now?",
 		mode = "pattern"
-		en = "All damage inflicted is increased by [color=<this.Const.UI.Color.PositiveValue>]+20%[/color] for any weapon used. What could stand before you now?"
-		de = ""
+		en = "All damage inflicted is increased by <v1:val_tag> for any weapon used. What could stand before you now?"
+		de = "Mit jeder Waffe steigt dein gesamter Schaden um <v1>. Was könnte dir jetzt noch standhalten?"
 	}
 	{
 		// KillingFrenzy = "Go into a killing frenzy! A kill increases all damage by [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.",
 		mode = "pattern"
-		en = "Go into a killing frenzy! A kill increases all damage by [color=<this.Const.UI.Color.PositiveValue>]25%[/color] for 2 turns. Does not stack, but another kill will reset the timer."
-		de = ""
+		en = "Go into a killing frenzy! A kill increases all damage by <v1:val_tag> for 2 turns. Does not stack, but another kill will reset the timer."
+		de = "Verfalle in einen Blutrausch! Tötest du einen Gegner, steigt dein gesamter Schaden für 2 Züge um <v1>. Der Effekt ist nicht stapelbar, aber jeder weitere getötete Gegner setzt die Dauer zurück."
 	}
 	{
 		// ShieldBash = "The Knock Back skill now also inflicts [color=" + this.Const.UI.Color.DamageValue + "]10 - 25[/color] Damage (50% effective against armor) and [color=" + this.Const.UI.Color.DamageValue + "]10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.",
 		mode = "pattern"
-		en = "The Knock Back skill now also inflicts [color=<this.Const.UI.Color.DamageValue>]10 - 25[/color] Damage (50% effective against armor) and [color=<this.Const.UI.Color.DamageValue>]10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use."
-		de = ""
+		en = "The Knock Back skill now also inflicts <damage:str_tag> Damage (50% effective against armor) and <v1:val_tag> Fatigue in addition to its normal effect, and costs 10 Fatigue less to use."
+		de = "Die Fähigkeit 'Zurückstoßen' verursacht nun zusätzlich <damage> Schaden (50% wirksam gegen Rüstung) und <v1> Erschöpfung beim Ziel. Ihr Einsatz kostet dich 10 Erschöpfung weniger."
 	}
 	{
 		// Brawny = "The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=" + this.Const.UI.Color.NegativeValue + "]30%[/color].",
 		mode = "pattern"
-		en = "The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=<this.Const.UI.Color.NegativeValue>]30%[/color]."
-		de = ""
+		en = "The fatigue and initiative penalty from wearing armor and helmet is reduced by <v1:val_tag>."
+		de = "Der Abzug auf Ausdauer und Initiative durch das Tragen von Rüstung und Helm sinkt um <v1>."
 	}
 	{
 		en = "Immunity against being knocked back or pulled up close. Applies to skills such as Knock Back, Hook and others that change a character's position."
-		de = ""
+		de = "Du kannst nicht mehr zurückgestoßen oder herangezogen werden. Gilt für Fähigkeiten wie 'Zurückstoßen', 'Haken' und andere, die die Position eines Charakters verändern."
 	}
 	{
 		en = "Getting hit by regular attacks does not cause a loss of fatigue anymore. Attacks that specifically target fatigue are unaffected."
-		de = ""
+		de = "Treffer durch gewöhnliche Angriffe erhöhen deine Erschöpfung nicht mehr. Angriffe, die gezielt auf Erschöpfung wirken, sind davon nicht betroffen."
 	}
 	{
 		en = "Unlocks the 'Taunt' skill which makes the targeted opponent take offensive actions instead of defensive ones, and attack the taunting character over another, potentially more vulnerable one."
-		de = ""
+		de = "Schaltet die Fähigkeit 'Verspotten' frei. Der verspottete Gegner handelt offensiv statt defensiv und greift den Spötter an, selbst wenn andere die leichtere Beute wären."
 	}
 	{
 		// Colossus = "Bring it on! Hitpoints are increased by [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.",
 		mode = "pattern"
-		en = "Bring it on! Hitpoints are increased by [color=<this.Const.UI.Color.PositiveValue>]25%[/color], which also reduces the chance to sustain debilitating injuries when being hit."
-		de = ""
+		en = "Bring it on! Hitpoints are increased by <v1:val_tag>, which also reduces the chance to sustain debilitating injuries when being hit."
+		de = "Nur her damit! Deine Lebenspunkte steigen um <v1>. Das senkt auch die Chance, durch Treffer schwere Verletzungen zu erleiden."
 	}
 	{
 		// ShieldExpert = "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] to a minimum of 1.\n\nThe \'Knock Back\' skill gains [color=" + this.Const.UI.Color.PositiveValue + "]+15%[/color] chance to hit.",
 		mode = "pattern"
-		en = "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=<this.Const.UI.Color.PositiveValue>]25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=<this.Const.UI.Color.NegativeValue>]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=<this.Const.UI.Color.PositiveValue>]+15%[/color] chance to hit."
-		de = ""
+		en = "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by <v1:val_tag>. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by <v2:val_tag> to a minimum of 1.\n\nThe 'Knock Back' skill gains <v3:val_tag> chance to hit."
+		de = "Lerne, Treffer zur Seite abzulenken, statt sie frontal abzufangen.\n\nDer Abwehrbonus von Schilden steigt um <v1>. Das gilt auch für den zusätzlichen Abwehrbonus der Fähigkeit 'Schildwall'.\n\nDer Schaden an deinem Schild sinkt um <v2>, beträgt aber mindestens 1.\n\nDie Fähigkeit 'Zurückstoßen' erhält <v3> Trefferchance."
 	}
 	{
 		en = "Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left and have all damage over time effects (e.g. bleeding, poisoned) cured. The next hit is likely to kill you for good, of course, but improved defensive stats until your next turn help you to survive until then."
-		de = ""
+		de = "Einmal pro Kampf überlebst du einen tödlichen Treffer mit wenigen Lebenspunkten und wirst von allen Effekten geheilt, die über mehrere Züge Schaden verursachen (z. B. Blutung, Vergiftung). Der nächste Treffer wird dich wahrscheinlich endgültig töten, aber bis zu deinem nächsten Zug helfen dir verbesserte Abwehrwerte, am Leben zu bleiben."
 	}
 	{
 		en = "Immunity against being stunned."
-		de = ""
+		de = "Immun gegen Betäubung."
 	}
 	{
 		en = "Unlock two extra bag slots to carry all your favorite things. Items placed in bags no longer give a penalty to Maximum Fatigue, except for two-handed weapons."
-		de = ""
+		de = "Schaltet zwei zusätzliche Taschenplätze für all deine Lieblingsstücke frei. Gegenstände in Taschen verringern deine Ausdauer nicht mehr, mit Ausnahme von Zweihandwaffen."
 	}
 	{
 		// Student = "Everything can be learned if you put your mind to it. Gain additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the \'Manhunters\' origin, your indebted get the perk point refunded at the seventh character level.",
 		mode = "pattern"
-		en = "Everything can be learned if you put your mind to it. Gain additional [color=<this.Const.UI.Color.PositiveValue>]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the 'Manhunters' origin, your indebted get the perk point refunded at the seventh character level."
-		de = ""
+		en = "Everything can be learned if you put your mind to it. Gain additional <v1:val_tag> experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the 'Manhunters' origin, your indebted get the perk point refunded at the seventh character level."
+		de = "Man kann alles lernen, wenn man nur will. Erhalte <v1> mehr Erfahrung aus Kämpfen. Auf Stufe 11 erhältst du einen zusätzlichen Talentpunkt, und dieses Talent verliert seine Wirkung.\n\nIm Startszenario 'Menschenjäger' erhalten deine Schuldsklaven den Talentpunkt schon auf Stufe 7 zurück."
 	}
 	{
 		en = "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents."
-		de = ""
+		de = "Das Söldnerleben fällt leicht, wenn man ein Naturtalent ist. Erhalte sofort eine Attributsteigerung mit den höchstmöglichen Werten, aber ohne Begabungen."
 	}
 	{
 		// Zweihander = "Fatigue costs for all two-handed weapon skills are reduced by [color=" + this.Const.UI.Color.NegativeValue + "]-20%[/color].",
 		mode = "pattern"
-		en = "Fatigue costs for all two-handed weapon skills are reduced by [color=<this.Const.UI.Color.NegativeValue>]-20%[/color]."
-		de = ""
+		en = "Fatigue costs for all two-handed weapon skills are reduced by <v1:val_tag>."
+		de = "Alle Fähigkeiten mit Zweihandwaffen kosten <v1> Erschöpfung."
 	}
 	{
 		// Pathfinder = "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=" + this.Const.UI.Color.NegativeValue + "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
 		mode = "pattern"
-		en = "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=<this.Const.UI.Color.NegativeValue>]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore."
-		de = ""
+		en = "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by <v1:val_tag> to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore."
+		de = "Lerne, dich in schwierigem Gelände zu bewegen. Die Aktionspunktkosten für Bewegung verändern sich in jedem Gelände um <v1>, auf mindestens 2 Aktionspunkte pro Feld, und die Erschöpfungskosten halbieren sich. Höhenunterschiede kosten keine zusätzlichen Aktionspunkte mehr."
 	}
 	{
 		// FortifiedMind = "An iron will is not swayed from the true path easily. Resolve is increased by [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color].",
 		mode = "pattern"
-		en = "An iron will is not swayed from the true path easily. Resolve is increased by [color=<this.Const.UI.Color.PositiveValue>]25%[/color]."
-		de = ""
+		en = "An iron will is not swayed from the true path easily. Resolve is increased by <v1:val_tag>."
+		de = "Ein starker Wille lässt sich nicht so leicht vom rechten Weg abbringen. Deine Willenskraft steigt um <v1>."
 	}
 	{
 		// Captain = "Use a sergeant on the battlefield as an extension of your leadership and to keep everyone in line. Allies at a range of 5 tiles or less will get [color=" + this.Const.UI.Color.PositiveValue + "]15%[/color] of this character\'s Resolve as a bonus added to their own, up to a maximum of this character\'s Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus.",
 		mode = "pattern"
-		en = "Use a sergeant on the battlefield as an extension of your leadership and to keep everyone in line. Allies at a range of 5 tiles or less will get [color=<this.Const.UI.Color.PositiveValue>]15%[/color] of this character's Resolve as a bonus added to their own, up to a maximum of this character's Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus."
-		de = ""
+		en = "Use a sergeant on the battlefield as an extension of your leadership and to keep everyone in line. Allies at a range of 5 tiles or less will get <v1:val_tag> of this character's Resolve as a bonus added to their own, up to a maximum of this character's Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus."
+		de = "Setze auf dem Schlachtfeld einen Feldwebel als deinen verlängerten Arm ein, der alle auf Linie hält. Verbündete im Umkreis von 5 Feldern erhalten <v1> der Willenskraft dieses Charakters als Bonus auf ihre eigene, höchstens aber bis zur Willenskraft dieses Charakters.\n\nNicht stapelbar: Es zählt der Feldwebel mit der höchsten Willenskraft."
 	}
 	{
 		en = "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits."
-		de = ""
+		de = "Ein geborener Anführer bringt seine Männer dazu, über sich hinauszuwachsen. Verbündete beginnen jeden Kampf mit der Moral 'Siegessicher', sofern ihre Eigenschaften es zulassen."
 	}
 	{
 		en = "I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instead."
-		de = ""
+		de = "Das bin ich gewohnt. Dieser Charakter erhält keinen Abwehrabzug mehr, wenn er von Gegnern umzingelt ist. Hat ein Angreifer das Talent 'Hinterhältig', hebt sich dessen Wirkung auf, und stattdessen gilt der normale Abwehrabzug."
 	}
 	{
 		// Recover = "Unlocks the \'Recover\' skill which allows for resting a turn in order to reduce accumulated Fatigue by [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color].",
 		mode = "pattern"
-		en = "Unlocks the 'Recover' skill which allows for resting a turn in order to reduce accumulated Fatigue by [color=<this.Const.UI.Color.NegativeValue>]50%[/color]."
-		de = ""
+		en = "Unlocks the 'Recover' skill which allows for resting a turn in order to reduce accumulated Fatigue by <v1:val_tag>."
+		de = "Schaltet die Fähigkeit 'Erholung' frei, mit der du einen Zug lang ausruhst, um deine angesammelte Erschöpfung um <v1> zu senken."
 	}
 	{
 		// Backstabber = "Honor doesn\'t win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] for each ally surrounding and distracting your target.",
 		mode = "pattern"
-		en = "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=<this.Const.UI.Color.PositiveValue>]+10%[/color] for each ally surrounding and distracting your target."
-		de = ""
+		en = "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to <v1:val_tag> for each ally surrounding and distracting your target."
+		de = "Mit Ehre gewinnt man keine Kämpfe, sondern indem man den Feind da trifft, wo es wehtut. Der Bonus auf die Trefferchance im Nahkampf verdoppelt sich auf <v1> für jeden Verbündeten, der dein Ziel umzingelt und ablenkt."
 	}
 	{
 		// LoneWolf = "I work best alone. With no ally within 3 tiles of distance, gain a [color=" + this.Const.UI.Color.PositiveValue + "]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.",
 		mode = "pattern"
-		en = "I work best alone. With no ally within 3 tiles of distance, gain a [color=<this.Const.UI.Color.PositiveValue>]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve."
-		de = ""
+		en = "I work best alone. With no ally within 3 tiles of distance, gain a <v1:val_tag> bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve."
+		de = "Allein arbeite ich am besten. Ist kein Verbündeter im Umkreis von 3 Feldern, erhältst du einen Bonus von <v1> auf Nahkampf, Fernkampf, Nahabwehr, Fernabwehr und Willenskraft."
 	}
 	{
 		// ReachAdvantage = "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=" + this.Const.UI.Color.PositiveValue + "]+5[/color], up to a maximum of 5 stacks, until this character\'s next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.",
 		mode = "pattern"
-		en = "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=<this.Const.UI.Color.PositiveValue>]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks."
-		de = ""
+		en = "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by <v1:val_tag>, up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks."
+		de = "Lerne, die überlegene Reichweite großer Waffen zu nutzen, damit der Feind gar nicht erst nah genug für einen guten Treffer herankommt.\n\nJeder Treffer mit einer zweihändigen Nahkampfwaffe gibt dir einen Stapel 'Reichweitenvorteil', der deine Nahabwehr bis zu deinem nächsten Zug um <v1> erhöht, bis zu einem Maximum von 5 Stapeln. Ein einzelner Angriff, der mehrere Ziele trifft, kann mehrere Stapel auf einmal geben.\n\nSteckst du deine Waffe weg, verlierst du alle Stapel."
 	}
 	{
 		// Overwhelm = "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the \'Overwhelmed\' status effect which lowers both Melee Skill and Ranged Skill by [color=" + this.Const.UI.Color.NegativeValue + "]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
 		mode = "pattern"
-		en = "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=<this.Const.UI.Color.NegativeValue>]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack."
-		de = ""
+		en = "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by <v1:val_tag> for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack."
+		de = "Nutze deine hohe Initiative und überwältige den Feind mit deinen Angriffen, damit er selbst kaum noch wirksam angreifen kann!\n\nJeder Angriff auf einen Gegner, der in der aktuellen Runde nach dir am Zug ist, belegt ihn mit dem Statuseffekt 'Überwältigt', auch wenn der Angriff verfehlt. Der Effekt senkt Nahkampf und Fernkampf für einen Zug um <v1>.\n\nDer Effekt stapelt sich mit jedem Angriff, und ein einziger Angriff kann mehrere Ziele zugleich damit belegen."
 	}
 	{
 		// SpecBow = "Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=" + this.Const.UI.Color.PositiveValue + "]+1[/color].",
 		mode = "pattern"
-		en = "Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=<this.Const.UI.Color.PositiveValue>]+1[/color]."
-		de = ""
+		en = "Master the art of archery and pelting your opponents with arrows from afar. Skills build up <v1:val_tag> less Fatigue.\n\nView range and maximum firing range with bows is increased by <v2:val_tag>."
+		de = "Meistere die Kunst des Bogenschießens und decke deine Gegner aus der Ferne mit Pfeilen ein. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nSichtweite und maximale Schussweite mit Bögen steigen um <v2>."
 	}
 	{
 		// SpecCrossbow = "Master crossbows and firearms, and learn where to aim best. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nAn additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require [color=" + this.Const.UI.Color.NegativeValue + "]6[/color] Action Points to reload and can be fired every turn instead of every other turn.",
 		mode = "pattern"
-		en = "Master crossbows and firearms, and learn where to aim best. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nAn additional [color=<this.Const.UI.Color.PositiveValue>]20%[/color] of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require [color=<this.Const.UI.Color.NegativeValue>]6[/color] Action Points to reload and can be fired every turn instead of every other turn."
-		de = ""
+		en = "Master crossbows and firearms, and learn where to aim best. Skills build up <v1:val_tag> less Fatigue.\n\nAn additional <v2:val_tag> of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require <v3:val_tag> Action Points to reload and can be fired every turn instead of every other turn."
+		de = "Meistere Armbrüste und Feuerwaffen und lerne, wohin man am besten zielt. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nArmbrüste erhalten zusätzlich <v2> Rüstungsdurchschlag.\n\nHandbüchsen brauchen zum Nachladen nur noch <v3> Aktionspunkte und können jeden Zug abgefeuert werden statt nur jeden zweiten."
 	}
 	{
 		// SpecThrowing = "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nDamage is increased by [color=" + this.Const.UI.Color.PositiveValue + "]30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] when attacking at 3 tiles of distance.",
 		mode = "pattern"
-		en = "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nDamage is increased by [color=<this.Const.UI.Color.PositiveValue>]30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=<this.Const.UI.Color.PositiveValue>]20%[/color] when attacking at 3 tiles of distance."
-		de = ""
+		en = "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up <v1:val_tag> less Fatigue.\n\nDamage is increased by <v2:val_tag> when attacking at 2 tiles of distance.\n\nDamage is increased by <v3:val_tag> when attacking at 3 tiles of distance."
+		de = "Meistere Wurfwaffen, um den Feind zu verwunden oder zu töten, bevor er überhaupt nahe kommt. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nBei Angriffen auf 2 Felder Entfernung steigt der Schaden um <v2>.\n\nBei Angriffen auf 3 Felder Entfernung steigt der Schaden um <v3>."
 	}
 	{
 		// SpecAxe = "Master combat with axes and destroying shields. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] when used with axes.\n\nRound Swing gains [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
-		en = "Master combat with axes and destroying shields. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=<this.Const.UI.Color.PositiveValue>]50%[/color] when used with axes.\n\nRound Swing gains [color=<this.Const.UI.Color.PositiveValue>]+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent."
-		de = ""
+		en = "Master combat with axes and destroying shields. Skills build up <v1:val_tag> less Fatigue.\n\nSplit Shield damage to shields is increased by <v2:val_tag> when used with axes.\n\nRound Swing gains <v3:val_tag> chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent."
+		de = "Meistere den Kampf mit Äxten und das Zerstören von Schilden. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Schild spalten' verursacht mit Äxten <v2> mehr Schaden an Schilden.\n\n'Rundumschwung' erhält <v3> Trefferchance.\n\nDie Langaxt hat keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecCleaver = "Master cleavers to inflict gruesome wounds. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=" + this.Const.UI.Color.PositiveValue + "]10[/color] and [color=" + this.Const.UI.Color.PositiveValue + "]20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.",
 		mode = "pattern"
-		en = "Master cleavers to inflict gruesome wounds. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=<this.Const.UI.Color.PositiveValue>]10[/color] and [color=<this.Const.UI.Color.PositiveValue>]20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit."
-		de = ""
+		en = "Master cleavers to inflict gruesome wounds. Skills build up <v1:val_tag> less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to <v2:val_tag> and <v3:val_tag> per turn, respectively.\n\nDisarm only has half the penalty to hit."
+		de = "Meistere Hackmesser, um grausige Wunden zu schlagen. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nDer Blutungsschaden von Hackmessern und Peitschen verdoppelt sich auf <v2> beziehungsweise <v3> pro Zug.\n\n'Entwaffnen' hat nur noch den halben Abzug auf die Trefferchance."
 	}
 	{
 		// SpecDagger = "Master swift and deadly daggers. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nStab, Puncture, Deathblow, Perforate, and Skewer have a reduced Action Point cost, potentially allowing for an additional attack each turn.",
 		mode = "pattern"
-		en = "Master swift and deadly daggers. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nStab, Puncture, Deathblow, Perforate, and Skewer have a reduced Action Point cost, potentially allowing for an additional attack each turn."
-		de = ""
+		en = "Master swift and deadly daggers. Skills build up <v1:val_tag> less Fatigue.\n\nStab, Puncture, Deathblow, Perforate, and Skewer have a reduced Action Point cost, potentially allowing for an additional attack each turn."
+		de = "Meistere schnelle und tödliche Dolche. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Stechen', 'Durchbohren', 'Todesstoß', 'Durchstechen' und 'Aufspießen' kosten weniger Aktionspunkte, was einen zusätzlichen Angriff pro Zug ermöglichen kann."
 	}
 	{
 		// SpecSword = "Master the art of swordfighting and using your opponent\'s mistakes to your advantage. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit.",
 		mode = "pattern"
-		en = "Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=<this.Const.UI.Color.NegativeValue>]50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=<this.Const.UI.Color.PositiveValue>]+5%[/color] chance to hit."
-		de = ""
+		en = "Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up <v1:val_tag> less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a <v2:val_tag> lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain <v3:val_tag> chance to hit."
+		de = "Meistere die Kunst des Schwertkampfs und nutze die Fehler deines Gegners zu deinem Vorteil. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Riposte' hat keinen Abzug mehr auf die Trefferchance.\n\n'Aufschlitzen' verursacht Verletzungen schon ab einer um <v2> niedrigeren Schwelle.\n\n'Spalten' und 'Schwingen' haben keinen Abzug mehr auf die Trefferchance und erhalten <v3> Trefferchance."
 	}
 	{
 		// SpecSpear = "Master fighting with spears and keeping the enemy at bay. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
-		en = "Master fighting with spears and keeping the enemy at bay. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent."
-		de = ""
+		en = "Master fighting with spears and keeping the enemy at bay. Skills build up <v1:val_tag> less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent."
+		de = "Meistere den Kampf mit Speeren und halte dir den Feind vom Leib. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Speerwall' endet nicht mehr, wenn ein Gegner ihn überwindet. Stattdessen kannst du ihn weiter einsetzen und erhältst weiterhin Gelegenheitsangriffe auf jeden weiteren Gegner, der in deine Kontrollzone eindringen will.\n\nSpetum und Kriegsgabel haben keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecPolearm = "Master polearms and keeping the enemy at bay. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=" + this.Const.UI.Color.NegativeValue + "]5[/color], and no longer have a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
-		en = "Master polearms and keeping the enemy at bay. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=<this.Const.UI.Color.NegativeValue>]5[/color], and no longer have a penalty for attacking targets directly adjacent."
-		de = ""
+		en = "Master polearms and keeping the enemy at bay. Skills build up <v1:val_tag> less Fatigue.\n\nPolearm skills have their Action Point cost reduced to <v2:val_tag>, and no longer have a penalty for attacking targets directly adjacent."
+		de = "Meistere Stangenwaffen und halte dir den Feind vom Leib. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nFähigkeiten mit Stangenwaffen kosten nur noch <v2> Aktionspunkte und haben keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecHammer = "Master hammers and fighting against heavily armored opponents. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nDestroy Armor and Demolish Armor inflict [color=" + this.Const.UI.Color.PositiveValue + "]33%[/color] more damage against armor.\n\nShatter gains [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
-		en = "Master hammers and fighting against heavily armored opponents. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nDestroy Armor and Demolish Armor inflict [color=<this.Const.UI.Color.PositiveValue>]33%[/color] more damage against armor.\n\nShatter gains [color=<this.Const.UI.Color.PositiveValue>]+5%[/color] chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent."
-		de = ""
+		en = "Master hammers and fighting against heavily armored opponents. Skills build up <v1:val_tag> less Fatigue.\n\nDestroy Armor and Demolish Armor inflict <v2:val_tag> more damage against armor.\n\nShatter gains <v3:val_tag> chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent."
+		de = "Meistere Hämmer und den Kampf gegen schwer gepanzerte Gegner. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Rüstung zerstören' und 'Rüstung zertrümmern' verursachen <v2> mehr Schaden an Rüstung.\n\n'Zerschmettern' erhält <v3> Trefferchance.\n\nDer Stangenhammer hat keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecMace = "Master maces to beat your opponents into submission, armored or not. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=" + this.Const.UI.Color.PositiveValue + "]100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
-		en = "Master maces to beat your opponents into submission, armored or not. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=<this.Const.UI.Color.PositiveValue>]100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent."
-		de = ""
+		en = "Master maces to beat your opponents into submission, armored or not. Skills build up <v1:val_tag> less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a <v2:val_tag> chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent."
+		de = "Meistere Streitkolben, um deine Gegner in die Knie zu zwingen, ob gepanzert oder nicht. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Zu Boden schlagen', 'Zu Boden stoßen' und 'Zu Boden strecken' betäuben das Ziel mit einer Chance von <v2>, sofern es nicht immun ist.\n\nDer Stangenkolben hat keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecFlail = "Master flails and circumvent your opponent\'s shield. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] of armor on head hits.\n\nThresh gains [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit."
 		mode = "pattern"
-		en = "Master flails and circumvent your opponent's shield. Skills build up [color=<this.Const.UI.Color.NegativeValue>]25%[/color] less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional [color=<this.Const.UI.Color.PositiveValue>]+10%[/color] of armor on head hits.\n\nThresh gains [color=<this.Const.UI.Color.PositiveValue>]+5%[/color] chance to hit."
-		de = ""
+		en = "Master flails and circumvent your opponent's shield. Skills build up <v1:val_tag> less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional <v2:val_tag> of armor on head hits.\n\nThresh gains <v3:val_tag> chance to hit."
+		de = "Meistere Flegel und umgehe den Schild deines Gegners. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Kopfschlag' und 'Hagelschlag' ignorieren den Abwehrbonus von Schilden.\n\n'Schmettern' erhält bei Kopftreffern zusätzlich <v2> Rüstungsdurchschlag.\n\n'Dreschen' erhält <v3> Trefferchance."
 	}
 	{
 		en = "Click to focus party"
