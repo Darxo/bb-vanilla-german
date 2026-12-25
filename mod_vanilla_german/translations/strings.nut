@@ -2464,1643 +2464,1647 @@ local pairs = [
 	}
 	{
 		en = "Stormy Sea"
-		de = ""
+		de = "Sturmsee"
 	}
 	{
 		en = "Kraken's Refuge"
-		de = ""
+		de = "Krakenzuflucht"
 	}
 	{
 		en = "White Horses Sea"
-		de = ""
+		de = "Schaumkronensee"
 	}
 	{
 		en = "Thousand Gulls Sea"
-		de = ""
+		de = "Tausendvogelmeer"
 	}
 	{
 		en = "Deep Depths"
-		de = ""
+		de = "Tiefste Tiefen"
 	}
 	{
 		en = "Rainy Ocean"
-		de = ""
+		de = "Regenmeer"
 	}
 	{
 		en = "Unbound Ocean"
-		de = ""
+		de = "Entfesseltes Meer"
 	}
 	{
 		en = "Tempest Ocean"
-		de = ""
+		de = "Orkanmeer"
 	}
 	{
 		en = "Thunder Sea"
-		de = ""
+		de = "Donnermeer"
 	}
 	{
 		en = "Great Sea"
-		de = ""
+		de = "Weites Meer"
 	}
 	{
 		en = "Surging Sea"
-		de = ""
+		de = "Wogende See"
 	}
 	{
 		en = "Pearl Sea"
-		de = ""
+		de = "Perlenmeer"
 	}
 	{
 		en = "Howling Sea"
-		de = ""
+		de = "Heulende See"
 	}
 	{
 		en = "Cruel Sea"
-		de = ""
+		de = "Grausame See"
 	}
 	{
 		en = "Arching Tides Ocean"
-		de = ""
+		de = "Gezeitenmeer"
 	}
 	{
 		en = "Whispering Waves Sea"
-		de = ""
+		de = "Meer der Wispernden Wellen"
 	}
 	{
 		en = "Soft Ripple Sea"
-		de = ""
+		de = "Sanftes Wellenmeer"
 	}
 	{
 		en = "Green Sea"
-		de = ""
+		de = "Smaragdmeer"
 	}
 	{
 		en = "Sea of Turning Tides"
-		de = ""
+		de = "Meer der Wechselnden Gezeiten"
 	}
 	{
 		en = "Wailing Ocean"
-		de = ""
+		de = "Klagendes Meer"
 	}
 	{
 		en = "Foamy Shallows"
-		de = ""
+		de = "Schaumige Untiefen"
 	}
 	{
 		en = "Murky Tide Ocean"
-		de = ""
+		de = "Dunkelflutmeer"
 	}
 	{
 		en = "Shimmering Expanse"
-		de = ""
+		de = "Schimmernde Weite"
 	}
 	{
 		en = "Azure Expanse"
-		de = ""
+		de = "Azurblaue Weite"
 	}
 	{
 		en = "The Raging Gulf"
-		de = ""
+		de = "Tobender Golf"
 	}
 	{
 		en = "The Shimmering Depths"
-		de = ""
+		de = "Schimmernde Tiefen"
 	}
 	{
 		en = "Vendland"
-		de = ""
+		de = "Wendland"
 	}
 	{
 		en = "Speedwell Fields"
-		de = ""
+		de = "Ehrenpreisfelder"
 	}
 	{
 		en = "Plainshire"
-		de = ""
+		de = "Flachland"
 	}
 	{
 		en = "Vinland"
-		de = ""
+		de = "Vinland"
 	}
 	{
 		en = "Lowlands"
-		de = ""
+		de = "Tiefland"
 	}
 	{
 		en = "Windlands"
-		de = ""
+		de = "Windlande"
 	}
 	{
 		en = "Wide Watch"
-		de = ""
+		de = "Weitwacht"
 	}
 	{
 		en = "Glaucious Domain"
-		de = ""
+		de = "Blaugrund"
 	}
 	{
 		en = "Rich Meadows"
-		de = ""
+		de = "Satte Wiesen"
 	}
 	{
 		en = "Markland"
-		de = ""
+		de = "Markland"
 	}
 	{
 		en = "Fast Clouds County"
-		de = ""
+		de = "Wolkenflug"
 	}
 	{
 		en = "Fairdale"
-		de = ""
+		de = "Wonnetal"
 	}
 	{
 		en = "Fleetfeet's Range"
-		de = ""
+		de = "Flinkbeins Weite"
 	}
 	{
 		en = "Wanderer's Boon"
-		de = ""
+		de = "Wanderers Segen"
 	}
 	{
 		en = "Valeshire"
-		de = ""
+		de = "Talland"
 	}
 	{
 		en = "Ridland"
-		de = ""
+		de = "Ridland"
 	}
 	{
 		en = "Greenfold"
-		de = ""
+		de = "Grasgrund"
 	}
 	{
 		en = "Hogfolk"
-		de = ""
+		de = "Borstenvolk"
 	}
 	{
 		en = "Durum"
-		de = ""
+		de = "Durum"
 	}
 	{
 		en = "Shallowford"
-		de = ""
+		de = "Flachfurt"
 	}
 	{
 		en = "Two Fields"
-		de = ""
+		de = "Zweifelden"
 	}
 	{
 		en = "Kingmill"
-		de = ""
+		de = "Krongut"
 	}
 	{
 		en = "Minceacre"
-		de = ""
+		de = "Hackacker"
 	}
 	{
 		en = "Glendale"
-		de = ""
+		de = "Engtal"
 	}
 	{
 		en = "Brillfold"
-		de = ""
+		de = "Glanzgrund"
 	}
 	{
 		en = "Kindon"
-		de = ""
+		de = "Kindon"
 	}
 	{
 		en = "Greenmere"
-		de = ""
+		de = "Wiesensee"
 	}
 	{
 		en = "Mooseridge"
-		de = ""
+		de = "Elchkamm"
 	}
 	{
 		en = "Altmark"
-		de = ""
+		de = "Altmark"
 	}
 	{
 		en = "Neumark"
-		de = ""
+		de = "Neumark"
 	}
 	{
 		en = "Fair Range"
-		de = ""
+		de = "Liebliche Weite"
 	}
 	{
 		en = "Middlemark"
-		de = ""
+		de = "Mittelmark"
 	}
 	{
 		en = "Grasslands"
-		de = ""
+		de = "Grasland"
 	}
 	{
 		en = "Moss Valley"
-		de = ""
+		de = "Moostal"
 	}
 	{
 		en = "Wideacre"
-		de = ""
+		de = "Breitacker"
 	}
 	{
 		en = "Southbloom"
-		de = ""
+		de = "Sommerflor"
 	}
 	{
 		en = "Dawnland"
-		de = ""
+		de = "Morgenrot"
 	}
 	{
 		en = "Oak Wood Meadows"
-		de = ""
+		de = "Eichenwiesen"
 	}
 	{
 		en = "Southwind Acres"
-		de = ""
+		de = "Sommerwindfelder"
 	}
 	{
 		en = "Meadowcove"
-		de = ""
+		de = "Wiesenbucht"
 	}
 	{
 		en = "Willow's Fields"
-		de = ""
+		de = "Weidenfelder"
 	}
 	{
 		en = "Grand View Pastures"
-		de = ""
+		de = "Weitblickweiden"
 	}
 	{
 		en = "Nightingale Valley"
-		de = ""
+		de = "Nachtigallental"
 	}
 	{
 		en = "Silversage Fields"
-		de = ""
+		de = "Silbersalbeifelder"
 	}
 	{
 		en = "Heartsong's Range"
-		de = ""
+		de = "Herzliedgrund"
 	}
 	{
 		en = "Black Marshes"
-		de = ""
+		de = "Schwarzmoor"
 	}
 	{
 		en = "Dead Ponds"
-		de = ""
+		de = "Totenweiher"
 	}
 	{
 		en = "Tar Fields"
-		de = ""
+		de = "Teerfelder"
 	}
 	{
 		en = "Peatfold"
-		de = ""
+		de = "Torfgrund"
 	}
 	{
 		en = "Suffocating Bog"
-		de = ""
+		de = "Erstickender Sumpf"
 	}
 	{
 		en = "Eerie Marshes"
-		de = ""
+		de = "Schaurige Marschen"
 	}
 	{
 		en = "Black Morass"
-		de = ""
+		de = "Schwarzer Morast"
 	}
 	{
 		en = "Sticky Wallow"
-		de = ""
+		de = "Klebrige Suhle"
 	}
 	{
 		en = "Dreaded Mire"
-		de = ""
+		de = "Angstmoor"
 	}
 	{
 		en = "Murky Swamplands"
-		de = ""
+		de = "Finstersumpf"
 	}
 	{
 		en = "Mortun"
-		de = ""
+		de = "Mortun"
 	}
 	{
 		en = "Blackfan"
-		de = ""
+		de = "Schwarzfenn"
 	}
 	{
 		en = "Gallowsbog"
-		de = ""
+		de = "Galgensumpf"
 	}
 	{
 		en = "Dungslump"
-		de = ""
+		de = "Mistgrube"
 	}
 	{
 		en = "Houndsmarsh"
-		de = ""
+		de = "Hundsmoor"
 	}
 	{
 		en = "Shipreath Marsh"
-		de = ""
+		de = "Schiffbruchmarsch"
 	}
 	{
 		en = "Cursed Lands"
-		de = ""
+		de = "Verfluchte Lande"
 	}
 	{
 		en = "Grimdowns"
-		de = ""
+		de = "Grimmsenke"
 	}
 	{
 		en = "The Reeds"
-		de = ""
+		de = "Schilfland"
 	}
 	{
 		en = "Froghold"
-		de = ""
+		de = "Froschfeste"
 	}
 	{
 		en = "Spidergrove"
-		de = ""
+		de = "Spinnenhain"
 	}
 	{
 		en = "Duke's Demise"
-		de = ""
+		de = "Herzogs Ende"
 	}
 	{
 		en = "Bottomless Pits"
-		de = ""
+		de = "Bodenlose Gruben"
 	}
 	{
 		en = "Poisonbreath Marshes"
-		de = ""
+		de = "Gifthauchmoor"
 	}
 	{
 		en = "Froglickers Grove"
-		de = ""
+		de = "Froschleckerhain"
 	}
 	{
 		en = "Deadbottom"
-		de = ""
+		de = "Totengrund"
 	}
 	{
 		en = "The Wetlands"
-		de = ""
+		de = "Feuchtlande"
 	}
 	{
 		en = "The Marshlands"
-		de = ""
+		de = "Marschland"
 	}
 	{
 		en = "Black Mud"
-		de = ""
+		de = "Schwarzschlamm"
 	}
 	{
 		en = "Desolate Moor"
-		de = ""
+		de = "Trostloses Moor"
 	}
 	{
 		en = "Black Fumes Polder"
-		de = ""
+		de = "Schwarzdunstpolder"
 	}
 	{
 		en = "Endless Polder"
-		de = ""
+		de = "Endloser Polder"
 	}
 	{
 		en = "Peat Basin"
-		de = ""
+		de = "Torfbecken"
 	}
 	{
 		en = "Riverland Glades"
-		de = ""
+		de = "Flussauen"
 	}
 	{
 		en = "Southland Bowels"
-		de = ""
+		de = "Moorschlund"
 	}
 	{
 		en = "Azure Marsh"
-		de = ""
+		de = "Azurmarsch"
 	}
 	{
 		en = "Thousand Mirrors Bog"
-		de = ""
+		de = "Tausendspiegelmoor"
 	}
 	{
 		en = "The Narrow Quag"
-		de = ""
+		de = "Schmaler Morast"
 	}
 	{
 		en = "Glades of Decay"
-		de = ""
+		de = "Moderlichtungen"
 	}
 	{
 		en = "Ashen Wetlands"
-		de = ""
+		de = "Aschemoor"
 	}
 	{
 		en = "Savage Bog"
-		de = ""
+		de = "Wildes Moor"
 	}
 	{
 		en = "Mire of the Whisp"
-		de = ""
+		de = "Irrlichtmoor"
 	}
 	{
 		en = "Forbidden Waters"
-		de = ""
+		de = "Verbotene Wasser"
 	}
 	{
 		en = "Dreadmoor"
-		de = ""
+		de = "Schreckensmoor"
 	}
 	{
 		en = "Bonefold Barrow"
-		de = ""
+		de = "Knochengrab"
 	}
 	{
 		en = "Knight's Axe Hills"
-		de = ""
+		de = "Ritteraxtkuppen"
 	}
 	{
 		en = "Skullsbreath Mound"
-		de = ""
+		de = "Totenhauchkuppe"
 	}
 	{
 		en = "Ancient Knolls"
-		de = ""
+		de = "Uralte Kuppen"
 	}
 	{
 		en = "Oldlock Hills"
-		de = ""
+		de = "Altschlosskuppen"
 	}
 	{
 		en = "The Hummocks"
-		de = ""
+		de = "Buckelland"
 	}
 	{
 		en = "Knowesfold"
-		de = ""
+		de = "Kuppengrund"
 	}
 	{
 		en = "Ancient Cairns"
-		de = ""
+		de = "Uralte Steinmale"
 	}
 	{
 		en = "Humming Hills"
-		de = ""
+		de = "Summende Kuppen"
 	}
 	{
 		en = "Sharp Rocks"
-		de = ""
+		de = "Scharfe Felsen"
 	}
 	{
 		en = "Misty Barrows"
-		de = ""
+		de = "Nebelkuppen"
 	}
 	{
 		en = "Boulderhills"
-		de = ""
+		de = "Felskuppen"
 	}
 	{
 		en = "Scree Barrows"
-		de = ""
+		de = "Schotterkuppen"
 	}
 	{
 		en = "Bed Load Knolls"
-		de = ""
+		de = "Kiesbettkuppen"
 	}
 	{
 		en = "Ghost Hills"
-		de = ""
+		de = "Geisterkuppen"
 	}
 	{
 		en = "Banshee Mounds"
-		de = ""
+		de = "Bansheekuppen"
 	}
 	{
 		en = "Shinglehumps"
-		de = ""
+		de = "Kieselbuckel"
 	}
 	{
 		en = "Earthwatch Hills"
-		de = ""
+		de = "Erdwachtkuppen"
 	}
 	{
 		en = "Giant's Pebbles"
-		de = ""
+		de = "Riesenkiesel"
 	}
 	{
 		en = "Buried Snake Hills"
-		de = ""
+		de = "Schlangengrabkuppen"
 	}
 	{
 		en = "Skullslide Hills"
-		de = ""
+		de = "Totenkopfhalden"
 	}
 	{
 		en = "Rustcave Hills"
-		de = ""
+		de = "Rostgrottenkuppen"
 	}
 	{
 		en = "Witchmount Hills"
-		de = ""
+		de = "Hexenberge"
 	}
 	{
 		en = "Juniper Hills"
-		de = ""
+		de = "Wacholderkuppen"
 	}
 	{
 		en = "White Goat Mounds"
-		de = ""
+		de = "Schneeziegenkuppen"
 	}
 	{
 		en = "Barum"
-		de = ""
+		de = "Barum"
 	}
 	{
 		en = "The Reach"
-		de = ""
+		de = "Weitland"
 	}
 	{
 		en = "Whispering Hills"
-		de = ""
+		de = "Wispernde Kuppen"
 	}
 	{
 		en = "The Bronze Hills"
-		de = ""
+		de = "Bronzekuppen"
 	}
 	{
 		en = "Willowshire Hillside"
-		de = ""
+		de = "Weidenhang"
 	}
 	{
 		en = "The Scarlet Hills"
-		de = ""
+		de = "Scharlachkuppen"
 	}
 	{
 		en = "Giant's Slopes"
-		de = ""
+		de = "Riesenhang"
 	}
 	{
 		en = "The Gloomy Hills"
-		de = ""
+		de = "Finstere Kuppen"
 	}
 	{
 		en = "The Collapsing Hills"
-		de = ""
+		de = "Wankende Kuppen"
 	}
 	{
 		en = "Bleak Forest"
-		de = ""
+		de = "Trostloser Wald"
 	}
 	{
 		en = "Dire Woods"
-		de = ""
+		de = "Grimmwald"
 	}
 	{
 		en = "Dismal Woods"
-		de = ""
+		de = "Trauerwald"
 	}
 	{
 		en = "Dusky Forest"
-		de = ""
+		de = "Zwielichtwald"
 	}
 	{
 		en = "Scoundrels' Forest"
-		de = ""
+		de = "Schurkenforst"
 	}
 	{
 		en = "Boar Woods"
-		de = ""
+		de = "Eberwald"
 	}
 	{
 		en = "Bandit's Rest"
-		de = ""
+		de = "Banditenrast"
 	}
 	{
 		en = "Splinterdale"
-		de = ""
+		de = "Splittertal"
 	}
 	{
 		en = "Spiderwood"
-		de = ""
+		de = "Spinnenwald"
 	}
 	{
 		en = "Tickbrake"
-		de = ""
+		de = "Zeckendickicht"
 	}
 	{
 		en = "Druid's Grove"
-		de = ""
+		de = "Druidenhain"
 	}
 	{
 		en = "Brittle Branch Woods"
-		de = ""
+		de = "Morschholzwald"
 	}
 	{
 		en = "White Wolf's Home"
-		de = ""
+		de = "Schneewolfrevier"
 	}
 	{
 		en = "Ravenhold"
-		de = ""
+		de = "Rabenfeste"
 	}
 	{
 		en = "Needlegrove"
-		de = ""
+		de = "Nadelhain"
 	}
 	{
 		en = "Rustling Thicket"
-		de = ""
+		de = "Raschelndes Dickicht"
 	}
 	{
 		en = "Mossy Pine Woods"
-		de = ""
+		de = "Mooskiefernwald"
 	}
 	{
 		en = "Crows Nest"
-		de = ""
+		de = "Rabennest"
 	}
 	{
 		en = "Black Forest"
-		de = ""
+		de = "Schwarzwald"
 	}
 	{
 		en = "Prowlers' Woods"
-		de = ""
+		de = "Schleicherwald"
 	}
 	{
 		en = "Gloomy Woods"
-		de = ""
+		de = "Finsterwald"
 	}
 	{
 		en = "Wolfwood"
-		de = ""
+		de = "Wolfswald"
 	}
 	{
 		en = "Black Woods"
-		de = ""
+		de = "Schwarzforst"
 	}
 	{
 		en = "Murmuring Woods"
-		de = ""
+		de = "Murmelwald"
 	}
 	{
 		en = "Dark Thorn Wilds"
-		de = ""
+		de = "Dunkeldornwildnis"
 	}
 	{
 		en = "Hedgehog Thicket"
-		de = ""
+		de = "Igeldickicht"
 	}
 	{
 		en = "Misty Covert"
-		de = ""
+		de = "Nebeldickicht"
 	}
 	{
 		en = "Borderdale"
-		de = ""
+		de = "Grenztal"
 	}
 	{
 		en = "Temple Grove"
-		de = ""
+		de = "Tempelhain"
 	}
 	{
 		en = "Wretched Woods"
-		de = ""
+		de = "Elendswald"
 	}
 	{
 		en = "Elder Woods"
-		de = ""
+		de = "Ahnenwald"
 	}
 	{
 		en = "Deep Covert"
-		de = ""
+		de = "Tiefes Dickicht"
 	}
 	{
 		en = "Macaw Woods"
-		de = ""
+		de = "Papageienwald"
 	}
 	{
 		en = "Hexenwald"
-		de = ""
+		de = "Hexenwald"
 	}
 	{
 		en = "Ancient Forest"
-		de = ""
+		de = "Uralter Wald"
 	}
 	{
 		en = "Ranger's Rest"
-		de = ""
+		de = "Waidmannsrast"
 	}
 	{
 		en = "Valley of the Deer"
-		de = ""
+		de = "Hirschtal"
 	}
 	{
 		en = "Oldgrowth"
-		de = ""
+		de = "Altholz"
 	}
 	{
 		en = "Rampants"
-		de = ""
+		de = "Wucherwald"
 	}
 	{
 		en = "Ironoak Grove"
-		de = ""
+		de = "Eiseneichenhain"
 	}
 	{
 		en = "Hunter's Bosk"
-		de = ""
+		de = "Waidmannshain"
 	}
 	{
 		en = "Royal Grounds"
-		de = ""
+		de = "Kronforst"
 	}
 	{
 		en = "Sylvan Woods"
-		de = ""
+		de = "Waldland"
 	}
 	{
 		en = "Fox and Hare Woods"
-		de = ""
+		de = "Fuchs-und-Hasen-Wald"
 	}
 	{
 		en = "Snapping Twig Forest"
-		de = ""
+		de = "Knackender Wald"
 	}
 	{
 		en = "Antlerfold"
-		de = ""
+		de = "Geweihgrund"
 	}
 	{
 		en = "Old Forest"
-		de = ""
+		de = "Alter Wald"
 	}
 	{
 		en = "Greenwood Forest"
-		de = ""
+		de = "Maiwald"
 	}
 	{
 		en = "Mossy Woods"
-		de = ""
+		de = "Mooswald"
 	}
 	{
 		en = "Misty Woods"
-		de = ""
+		de = "Nebelwald"
 	}
 	{
 		en = "The Sea of Trees"
-		de = ""
+		de = "Baummeer"
 	}
 	{
 		en = "Timberland"
-		de = ""
+		de = "Holzland"
 	}
 	{
 		en = "Whispering Groves"
-		de = ""
+		de = "Wispernde Haine"
 	}
 	{
 		en = "Grand Hare Woods"
-		de = ""
+		de = "Hasenwald"
 	}
 	{
 		en = "Chestnut Grove"
-		de = ""
+		de = "Kastanienhain"
 	}
 	{
 		en = "Snake's Covert"
-		de = ""
+		de = "Schlangendickicht"
 	}
 	{
 		en = "Blackwood Forest"
-		de = ""
+		de = "Dunkelwald"
 	}
 	{
 		en = "Stormy Woods"
-		de = ""
+		de = "Sturmwald"
 	}
 	{
 		en = "Wicked Woods"
-		de = ""
+		de = "Verruchter Wald"
 	}
 	{
 		en = "Gray Toad Woodlands"
-		de = ""
+		de = "Unkenwald"
 	}
 	{
 		en = "Treewalker Woodlands"
-		de = ""
+		de = "Baumwandererwald"
 	}
 	{
 		en = "Jagged Woods"
-		de = ""
+		de = "Zackenwald"
 	}
 	{
 		en = "Stag's Grounds"
-		de = ""
+		de = "Hirschgrund"
 	}
 	{
 		en = "Crowned Oak Forest"
-		de = ""
+		de = "Kroneichenwald"
 	}
 	{
 		en = "Elderberry Woods"
-		de = ""
+		de = "Holunderwald"
 	}
 	{
 		en = "Elm Grove"
-		de = ""
+		de = "Ulmenhain"
 	}
 	{
 		en = "Black Mole Woods"
-		de = ""
+		de = "Maulwurfswald"
 	}
 	{
 		en = "Brookwood"
-		de = ""
+		de = "Bachwald"
 	}
 	{
 		en = "Springwood"
-		de = ""
+		de = "Quellwald"
 	}
 	{
 		en = "Everwoods"
-		de = ""
+		de = "Ewigwald"
 	}
 	{
 		en = "Red Worm Woods"
-		de = ""
+		de = "Rotwurmwald"
 	}
 	{
 		en = "Fiery Woods"
-		de = ""
+		de = "Feuerwald"
 	}
 	{
 		en = "Smoldering Woods"
-		de = ""
+		de = "Schwelender Wald"
 	}
 	{
 		en = "Ember Forest"
-		de = ""
+		de = "Glutwald"
 	}
 	{
 		en = "Vibrant Grove"
-		de = ""
+		de = "Bunter Hain"
 	}
 	{
 		en = "Foxfold Forest"
-		de = ""
+		de = "Fuchswald"
 	}
 	{
 		en = "Somerhurst"
-		de = ""
+		de = "Sommerhorst"
 	}
 	{
 		en = "Fireander"
-		de = ""
+		de = "Salamanderwald"
 	}
 	{
 		en = "Bloodcut Growth"
-		de = ""
+		de = "Blutschnittforst"
 	}
 	{
 		en = "Burnend"
-		de = ""
+		de = "Brandgrund"
 	}
 	{
 		en = "Rustdroop"
-		de = ""
+		de = "Rostsenke"
 	}
 	{
 		en = "Blood Woods"
-		de = ""
+		de = "Blutwald"
 	}
 	{
 		en = "Blazing Forest"
-		de = ""
+		de = "Flammenwald"
 	}
 	{
 		en = "Vermillion Woods"
-		de = ""
+		de = "Zinnoberwald"
 	}
 	{
 		en = "Crimson Forest"
-		de = ""
+		de = "Karmesinwald"
 	}
 	{
 		en = "Auburn Woods"
-		de = ""
+		de = "Kupferwald"
 	}
 	{
 		en = "Redwood"
-		de = ""
+		de = "Rotholz"
 	}
 	{
 		en = "Badger's Covert"
-		de = ""
+		de = "Dachsdickicht"
 	}
 	{
 		en = "Birch Timberland"
-		de = ""
+		de = "Birkenwald"
 	}
 	{
 		en = "Waterwood Forest"
-		de = ""
+		de = "Auwald"
 	}
 	{
 		en = "Pyrewood"
-		de = ""
+		de = "Scheiterwald"
 	}
 	{
 		en = "Beatroot Wilds"
-		de = ""
+		de = "Knollenwildnis"
 	}
 	{
 		en = "Bogwood Grove"
-		de = ""
+		de = "Mooreichenhain"
 	}
 	{
 		en = "Yellowleaf's Range"
-		de = ""
+		de = "Gelblaubwald"
 	}
 	{
 		en = "Bloodbloom Woods"
-		de = ""
+		de = "Blutblumenwald"
 	}
 	{
 		en = "Redbark Forest"
-		de = ""
+		de = "Rotrindenwald"
 	}
 	{
 		en = "Firerock Grove"
-		de = ""
+		de = "Feuersteinhain"
 	}
 	{
 		en = "Spine of the World"
-		de = ""
+		de = "Grat der Welt"
 	}
 	{
 		en = "Sleeping Giants Back"
-		de = ""
+		de = "Schlafende Riesen"
 	}
 	{
 		en = "Jagged Spires"
-		de = ""
+		de = "Gezackte Zinnen"
 	}
 	{
 		en = "Wall of the Gods"
-		de = ""
+		de = "Himmelswall"
 	}
 	{
 		en = "Dreaded Rocks"
-		de = ""
+		de = "Schreckensfelsen"
 	}
 	{
 		en = "Rocky Ridge"
-		de = ""
+		de = "Felskamm"
 	}
 	{
 		en = "Jagged Summit"
-		de = ""
+		de = "Zackengipfel"
 	}
 	{
 		en = "Silver Ridge"
-		de = ""
+		de = "Silberkamm"
 	}
 	{
 		en = "Misty Summit"
-		de = ""
+		de = "Nebelgipfel"
 	}
 	{
 		en = "Iron Mountains"
-		de = ""
+		de = "Eisengebirge"
 	}
 	{
 		en = "Goathorns"
-		de = ""
+		de = "Bockshorn"
 	}
 	{
 		en = "Dragonteeth"
-		de = ""
+		de = "Drachengebiss"
 	}
 	{
 		en = "Highrise"
-		de = ""
+		de = "Hochgrat"
 	}
 	{
 		en = "Eagleflight"
-		de = ""
+		de = "Adlerflug"
 	}
 	{
 		en = "Grimroof"
-		de = ""
+		de = "Finsterdach"
 	}
 	{
 		en = "Dunspike"
-		de = ""
+		de = "Dunkelspitze"
 	}
 	{
 		en = "Dreadhorn"
-		de = ""
+		de = "Schreckhorn"
 	}
 	{
 		en = "Ravensbeak"
-		de = ""
+		de = "Rabenschnabel"
 	}
 	{
 		en = "Mount Bulkhead"
-		de = ""
+		de = "Rammkopf"
+	}
+	{
+		id = "region:Bulwark"
+		de = "Bollwerk"
 	}
 	{
 		en = "Cloddheads"
-		de = ""
+		de = "Klotzkopf"
 	}
 	{
 		en = "Browslopes"
-		de = ""
+		de = "Stirnhang"
 	}
 	{
 		en = "Hero's Fall"
-		de = ""
+		de = "Heldenfall"
 	}
 	{
 		en = "Yawning Gaps"
-		de = ""
+		de = "Klaffende Schluchten"
 	}
 	{
 		en = "Mammothshoulders"
-		de = ""
+		de = "Mammutschultern"
 	}
 	{
 		en = "Swellpike Heights"
-		de = ""
+		de = "Schwellkamm"
 	}
 	{
 		en = "Bald Crown"
-		de = ""
+		de = "Kahle Krone"
 	}
 	{
 		en = "Cloudcrest"
-		de = ""
+		de = "Wolkenkamm"
 	}
 	{
 		en = "Evermist Mountains"
-		de = ""
+		de = "Ewignebelberge"
 	}
 	{
 		en = "Slaughtermount"
-		de = ""
+		de = "Schlachtberg"
 	}
 	{
 		en = "The Rift"
-		de = ""
+		de = "Kluft"
 	}
 	{
 		en = "The Thundering Peaks"
-		de = ""
+		de = "Donnergipfel"
 	}
 	{
 		en = "Decayed Heights"
-		de = ""
+		de = "Morsche Gipfel"
 	}
 	{
 		en = "The Glistening Heights"
-		de = ""
+		de = "Glitzernde Gipfel"
 	}
 	{
 		en = "Deserted Rise"
-		de = ""
+		de = "Verlassener Grat"
 	}
 	{
 		en = "The Vast Rise"
-		de = ""
+		de = "Gewaltiger Grat"
 	}
 	{
 		en = "Moonlit Peaks"
-		de = ""
+		de = "Mondscheingipfel"
 	}
 	{
 		en = "The Ashen Pinnacle"
-		de = ""
+		de = "Aschezinne"
 	}
 	{
 		en = "The Bare Peaks"
-		de = ""
+		de = "Kahle Gipfel"
 	}
 	{
 		en = "The Shadow Mountains"
-		de = ""
+		de = "Schattenberge"
 	}
 	{
 		en = "Grimestone Peaks"
-		de = ""
+		de = "Finstersteingipfel"
 	}
 	{
 		en = "Brimstone Shoulders"
-		de = ""
+		de = "Schwefelschultern"
 	}
 	{
 		en = "Iron Peaks"
-		de = ""
+		de = "Eisengipfel"
 	}
 	{
 		en = "White Waste"
-		de = ""
+		de = "Schneeland"
 	}
 	{
 		en = "Frozen Plains"
-		de = ""
+		de = "Frostebene"
 	}
 	{
 		en = "Sea of Snow"
-		de = ""
+		de = "Schneemeer"
 	}
 	{
 		en = "White Wilderness"
-		de = ""
+		de = "Schneewildnis"
 	}
 	{
 		en = "Silver Plains"
-		de = ""
+		de = "Silberebene"
 	}
 	{
 		en = "Howling Wastes"
-		de = ""
+		de = "Sturmwildnis"
 	}
 	{
 		en = "Silver Flats"
-		de = ""
+		de = "Silberweiten"
 	}
 	{
 		en = "Everwinter"
-		de = ""
+		de = "Ewigwinter"
 	}
 	{
 		en = "Frozen North"
-		de = ""
+		de = "Frostnorden"
 	}
 	{
 		en = "World's Rim"
-		de = ""
+		de = "Weltenrand"
 	}
 	{
 		en = "Coldend"
-		de = ""
+		de = "Frostende"
 	}
 	{
 		en = "Wintermore"
-		de = ""
+		de = "Wintermark"
 	}
 	{
 		en = "Icemark"
-		de = ""
+		de = "Eismark"
 	}
 	{
 		en = "Spikewind"
-		de = ""
+		de = "Stachelwind"
 	}
 	{
 		en = "Iceblade Dale"
-		de = ""
+		de = "Eisklingental"
 	}
 	{
 		en = "Silversand Hold"
-		de = ""
+		de = "Silbersandfeste"
 	}
 	{
 		en = "Frostfold"
-		de = ""
+		de = "Frostgrund"
 	}
 	{
 		en = "Icehenge"
-		de = ""
+		de = "Eiskreis"
 	}
 	{
 		en = "Frozen Burrows"
-		de = ""
+		de = "Frostgrotten"
 	}
 	{
 		en = "Aurora Flats"
-		de = ""
+		de = "Nordlichtebene"
 	}
 	{
 		en = "Frostfinger's Realm"
-		de = ""
+		de = "Frostfingers Reich"
 	}
 	{
 		en = "Nevermelting Hold"
-		de = ""
+		de = "Nimmerschmelz"
 	}
 	{
 		en = "The Pale Expanse"
-		de = ""
+		de = "Bleichland"
 	}
 	{
 		en = "Desert of Mirrors"
-		de = ""
+		de = "Eisspiegel"
 	}
 	{
 		en = "The Ghostly Plains"
-		de = ""
+		de = "Geisterebene"
 	}
 	{
 		en = "Chillwind Flatlands"
-		de = ""
+		de = "Frostwindebene"
 	}
 	{
 		en = "The Glazed Valley"
-		de = ""
+		de = "Eisglanztal"
 	}
 	{
 		en = "The Howling Desert"
-		de = ""
+		de = "Windgeheul"
 	}
 	{
 		en = "The Powder Plains"
-		de = ""
+		de = "Pulverschneefelder"
 	}
 	{
 		en = "Snowbank"
-		de = ""
+		de = "Schneewehe"
 	}
 	{
 		en = "Northmark"
-		de = ""
+		de = "Nordmark"
 	}
 	{
 		en = "Tablelands"
-		de = ""
+		de = "Tafelland"
 	}
 	{
 		en = "Scragglands"
-		de = ""
+		de = "Struppland"
 	}
 	{
 		en = "Norshire"
-		de = ""
+		de = "Norrland"
 	}
 	{
 		en = "Barescrub"
-		de = ""
+		de = "Kahlbusch"
 	}
 	{
 		en = "Forefathers' Highlands"
-		de = ""
+		de = "Ahnenhochland"
 	}
 	{
 		en = "Skyreach"
-		de = ""
+		de = "Himmelsgrat"
 	}
 	{
 		en = "Clan's Claim"
-		de = ""
+		de = "Clanland"
 	}
 	{
 		en = "Rugged Flats"
-		de = ""
+		de = "Rauland"
 	}
 	{
 		en = "Northern Clanlands"
-		de = ""
+		de = "Nordclanlande"
 	}
 	{
 		en = "Northern Reaches"
-		de = ""
+		de = "Nordweiten"
 	}
 	{
 		en = "Ragwilds"
-		de = ""
+		de = "Zottelwildnis"
 	}
 	{
 		en = "Barrens"
-		de = ""
+		de = "Brachland"
 	}
 	{
 		en = "Ragnar's Range"
-		de = ""
+		de = "Ragnars Weite"
 	}
 	{
 		en = "Pagan Heathland"
-		de = ""
+		de = "Heidenheide"
 	}
 	{
 		en = "Ruffmuir"
-		de = ""
+		de = "Raumoor"
 	}
 	{
 		en = "Angbride"
-		de = ""
+		de = "Angbride"
 	}
 	{
 		en = "Baleford"
-		de = ""
+		de = "Unheilsfurt"
 	}
 	{
 		en = "Bleakwolds"
-		de = ""
+		de = "Kahlkuppen"
 	}
 	{
 		en = "Nordlands"
-		de = ""
+		de = "Nordlande"
 	}
 	{
 		en = "Glenmore Barrows"
-		de = ""
+		de = "Grabkuppen"
 	}
 	{
 		en = "Woldwich"
-		de = ""
+		de = "Woldwich"
 	}
 	{
 		en = "Kinmere"
-		de = ""
+		de = "Kinmeer"
 	}
 	{
 		en = "Northurst"
-		de = ""
+		de = "Nordhorst"
 	}
 	{
 		en = "Norenford"
-		de = ""
+		de = "Norenfurt"
 	}
 	{
 		en = "Holmburn"
-		de = ""
+		de = "Holmbach"
 	}
 	{
 		en = "The Dreary Barrens"
-		de = ""
+		de = "Kargland"
 	}
 	{
 		en = "Scrublands"
-		de = ""
+		de = "Buschland"
 	}
 	{
 		en = "Drylands"
-		de = ""
+		de = "Trockenland"
 	}
 	{
 		en = "Torched Plains"
-		de = ""
+		de = "Verbrannte Ebene"
 	}
 	{
 		en = "Red Lowlands"
-		de = ""
+		de = "Rotes Tiefland"
 	}
 	{
 		en = "Scorching Shire"
-		de = ""
+		de = "Sengende Mark"
 	}
 	{
 		en = "Golden Valley"
-		de = ""
+		de = "Goldenes Tal"
 	}
 	{
 		en = "Southern Steppe"
-		de = ""
+		de = "Sonnensteppe"
 	}
 	{
 		en = "Southmark"
-		de = ""
+		de = "Sonnenmark"
 	}
 	{
 		en = "The Scald"
-		de = ""
+		de = "Brandland"
 	}
 	{
 		en = "Bleached Bone Dale"
-		de = ""
+		de = "Tal der Bleichen Knochen"
 	}
 	{
 		en = "Droughtshire"
-		de = ""
+		de = "Trockenmark"
 	}
 	{
 		en = "Sunpan"
-		de = ""
+		de = "Sonnenpfanne"
 	}
 	{
 		en = "The Dryweeds"
-		de = ""
+		de = "Trockenkraut"
 	}
 	{
 		en = "Thornvale"
-		de = ""
+		de = "Dornental"
 	}
 	{
 		en = "Bronze Flats"
-		de = ""
+		de = "Bronzeebene"
 	}
 	{
 		en = "Dire Hold"
-		de = ""
+		de = "Finsterburg"
 	}
 	{
 		en = "Parcheim"
-		de = ""
+		de = "Dorrheim"
 	}
 	{
 		en = "Smallriver Hold"
-		de = ""
+		de = "Kleinflussfeste"
 	}
 	{
 		en = "Razorshrub"
-		de = ""
+		de = "Messerbusch"
 	}
 	{
 		en = "Gnarlheim"
-		de = ""
+		de = "Knorrenheim"
 	}
 	{
 		en = "Gritstone"
-		de = ""
+		de = "Grobstein"
 	}
 	{
 		en = "Suderos"
-		de = ""
+		de = "Suderos"
 	}
 	{
 		en = "Suderland"
-		de = ""
+		de = "Suderland"
 	}
 	{
 		en = "Solsweald"
-		de = ""
+		de = "Sonnenwald"
 	}
 	{
 		en = "Rustyblade Mesa"
-		de = ""
+		de = "Rostklingenplateau"
 	}
 	{
 		en = "Muskena"
-		de = ""
+		de = "Muskena"
 	}
 	{
 		en = "Solstein"
-		de = ""
+		de = "Solstein"
 	}
 	{
 		en = "Southwatch"
-		de = ""
+		de = "Sonnenwacht"
 	}
 	{
 		en = "Sunreach"
-		de = ""
+		de = "Sonnenweite"
 	}
 	{
 		en = "Sandshear"
-		de = ""
+		de = "Sandschliff"
 	}
 	{
 		en = "Skauna"
-		de = ""
+		de = "Skauna"
 	}
 	{
 		en = "Caskain"
-		de = ""
+		de = "Kaskain"
 	}
 	{
 		en = "Maraman"
-		de = ""
+		de = "Maraman"
 	}
 	{
 		en = "Jundland"
-		de = ""
+		de = "Jundland"
 	}
 	{
 		en = "The Borderlands"
-		de = ""
+		de = "Grenzlande"
 	}
 	{
 		en = "Silver Sands"
-		de = ""
+		de = "Silbersande"
 	}
 	{
 		en = "Dead Sands"
-		de = ""
+		de = "Totensande"
 	}
 	{
 		en = "Golden Flats"
-		de = ""
+		de = "Goldweiten"
 	}
 	{
 		en = "Timeless Sands"
-		de = ""
+		de = "Zeitlose Sande"
 	}
 	{
 		en = "Glittering Sands"
-		de = ""
+		de = "Glitzersande"
 	}
 	{
 		en = "Scorching Desert"
-		de = ""
+		de = "Brennende Sande"
 	}
 	{
 		en = "The Emptiness"
-		de = ""
+		de = "Leeres Viertel"
 	}
 	{
 		en = "The Burning Barrens"
-		de = ""
+		de = "Brennendes Brachland"
 	}
 	{
 		en = "Southern Sands"
-		de = ""
+		de = "Sonnensande"
 	}
 	{
 		en = "Dusty Desert"
-		de = ""
+		de = "Staubige Weite"
 	}
 	{
 		en = "Sea of Sand"
-		de = ""
+		de = "Sandmeer"
 	}
 	{
 		en = "Land of the Sun"
-		de = ""
+		de = "Sonnenland"
 	}
 	{
 		en = "The Great Desert"
-		de = ""
+		de = "Gewaltiges Sandmeer"
 	}
 	{
 		en = "Neverending Sands"
-		de = ""
+		de = "Endlose Sande"
 	}
 	{
 		en = "Southern Reach"
-		de = ""
+		de = "Mittagsland"
 	}
 	{
 		en = "Mumbling Sands"
-		de = ""
+		de = "Murmelsande"
 	}
 	{
 		en = "Whispering Sands"
-		de = ""
+		de = "Wispersande"
 	}
 	{
-		en = "Shifting Sands"
-		de = ""
+		id = "region:Shifting Sands"
+		de = "Wandernde Sande"
 	}
 	{
 		en = "Moaning Sands"
-		de = ""
+		de = "Klagesande"
 	}
 	{
 		en = "Sparkling Sands"
-		de = ""
+		de = "Funkelsande"
 	}
 	{
 		en = "Glistening Flats"
-		de = ""
+		de = "Schimmerweiten"
 	}
 	{
 		en = "Dry Wastes"
-		de = ""
+		de = "Trockenes Brachland"
 	}
 	{
 		en = "The Lost Oasis"
-		de = ""
+		de = "Verlorene Oase"
 	}
 	{
 		en = "Green Shallows"
-		de = ""
+		de = "Palmenufer"
 	}
 	{
 		en = "Emerald Basin"
-		de = ""
+		de = "Smaragdbecken"
 	}
 	{
 		en = "Pearl of the South"
-		de = ""
+		de = "Sonnenperle"
 	}
 	{
 		en = "Fruitful Shallows"
-		de = ""
+		de = "Fruchtbare Ufer"
 	}
 	{
 		en = "Springs of Life"
-		de = ""
+		de = "Quellen des Lebens"
 	}
 	{
 		en = "Gift of God"
-		de = ""
+		de = "Gottesgabe"
 	}
 	{
 		en = "Prophet's Salvation"
-		de = ""
+		de = "Rettung des Propheten"
 	}
 	{
 		en = "close by"
