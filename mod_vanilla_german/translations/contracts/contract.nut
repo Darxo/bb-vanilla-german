@@ -56,5 +56,11 @@ local pairs = [
 		en = "Return to <town:str> to claim your payment"
 		de = "Kehre nach <town> zurück und hole dir deinen Lohn ab"
 	}
+	{
+		skip_unmatched = true // from privateering_contract.nut, has to load before the general "Destroy <place>"
+		mode = "pattern"
+		en = "Destroy <place:str> near <town:str>"
+		de = "Zerstöre '<place>' bei <town>"
+	}
 ]
 ::Rosetta.add(rosetta, pairs);
