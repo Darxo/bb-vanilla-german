@@ -4,219 +4,155 @@ local pairs = [
 	// FILE: contracts.zip/data_001/scripts/contracts/contracts/hunting_unholds_contract.nut
 	{
 		en = "Hunting Giants"
-		de = ""
-	}
-	{
-		en = "Offer"
-		de = ""
+		de = "Jagd auf Riesen"
 	}
 	{
 		// "Hunt down the Unholds around " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Hunt down the Unholds around <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
+		en = "Hunt down the Unholds around <town:str>"
+		de = "Jage die Unholde rund um <town>"
 	}
 	{
 		en = "Unholds"
-		de = ""
+		de = "Unholde"
 	}
 	{
 		en = "One or more lumbering giants."
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "SignsOfAFight"
-		de = ""
-	}
-	{
-		en = "Victory"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Banter"
-		de = ""
-	}
-	{
-		en = "Encounter"
-		de = ""
+		de = "Ein oder mehrere schwerfällige Riesen."
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{When you enter %employer%'s room you find the man stooped beside his window, looking out it with nearly conspiratorial flinching. His eyes slim and open wide and slim again. He snaps a curtain over the window and jerks his head to look at you.%SPEECH_ON%You didn't happen to see a very angry woman heading my way, did you? Ah, nevermind it. Look at this.%SPEECH_OFF%He tosses you a scroll which you unfurl. There's a crude drawing of what looks like a man hunched over an ant or some insect. You can't really tell. %employer% claps his hands.%SPEECH_ON%Local farmers are reporting missing livestock. All they found were footprints large enough for a man to lay a coffin in. Sounds like hearsay and rumormongering to me, could be rivals trying to hide their misdoings, but I'll leave you to it. Search the surrounding lands and see what you find. If you come upon an actual giant I think you know what do.%SPEECH_OFF% | You find %employer% sitting at his desk and seemingly in congress with half the village's farmers. They're hunched over scrolls and streaking lead prints over the papers, drawing up what look like giants or fat men with horns. One man is doodling a stick figure farking another stick figure. %employer% throws you a more prescient page upon which is the visage of a monster.%SPEECH_ON%These fine gentlemen tell me that a giant is afoot. I do not wish to doubt the concerns of my peers and so I request your services, sellsword. The money's on the table, all you need to do is search the area round %townname% and find this beast. What say you?%SPEECH_OFF% | You find %employer% staving off a throng of peasants. They've entered his room with pitchforks and unlit torches, which he must constantly warn them not to light given the all-wood architecture. Seeing you, %employer% calls out like a drowning man yelling for a raft.%SPEECH_ON%Sellsword! By the gods get over here. These fine folks state that there is a beast afoot.%SPEECH_OFF%One of the peasants stomps his pitchfork into the ground.%SPEECH_ON%Naw, no ordinary beast, but a monster ya? A giant! A biggun. A big ol' giant. Out there. Right out that way. I seen it.%SPEECH_OFF%With a sigh and a nod, %employer% butts back in.%SPEECH_ON%Right. So, I'm willing to offer you payment to seek this giant out. Are you up to the task?%SPEECH_OFF% | %employer% is at his desk with his head in his hands. He's mumbling to himself.%SPEECH_ON%Monster this, beast that. 'Oh my chicken got taken', oh maybe you should consider putting it in a pen you damned piece of - oh hi sellsword!%SPEECH_OFF%The man rises from his chair and throws you a piece of paper. There's a crude drawing of a large headed beast on it.%SPEECH_ON%Folks are reporting there's a giant roaming around these parts. I'll pay good money to see these reports investigated properly, and of course good money to see the beast slain properly as well. Are you up for it? Please say yes.%SPEECH_OFF% | %employer% reluctantly welcomes you into his room, pretending that he doesn't need your help, thought it's clear he'd rather not want it at all.%SPEECH_ON%Ah, mercenary. It's not often a place such as %townname% would seek out men of your ilk, but I'm afraid there have been sightings of unholds scouring these lands, stealing enough livestock that the townsfolk have put in the coin to fetch a man such as yourself. Are you interested in hunting down this foul creature?%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{Als du das Zimmer von %employer% betrittst, steht der Mann gebückt am Fenster und späht hinaus, zuckend wie ein Verschwörer. Er kneift die Augen zusammen, reißt sie auf, kneift sie wieder zusammen. Dann zieht er den Vorhang zu und fährt zu dir herum.%SPEECH_ON%Ihr habt nicht zufällig eine sehr wütende Frau auf dem Weg zu mir gesehen? Ach, vergesst es. Seht Euch das an.%SPEECH_OFF%Er wirft dir eine Schriftrolle zu, und du öffnest sie. Die grobe Zeichnung darauf zeigt etwas, das aussieht wie ein Mann, der sich über eine Ameise oder ein anderes Insekt beugt. Genau kannst du es nicht erkennen. %employer% klatscht in die Hände.%SPEECH_ON%Die Bauern hier melden verschwundenes Vieh. Gefunden haben sie nur Fußspuren, so groß, dass man einen Sarg hineinlegen könnte. Klingt für mich nach Hörensagen und Gerüchten, vielleicht wollen auch nur ein paar Rivalen ihre Schandtaten vertuschen, aber das überlasse ich Euch. Sucht die Umgebung ab und seht, was Ihr findet. Falls Ihr auf einen echten Riesen stoßt, wisst Ihr wohl, was zu tun ist.%SPEECH_OFF% | %employer% sitzt an seinem Schreibtisch und tagt offenbar mit der Hälfte aller Bauern des Dorfes. Sie beugen sich über Papiere, ziehen Striche darauf und zeichnen etwas, das wie Riesen oder dicke Männer mit Hörnern aussieht. Einer kritzelt ein Strichmännchen, das ein anderes Strichmännchen besteigt. %employer% wirft dir ein aufschlussreicheres Blatt zu, auf dem die Fratze eines Ungeheuers prangt.%SPEECH_ON%Diese feinen Herren erzählen mir, dass ein Riese umgeht. Ich will die Sorgen meiner Mitbürger nicht anzweifeln und bitte Euch daher um Eure Dienste, Söldner. Das Geld liegt auf dem Tisch, Ihr müsst nur die Umgebung von %townname% absuchen und diese Bestie finden. Was sagt Ihr?%SPEECH_OFF% | %employer% wehrt gerade eine Schar Bauern ab. Sie sind mit Mistgabeln und Fackeln in sein Zimmer eingedrungen, und er muss sie ständig ermahnen, die Dinger bloß nicht anzuzünden, wo doch hier alles aus Holz ist. Als er dich sieht, ruft %employer% nach dir wie ein Ertrinkender nach einem Floß.%SPEECH_ON%Söldner! Bei den Göttern, kommt her. Diese braven Leute sagen, dass hier eine Bestie umgeht.%SPEECH_OFF%Einer der Bauern stampft mit seiner Mistgabel auf den Boden.%SPEECH_ON%Nee, keine gewöhnliche Bestie, ein Ungeheuer, ja? Ein Riese! Ein ganz großer. Ein richtig großer Riese. Da draußen. Genau da lang. Ich hab ihn gesehen.%SPEECH_OFF%Mit einem Seufzen und einem Nicken drängt sich %employer% wieder dazwischen.%SPEECH_ON%Richtig. Also, ich bin bereit, Euch zu bezahlen, wenn Ihr diesen Riesen aufspürt. Seid Ihr der Aufgabe gewachsen?%SPEECH_OFF% | %employer% sitzt am Schreibtisch und hat den Kopf in die Hände gestützt. Er murmelt vor sich hin.%SPEECH_ON%Ungeheuer hier, Bestie da. 'Oh, mein Huhn ist weg', vielleicht hättest du es in einen Stall sperren sollen, du verdammtes Stück ... oh, hallo, Söldner!%SPEECH_OFF%Der Mann steht auf und wirft dir ein Blatt Papier zu. Darauf ist grob eine Bestie mit großem Kopf gezeichnet.%SPEECH_ON%Die Leute melden, dass hier in der Gegend ein Riese umherstreift. Ich zahle gutes Geld, damit dem ordentlich nachgegangen wird, und natürlich auch gutes Geld, damit die Bestie ordentlich erschlagen wird. Seid Ihr dabei? Bitte sagt Ja.%SPEECH_OFF% | %employer% bittet dich widerwillig in sein Zimmer und tut so, als bräuchte er deine Hilfe nicht, obwohl deutlich ist, dass er sie am liebsten gar nicht wollte.%SPEECH_ON%Ah, Söldner. Ein Ort wie %townname% bemüht sich nicht oft um Männer Eures Schlages, aber leider wurden hier Unholde gesichtet. Sie stehlen so viel Vieh, dass die Leute Geld zusammengelegt haben, um jemanden wie Euch zu holen. Habt Ihr Interesse, diese widerliche Kreatur zur Strecke zu bringen?%SPEECH_OFF%}"
 	}
 	{
 		en = "{Fighting giants won't come cheap. | The %companyname% can help for the right price. | Let's talk crowns.}"
-		de = ""
-	}
-	{
-		en = "Negotiation"
-		de = ""
+		de = "{Gegen Riesen zu kämpfen ist nicht billig. | Für den richtigen Preis könnt Ihr auf die %companyname% zählen. | Reden wir über Kronen.}"
 	}
 	{
 		en = "{This doesn't sound like our kind of work. | This won't be worth the risk.}"
-		de = ""
+		de = "{Das klingt nicht nach unserer Art von Arbeit. | Das ist das Risiko nicht wert.}"
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_71.png[/img]{%randombrother% returns from his reconnoiter. He reports that a nearby farm has been destroyed, a hole blown through its roof likened to someone kicking an ant pile. You ask if there are survivors. He nods.%SPEECH_ON%Of a sort. A young lad who refuses to speak a word. A woman who kept yelling at me to git. That aside, no. They're survivors by circumstance and good luck. This world won't permit them being here much longer.%SPEECH_OFF%You tell the sellsword to keep the judgments to himself and get the company moving forward again. | You find a half a cow beside the path. It has not been butchered so much as pulled apart unevenly and with great violence. Much of its innards have slopped to the ground in a pile. Footprints the size of graves lead away. The trail of carnage goes through a fence which lays sundered and further down the way you can see the wreckage of a barn. %randombrother% laughs.%SPEECH_ON%All we're missing is a giant pile of shit.%SPEECH_OFF%You tell him to check his boot. | A few peasants on the road warn you off.%SPEECH_ON%Get on out of here! That armor won't save you from a single lick!%SPEECH_OFF%You ask them about the unhold and they garner up a great description of a monstrous giant which tore through the land not long ago. It appears you're on the right track. | The unhold has left a giant mess in its wake. Stomped livestock, others broke apart and slurped like honeysuckles. Chickens mill about pecking the ground, a farmer keeping watch of them. He nods.%SPEECH_ON%Just missed the show.%SPEECH_OFF%Looks like you're getting close.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_71.png[/img]{%randombrother% kehrt vom Auskundschaften zurück. Ein Hof in der Nähe sei zerstört, berichtet er, und im Dach klaffe ein Loch, als hätte jemand in einen Ameisenhaufen getreten. Du fragst, ob es Überlebende gibt. Er nickt.%SPEECH_ON%Gewissermaßen. Ein junger Bursche, der kein Wort spricht. Eine Frau, die mich ständig angeschrien hat, ich soll verschwinden. Sonst niemand. Überlebt haben die nur durch Zufall und Glück. Lange duldet diese Welt sie nicht mehr.%SPEECH_OFF%Du sagst dem Söldner, er soll seine Urteile für sich behalten, und lässt die Kompanie weitermarschieren. | Neben dem Weg findest du eine halbe Kuh. Geschlachtet wurde sie nicht, eher mit großer Gewalt auseinandergerissen. Ein Großteil der Eingeweide liegt in einem Haufen auf dem Boden. Fußspuren, groß wie Gräber, führen davon weg. Die Spur der Verwüstung zieht sich durch einen zerborstenen Zaun, und weiter hinten siehst du die Trümmer einer Scheune. %randombrother% lacht.%SPEECH_ON%Fehlt nur noch ein riesiger Haufen Scheiße.%SPEECH_OFF%Du sagst ihm, er soll mal unter seinem Stiefel nachsehen. | Ein paar Bauern auf der Straße warnen euch.%SPEECH_ON%Macht, dass ihr wegkommt! Eure Rüstungen halten nicht einen einzigen Hieb aus!%SPEECH_OFF%Du fragst nach dem Unhold, und sie beschreiben dir ausführlich einen ungeheuren Riesen, der vor Kurzem durch die Gegend getobt ist. Offenbar seid ihr auf der richtigen Spur. | Der Unhold hat eine gewaltige Sauerei hinterlassen. Überall liegt zertrampeltes Vieh, manches aufgebrochen und ausgeschlürft wie ein rohes Ei. Hühner laufen umher und picken auf dem Boden, und ein Bauer passt auf sie auf. Er nickt.%SPEECH_ON%Die Vorstellung habt Ihr gerade verpasst.%SPEECH_OFF%Sieht aus, als kämt ihr näher.}"
 	}
 	{
 		en = "They can't be far."
-		de = ""
+		de = "Weit können sie nicht sein."
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_104.png[/img]{The unholds in part remind you of any group of laborers, circled around a dead fire, rubbing their bellies and looking like boulders there hunched on the ground. Of course, your arrival brings them to their feet and destroys any notion that you've anything resembling them at all, except maybe similarly sized third legs. The beasts growl and stomp, but they do not attack. They throw their hands out and try and shoo you away. But the %companyname% didn't come this far to quit. You draw your sword and lead the men forward. | Each unhold is enormous beyond measure. They're bewildered at the ants come to do battle with them. One scratches his head and blithely belches, freckling the company with bovine blood. They seem to recognize the steel of your drawn sword, though, and the flash of it wakes them from their satiated slumbers. After earthshaking stomps of their feet, they stride forward to run you from the land or into it. | The %companyname% stacked from leg to head still would not size up to a single unhold. Yet here you stand, waving a sword and ready to combat the tremendous monsters. They regard you with incredulous stares, not quite sure what to make of these tiny creatures so willing to confront them. One scratches his belly and flakes of molted skin the size of dogs come twirling down. Well, there's no point dwelling on it any longer. You order the company forward! | The unhold sniff you out and come charging across the land to meet the %companyname%. They look like toddlers the size of mountains, legs awkwardly trundling forward yet each step sends tremors through the earth, their maws agape and slobbering for a meal. You calmly draw out your sword and put the men into formation.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_104.png[/img]{Die Unholde erinnern dich ein wenig an einen Trupp Arbeiter, wie sie da um ein erloschenes Feuer sitzen, sich die Bäuche reiben und am Boden kauern wie Felsbrocken. Bei eurer Ankunft springen sie natürlich auf, und damit ist es mit der Ähnlichkeit vorbei, mit Ausnahme vielleicht des dritten Beins, das ist ähnlich groß. Die Bestien knurren und stampfen, greifen aber nicht an. Sie wedeln mit den Armen und wollen euch verscheuchen. Aber so weit sind die Männer der %companyname% nicht marschiert, um jetzt aufzugeben. Du ziehst dein Schwert und führst sie vorwärts. | Jeder der Unholde ist unermesslich groß. Verwirrt betrachten sie die Ameisen, die gegen sie kämpfen wollen. Einer kratzt sich am Kopf, rülpst unbekümmert und besprenkelt die Kompanie mit Rinderblut. Den Stahl deines gezogenen Schwertes scheinen sie aber zu erkennen, denn sein Aufblitzen reißt sie aus ihrem satten Schlummer. Sie stampfen, dass die Erde bebt, und kommen auf euch zu, um euch zu vertreiben oder in den Boden zu rammen. | Selbst wenn man alle Männer der %companyname% übereinanderstapelte, reichten sie nicht an einen einzigen Unhold heran. Und doch stehst du hier, schwingst ein Schwert und willst gegen diese gewaltigen Ungeheuer kämpfen. Sie starren dich ungläubig an und wissen nicht recht, was sie von diesen winzigen Wesen halten sollen, die sich ihnen so bereitwillig stellen. Einer kratzt sich am Bauch, und hundegroße Hautfetzen trudeln herunter. Nun, es hat keinen Sinn, noch länger darüber nachzudenken. Du befiehlst die Kompanie zum Angriff! | Die Unholde wittern euch und stürmen quer durchs Land auf die %companyname% zu. Sie sehen aus wie Kleinkinder, so groß wie Berge. Ihre Beine tapsen unbeholfen voran, doch jeder Schritt lässt die Erde beben, und ihre offenen Mäuler sabbern der nächsten Mahlzeit entgegen. In aller Ruhe ziehst du dein Schwert und bringst die Männer in Formation.}"
 	}
 	{
 		en = "Charge!"
-		de = ""
+		de = "Zum Angriff!"
 	}
 	{
-		// Text = "[img]gfx/ui/events/event_104.png[/img]{As you put the men into formation, %shouter% goes running by you and right toward the unholds. He\'s hooting and hollering, his arms flailing like a sea cretin drawn up by the hook. The unholds pause and stare amongst one another. You\'re not sure whether this should be allowed to continue...}",
-		mode = "pattern"
 		en = "[img]gfx/ui/events/event_104.png[/img]{As you put the men into formation, %shouter% goes running by you and right toward the unholds. He's hooting and hollering, his arms flailing like a sea cretin drawn up by the hook. The unholds pause and stare amongst one another. You're not sure whether this should be allowed to continue...}"
-		de = ""
+		de = "[img]gfx/ui/events/event_104.png[/img]{Während du die Männer in Formation bringst, rennt %shouter% an dir vorbei, geradewegs auf die Unholde zu. Er johlt und brüllt und fuchtelt mit den Armen wie ein Tintenfisch am Haken. Die Unholde halten inne und starren einander an. Du bist nicht sicher, ob man das so weiterlaufen lassen sollte ...}"
 	}
 	{
 		en = "Attack them!"
-		de = ""
+		de = "Greift sie an!"
 	}
 	{
-		// Text = "%shouter% knows what he\'s doing.",
-		mode = "pattern"
 		en = "%shouter% knows what he's doing."
-		de = ""
+		de = "%shouter% weiß schon, was er tut."
 	}
 	{
-		// Text = "[img]gfx/ui/events/event_104.png[/img]{Against better judgment, you let %shouter% go. He doesn\'t stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face as though to shield it, then starts stepping back, further and further until it\'s gone! They\'re all gone!}",
-		mode = "pattern"
 		en = "[img]gfx/ui/events/event_104.png[/img]{Against better judgment, you let %shouter% go. He doesn't stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face as though to shield it, then starts stepping back, further and further until it's gone! They're all gone!}"
-		de = ""
+		de = "[img]gfx/ui/events/event_104.png[/img]{Wider besseres Wissen lässt du %shouter% gewähren. Nichts hält ihn auf, als jagte er einer Schar schöner Frauen nach, die sich nur für ihn ausziehen. Zu eurem Erstaunen weichen die Unholde einen Schritt zurück. Einer nach dem anderen ziehen sie ab, bis nur noch ein einziger Riese übrig ist.\n\n%shouter% rennt ihm wie ein kläffender Hund bis vor die Füße und stößt einen urtümlichen Schrei aus, so heiser, dass ihn wohl sämtliche Ahnen dieser Erde gehört haben, begraben oder nicht. Der Unhold reißt einen Arm vors Gesicht, als wollte er sich schützen, und weicht dann zurück, weiter und immer weiter, bis er fort ist! Sie sind alle fort!}"
 	}
 	{
 		en = "And don't come back!"
-		de = ""
+		de = "Und kommt ja nicht wieder!"
 	}
 	{
 		en = "Managed to drive off unholds all by himself"
-		de = ""
+		de = "Hat ganz allein Unholde vertrieben"
 	}
 	{
-		// Text = "[img]gfx/ui/events/event_104.png[/img]{Against better judgment, you let %shouter% go. He doesn\'t stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face and then throws it down and swats %shouter% away. The man goes cartwheeling through the air and his screams go with him like a rabbit stolen up by a hawk. His shouts somersault back to earth in an echo of dizzying whoops and he lands with a hardy thud. The giant jiggles with an earthen chuckle. It\'s amusement catches the attention of the departed unholds who all turn around and start to return.}",
-		mode = "pattern"
 		en = "[img]gfx/ui/events/event_104.png[/img]{Against better judgment, you let %shouter% go. He doesn't stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face and then throws it down and swats %shouter% away. The man goes cartwheeling through the air and his screams go with him like a rabbit stolen up by a hawk. His shouts somersault back to earth in an echo of dizzying whoops and he lands with a hardy thud. The giant jiggles with an earthen chuckle. It's amusement catches the attention of the departed unholds who all turn around and start to return.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_104.png[/img]{Wider besseres Wissen lässt du %shouter% gewähren. Nichts hält ihn auf, als jagte er einer Schar schöner Frauen nach, die sich nur für ihn ausziehen. Zu eurem Erstaunen weichen die Unholde einen Schritt zurück. Einer nach dem anderen ziehen sie ab, bis nur noch ein einziger Riese übrig ist.\n\n%shouter% rennt ihm wie ein kläffender Hund bis vor die Füße und stößt einen urtümlichen Schrei aus, so heiser, dass ihn wohl sämtliche Ahnen dieser Erde gehört haben, begraben oder nicht. Der Unhold reißt einen Arm vors Gesicht, lässt ihn dann niedersausen und schlägt %shouter% einfach weg. Der Mann wirbelt durch die Luft, und seine Schreie ziehen davon wie ein Kaninchen in den Fängen eines Falken. Dann kehren sie als Echo schwindelerregender Juchzer zur Erde zurück, und er schlägt mit einem satten Rums auf. Den Riesen schüttelt ein erdiges Lachen. Seine Heiterkeit macht die abgezogenen Unholde aufmerksam, und sie drehen allesamt um und kommen zurück.}"
 	}
 	{
 		en = "So much for that."
-		de = ""
+		de = "Das war wohl nichts."
 	}
 	{
 		// text = this.Contract.m.Dude.getName() + " suffers " + injury.getNameOnly()
 		mode = "pattern"
-		en = "<this.Contract.m.Dude.getName()> suffers <injury.getNameOnly()>"
-		de = ""
+		en = "<name:str> suffer<s:word> <injury:str>"
+		de = "<name> erleidet: <injury:t>"
 	}
 	{
 		en = "Failed to drive off unholds all by himself"
-		de = ""
+		de = "Hat es nicht geschafft, ganz allein Unholde zu vertreiben"
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_113.png[/img]{The unholds slain, you order the men to take what trophies they can as proof of your work, and possibly as something to use for yourself. If man can make leather from a cow, surely there's something worthy of giants such as these? Either way, %employer% will be waiting. | With the giants slain to the last, %employer% should be awaiting your return now. His town will be forever safe now and no longer require the services of sellswords such as yourself. You dwell on the thought until you start a laughing fit to which none of your men understand. You tell them to ignore it and round them up for the return trip. | The ghastly monsters put up a hell of a fight, but they were no match for the collective strength, smarts, and sheer balls of the %companyname%. You tell the men to take what trophies they can and to prepare for the return march to %employer%. | With the last of the unholds slain, you round up the men. %randombrother% is found jumping on one's belly and seems disappointed when you tell him to quit it and get down. %employer% will be looking for killers and their trophies, not a bunch of children.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_113.png[/img]{Die Unholde sind erschlagen, und du befiehlst den Männern, an Trophäen mitzunehmen, was sie können, als Beweis für eure Arbeit und vielleicht auch für den eigenen Gebrauch. Wenn der Mensch aus einer Kuh Leder machen kann, muss sich doch auch aus solchen Riesen etwas Brauchbares gewinnen lassen. So oder so, %employer% wird schon warten. | Auch der letzte Riese ist erschlagen, und %employer% erwartet jetzt sicher deine Rückkehr. Sein Ort wird von nun an für immer sicher sein und nie wieder die Dienste von Söldnern wie dir brauchen. Du hängst diesem Gedanken nach, bis du einen Lachanfall bekommst, den keiner deiner Männer versteht. Du sagst ihnen, sie sollen nicht darauf achten, und trommelst sie für den Rückweg zusammen. | Die grässlichen Ungeheuer haben verdammt gut gekämpft, aber der vereinten Kraft, dem Verstand und den dicken Eiern der %companyname% waren sie nicht gewachsen. Du sagst den Männern, sie sollen an Trophäen mitnehmen, was sie können, und sich für den Rückmarsch zu %employer% bereit machen. | Nachdem der letzte Unhold erschlagen ist, trommelst du die Männer zusammen. %randombrother% springt gerade auf dem Bauch eines der Riesen herum und wirkt enttäuscht, als du ihm sagst, er soll das lassen und herunterkommen. %employer% will Krieger und ihre Trophäen sehen, keinen Haufen Kinder.}"
 	}
 	{
 		en = "Time to get paid."
-		de = ""
+		de = "Zeit für unsere Bezahlung."
 	}
 	{
 		en = "[img]gfx/ui/events/event_113.png[/img]{With the giants slain, you get the men ready for a return to %employer%, but %randombrother% fetches your attention with a bit of quiver in his throat. You head on over to see him standing before one of the felled unholds. He points across its flesh which has been torn asunder in slices and hangs like the ears of a corn stalk. The damage is far beyond the ability of your own weaponry. The sellsword turns and looks past you with his eyes widening.%SPEECH_ON%What do you imagine did that?%SPEECH_OFF%Further along the skin are concave scars shaped like saucers with punctures rent right into the holes. You climb atop the unhold and crank your sword into one of these divots, wrenching free a tooth about the length of your forearm. Along its edges are barbs, teeth upon teeth it seems. The men see this and start muttering amongst themselves and you wished you'd never saw it at all for you've no sense to make of it.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_113.png[/img]{Die Riesen sind erschlagen, und du machst die Männer für die Rückkehr zu %employer% bereit, als %randombrother% mit leicht zitternder Stimme nach dir ruft. Du gehst hinüber und siehst ihn vor einem der gefallenen Unholde stehen. Er zeigt auf dessen Fleisch, das in Streifen gerissen ist und in Fetzen herabhängt. Das ist weit mehr, als eure Waffen anrichten könnten. Der Söldner dreht sich um und blickt mit großen Augen an dir vorbei.%SPEECH_ON%Was meinst du, was das war?%SPEECH_OFF%Weiter oben auf der Haut sind tellerförmige, eingedellte Narben, und mitten in jeder klaffen Einstiche. Du kletterst auf den Unhold, stemmst dein Schwert in eine der Vertiefungen und hebelst einen Zahn heraus, etwa so lang wie dein Unterarm. An seinen Kanten sitzen Widerhaken, Zähne auf Zähnen, wie es scheint. Die Männer sehen das und fangen an zu murmeln, und du wünschst dir, du hättest es nie gesehen, denn du wirst nicht schlau daraus.}"
 	}
 	{
 		en = "The wilds are dark and full of terrors."
-		de = ""
+		de = "Die Wildnis ist dunkel und voller Schrecken."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%employer% welcomes your return, almost immediately stating that he hasn't heard a single story of the unholds' ravaging since you left. You nod and present evidence of the reason why, the slick remains of the slain giants sputtering as you bowl them across his floor. The wood is stained as though you'd unfurled a carpet. The mayor purses his lips.%SPEECH_ON%What the hell, sellsword?%SPEECH_OFF%You cock your head and raise an eyebrow. The man lets his hands fall and he bows a bit.%SPEECH_ON%Ah, no worries! All is well! Here, your reward as promised!%SPEECH_OFF% | You return to %employer% and find the man reading stories to children. He rends his hand through the air and growls like a beast. Knocking on the door, you intrude upon the theater.%SPEECH_ON%Aye, and then the ever honorable sellswords slew the monster!%SPEECH_OFF%The children cheer at your timely arrival. The mayor stands and gives you the promised reward, declaring he had a scout following your every move and he's already heard the reports of your success. He asks if you'll stick around and tell the tale for the kiddos. You tell him you don't work for free and leave the room. | You have to root about the town a while to find %employer%, the man himself found kept up in his room by a young lass who hides beneath the sheets you caught them in. The mayor gets dressed with no hesitation as to his own nakedness. He pitches a coin toward the girl and then speaks to you.%SPEECH_ON%Aye, sellsword, I've been expecting you! Your reward, as promised!%SPEECH_OFF%He gives you the satchel, but a coin slips free and runs between the floorboards. The man purses his lips a moment then runs back to the girl and snatches the coin out of her hands and drops it in the satchel. | %employer% is found arguing with peasants about unpaid taxes and how the lords of the land will get their coin one way or another. The arrival of an armed fellow such as yourself is rather apropos and sends the peons scuttling for their coin purses. You tell them to quiet down and then address the mayor to get your money. He fetches it from a drawer, pausing only to fill it to the brim by taking a coin from a peasant, and then he hands it over to you.%SPEECH_ON%Appreciate your work, sellsword.%SPEECH_OFF% | You report to %employer% of your doings and he is, surprisingly not incredulous in the least.%SPEECH_ON%Aye, I had a scout tracking your company and he'd beaten you back to town. Every word you say mirrors his. Your pay, as promised.%SPEECH_OFF%He hands you a satchel.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%employer% begrüßt dich bei deiner Rückkehr und sagt fast im selben Atemzug, dass er seit deinem Aufbruch nichts mehr von wütenden Unholden gehört hat. Du nickst und lieferst den Beweis, warum: Die glitschigen Überreste der erschlagenen Riesen klatschen über seinen Boden, als du sie hineinrollst. Eine lange Blutspur zieht sich übers Holz, als hättest du einen Teppich ausgerollt. Der Bürgermeister verzieht den Mund.%SPEECH_ON%Was zur Hölle, Söldner?%SPEECH_OFF%Du legst den Kopf schief und hebst eine Augenbraue. Der Mann lässt die Hände sinken und verneigt sich ein wenig.%SPEECH_ON%Ach, kein Problem! Alles in bester Ordnung! Hier, Eure Belohnung, wie versprochen!%SPEECH_OFF% | Du kehrst zu %employer% zurück und findest ihn dabei, wie er Kindern Geschichten vorliest. Er lässt seine Hand wie eine Kralle durch die Luft fahren und knurrt wie eine Bestie. Du klopfst an die Tür und platzt in das Theater.%SPEECH_ON%Jawohl, und dann erschlugen die stets ehrenhaften Söldner das Ungeheuer!%SPEECH_OFF%Die Kinder jubeln über deine Ankunft im rechten Augenblick. Der Bürgermeister steht auf und gibt dir die versprochene Belohnung. Er habe jeden deiner Schritte von einem Späher verfolgen lassen, erklärt er, und längst von deinem Erfolg gehört. Er fragt, ob du noch bleibst und den Kleinen die Geschichte erzählst. Du sagst ihm, dass du nicht umsonst arbeitest, und verlässt das Zimmer. | Du musst eine Weile im Ort herumfragen, bis du %employer% findest. Er ist in seinem Zimmer mit einer jungen Frau beschäftigt, die sich unter der Decke versteckt, als du die beiden ertappst. Der Bürgermeister zieht sich an, ohne sich im Geringsten um seine Nacktheit zu scheren. Er wirft der Frau eine Münze zu und spricht dann mit dir.%SPEECH_ON%Ah, Söldner, ich habe Euch schon erwartet! Eure Belohnung, wie versprochen!%SPEECH_OFF%Er gibt dir den Beutel, doch eine Münze fällt heraus und verschwindet zwischen den Dielen. Der Mann spitzt kurz die Lippen, läuft dann zu der Frau zurück, reißt ihr die Münze aus der Hand und wirft sie in den Beutel. | %employer% streitet sich gerade mit Bauern über nicht bezahlte Steuern und darüber, dass die Herren des Landes so oder so an ihr Geld kommen. Das Erscheinen eines bewaffneten Kerls wie dir kommt da sehr gelegen, und die Bauern kramen hastig nach ihren Geldbeuteln. Du sagst ihnen, sie sollen still sein, und verlangst dann vom Bürgermeister dein Geld. Er holt es aus einer Schublade, hält nur kurz inne, um einem Bauern eine Münze abzunehmen und den Beutel randvoll zu machen, und reicht ihn dir.%SPEECH_ON%Ich weiß Eure Arbeit zu schätzen, Söldner.%SPEECH_OFF% | Du berichtest %employer% von deinen Taten, und überraschenderweise zweifelt er kein bisschen daran.%SPEECH_ON%Ja, ich hatte einen Späher auf Eure Kompanie angesetzt, und der war vor Euch wieder hier. Jedes Wort von Euch deckt sich mit seinem. Eure Bezahlung, wie versprochen.%SPEECH_OFF%Er reicht dir einen Beutel.}"
 	}
 	{
 		en = "A successful hunt."
-		de = ""
+		de = "Eine erfolgreiche Jagd."
 	}
 	{
 		en = "Rid the town of unholds"
-		de = ""
+		de = "Den Ort von Unholden befreit"
 	}
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%employer% drives his fingers up to the corners of his eye then fans them forward.%SPEECH_ON%Let me get this straight, one of your sellswords shouted the giants into a retreat?%SPEECH_OFF%You nod and tell him the direction they went which is, rather importantly, away from %townname%. The mayor leans back in his chair.%SPEECH_ON%Well. Alright then. I guess it ain't my problem now. Dead or gone, all the same I suppose.%SPEECH_OFF%He hands you a satchel, but holds his hand on it a moment.%SPEECH_ON%You know if you're lying and they come back I'll send every messenger bird I got to speak of your honor.%SPEECH_OFF%You stand up, draw your sword, and tell him they'll have his skull to rest in when they get there. The man nods and lets the coin go.%SPEECH_ON%No bother, sellsword, only business.%SPEECH_OFF%}"
-		de = ""
-	}
-	{
-		en = "shouter"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%employer% legt die Finger an die Augenwinkel und spreizt sie dann nach vorn.%SPEECH_ON%Nur damit ich das richtig verstehe: Einer Eurer Söldner hat die Riesen in die Flucht geschrien?%SPEECH_OFF%Du nickst und nennst ihm die Richtung, in die sie gelaufen sind, und zwar, was recht wichtig ist, weg von %townname%. Der Bürgermeister lehnt sich zurück.%SPEECH_ON%Tja. Nun gut. Dann ist es wohl nicht mehr mein Problem. Tot oder fort, kommt wohl aufs Gleiche heraus.%SPEECH_OFF%Er reicht dir einen Beutel, lässt die Hand aber noch einen Moment darauf liegen.%SPEECH_ON%Ihr wisst, wenn Ihr lügt und sie zurückkommen, schicke ich jeden Botenvogel los, den ich habe, um von Eurer Ehre zu künden.%SPEECH_OFF%Du stehst auf, ziehst dein Schwert und sagst ihm, dass die Vögel dann in seinem Schädel nisten können. Der Mann nickt und lässt das Geld los.%SPEECH_ON%Nichts für ungut, Söldner, ist nur das Geschäft.%SPEECH_OFF%}"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

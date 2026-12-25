@@ -4,157 +4,109 @@ local pairs = [
 	// FILE: contracts.zip/data_001/scripts/contracts/contracts/hunting_sand_golems_contract.nut
 	{
 		en = "Shifting Sands"
-		de = ""
-	}
-	{
-		en = "Offer"
-		de = ""
+		de = "Wandelnder Sand"
 	}
 	{
 		// "Hunt down what kills people in the desert around " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Hunt down what kills people in the desert around <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
+		en = "Hunt down what kills people in the desert around <town:str>"
+		de = "Erlege, was in der Wüste rund um <town> Menschen tötet"
 	}
 	{
 		en = "Ifrits"
-		de = ""
+		de = "Ifrits"
 	}
 	{
 		en = "Creatures of living stone shaped by the blistering heat and fire of the burning sun of the south."
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Victory"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Banter"
-		de = ""
-	}
-	{
-		en = "Earthquake"
-		de = ""
-	}
-	{
-		en = "Encounter"
-		de = ""
+		de = "Wesen aus lebendem Stein, geformt von der sengenden Hitze und dem Feuer der südlichen Sonne."
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_162.png[/img]{%employer% lifts his head and seemingly regards you down the bridge of his nose. It is a powerful sneer, but he does bring you in. The Vizier claps his hands and a servant comes to you with a scroll, unfurls it, and reads.%SPEECH_ON%Ifrits have been spotted in the sands. A Crownling - that is you, traveler - is to....%SPEECH_OFF%The Vizier claps his hands again.%SPEECH_ON%Could be him, servant. That COULD be him. Be mindful with your distinctions.%SPEECH_OFF%You know the servant wants to say he didn't write the scroll, but he keeps that to himself. He finishes the announcement.%SPEECH_ON%...is to be incentivized to dispel the scorching sands back into their natural state. Annihilation of said monsters would be compensated with %reward% crowns.%SPEECH_OFF%The scroll rolls back up, the servant catches it at the sides, and he slides back out of scene. You see the Vizier again, but he is not paying attention as a slave girl feeds him grapes. | A Vizier by the name of %employer% greets you, though all the grace in the meeting is entirely invested into the bureaucratic side of the discussion.%SPEECH_ON%Crownling, Ifrits stalk the sands. Your services have been summoned to help deal with it. If you do not agree to the compensation of %reward% crowns, then we shall summon ourselves another in your stead.%SPEECH_OFF% | You enter a room to find a number of viziers buried beneath the bodies of slave girls. There is a good deal of giggling and playful skin pulling, but most notably nobody seems to notice you are there. Save for an older man who shuffles over and bows.%SPEECH_ON%Crownling, the Vizier %employer% has summoned a Crownling for the task of hunting Ifrits.%SPEECH_OFF%The old man glances over, then straightens up. The next time he speaks it is stripped of the high falutin nonsense.%SPEECH_ON%They're large sandy bastards, and they are tearing up the countryside. I warn you that they are not to be trifled with, so don't let all this show of pomp and gold fool you into tackling something you shouldn't. %reward% crowns are on the table if you accept.%SPEECH_OFF%Straightening up and clearing his throat, the old man loudly asks.%SPEECH_ON%Do you accept your summons?%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_162.png[/img]{%employer% hebt den Kopf und mustert dich offenbar über den Nasenrücken hinweg. Verächtlicher kann man kaum dreinblicken, aber immerhin bittet er dich herein. Der Wesir klatscht in die Hände, und ein Diener kommt mit einer Schriftrolle, entrollt sie und liest vor.%SPEECH_ON%Im Sand wurden Ifrits gesichtet. Ein Kronling, das bist du, Reisender, soll ...%SPEECH_OFF%Der Wesir klatscht erneut in die Hände.%SPEECH_ON%Könnte er sein, Diener. Das KÖNNTE er sein. Achte auf die Feinheiten.%SPEECH_OFF%Du weißt, dass der Diener gern sagen würde, dass er die Schriftrolle nicht geschrieben hat, aber er behält es für sich. Er liest die Verkündung zu Ende.%SPEECH_ON%... einen Anreiz erhalten, den glühenden Sand wieder in seinen natürlichen Zustand zurückzuversetzen. Die Vernichtung besagter Ungeheuer wird mit %reward% Kronen vergütet.%SPEECH_OFF%Die Schriftrolle rollt sich wieder zusammen, der Diener fängt sie an den Seiten auf und zieht sich diskret zurück. Nun siehst du den Wesir wieder, aber er beachtet dich nicht, denn eine Sklavin füttert ihn mit Trauben. | Ein Wesir namens %employer% begrüßt dich, doch alle Anmut dieser Begegnung geht vollständig in ihrem amtlichen Teil auf.%SPEECH_ON%Kronling, Ifrits ziehen durch den Sand. Deine Dienste sind angefordert, um dagegen vorzugehen. Bist du mit der Vergütung von %reward% Kronen nicht einverstanden, dann bestellen wir uns an deiner Stelle einen anderen.%SPEECH_OFF% | Du betrittst einen Raum und findest mehrere Wesire, die unter den Leibern von Sklavinnen begraben liegen. Es wird viel gekichert und verspielt gekniffen, aber vor allem scheint niemand zu merken, dass du da bist. Bis auf einen älteren Mann, der herüberschlurft und sich verneigt.%SPEECH_ON%Kronling, der Wesir %employer% hat einen Kronling bestellt, um Ifrits zu jagen.%SPEECH_OFF%Der Alte wirft einen Blick zur Seite und richtet sich dann auf. Als er wieder spricht, ist von dem hochtrabenden Geschwätz nichts mehr übrig.%SPEECH_ON%Das sind große, sandige Mistkerle, und sie verwüsten das ganze Umland. Ich warne dich, mit denen ist nicht zu spaßen, also lass dich von all dem Prunk und Gold nicht zu etwas verleiten, das du besser bleiben lässt. Auf dem Tisch liegen %reward% Kronen, wenn du annimmst.%SPEECH_OFF%Der alte Mann nimmt Haltung an, räuspert sich und fragt laut.%SPEECH_ON%Folgst du dem Ruf?%SPEECH_OFF%}"
 	}
 	{
 		en = "{I'm interested, go on. | Hunting down an enemy like this doesn't come cheap. | This is going to cost you. | Hunting a mirage in the desert. What is not to like. | The %companyname% can help, for the right price.}"
-		de = ""
-	}
-	{
-		en = "Negotiation"
-		de = ""
+		de = "{Ich habe Interesse, sprecht weiter. | So einen Gegner zu jagen ist nicht billig. | Das wird Euch etwas kosten. | Ein Trugbild durch die Wüste jagen. Was könnte schöner sein. | Für den richtigen Preis könnt Ihr auf die %companyname% zählen.}"
 	}
 	{
 		en = "{This doesn't sound like our kind of work. | I won't lead the men on a wild goose chase through the desert. | I don't think so. | I say no. The men prefer known enemies of flesh and blood.}"
-		de = ""
+		de = "{Das klingt nicht nach unserer Art von Arbeit. | Ich führe die Männer nicht auf eine sinnlose Jagd durch die Wüste. | Eher nicht. | Ich sage Nein. Den Männern sind bekannte Gegner aus Fleisch und Blut lieber.}"
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_161.png[/img]{While tracking the mysterious Ifrits, you come across an old crone who has feet like leather. She bows at your appearance.%SPEECH_ON%Ah, slaves of the coin, it is the Ifrits you seek, yes? Of course. I can see it on your faces.%SPEECH_OFF%She pauses and points out toward the dunes where you are heading.%SPEECH_ON%We are of these lands, understand? We are one with them, and when we banish and harm and be cruel to one another, the sands take to the sides of those who have been wronged. Fear yourself not the monster, but the reason it has been created, for that reason permeates these sands, and in that reasoning you shall slay but one monster but not salt the waters which cause it to spring eternal.%SPEECH_OFF% | You come across a well in the desert. A man offers you a few buckets of refreshment, remarking that the water below is unending. With not a single farm in sight, you've reason to believe there's enough water below to slake one's thirst for all time. The man does seem to sense you've other purpose in these parts though.%SPEECH_ON%I take it is the Ifrits you seek, is it not?%SPEECH_OFF%Nodding, you ask him how he knew that. He grins.%SPEECH_ON%Cause I've seen them, and what they've done, and I believed it would only be a short time until a professional army or slave of the crown would come along to resolve their disputes. The Ifrit is a monster of vengeance, and it will only succumb to that which ushered it out of the earth: cruelty.%SPEECH_OFF%Finishing your drink, you thank the stranger for his words and continue on. | A few corpses in the sands. Some have slid halfway down a dune. Another rests at the base, another far from the base. Seemingly thrown that way. The bodies being uncovered by the sands hints at some recency in the deaths. It seems whatever attacked the people pulverized them with incredible force then spent a brief time mutilating what was left, sanding the flesh down to the bone in spots. The Ifrits must be close...}"
-		de = ""
+		de = "[img]gfx/ui/events/event_161.png[/img]{Während ihr den geheimnisvollen Ifrits nachspürt, begegnet ihr einer alten Greisin mit Füßen wie aus Leder. Sie verneigt sich vor euch.%SPEECH_ON%Ah, Sklaven des Geldes, Ihr sucht die Ifrits, ja? Natürlich. Ich sehe es Euren Gesichtern an.%SPEECH_OFF%Sie hält inne und zeigt zu den Dünen, auf die ihr zusteuert.%SPEECH_ON%Wir gehören zu diesem Land, versteht Ihr? Wir sind eins mit ihm, und wenn wir einander verstoßen und quälen und grausam sind, dann schlägt sich der Sand auf die Seite derer, denen Unrecht geschah. Fürchtet nicht das Ungeheuer, sondern den Grund, aus dem es entstanden ist, denn dieser Grund durchdringt den ganzen Sand. Ein Ungeheuer mögt Ihr erschlagen, doch die Quelle, aus der sie ewig sprudeln, versiegt davon nicht.%SPEECH_OFF% | Ihr stoßt mitten in der Wüste auf einen Brunnen. Ein Mann bietet euch ein paar Eimer zur Erfrischung an und bemerkt, dass das Wasser dort unten unerschöpflich ist. Da weit und breit kein Hof zu sehen ist, glaubst du gern, dass es reicht, um für alle Zeit den Durst zu stillen. Der Mann scheint allerdings zu spüren, dass ihr aus einem anderen Grund hier seid.%SPEECH_ON%Ich nehme an, Ihr sucht die Ifrits, nicht wahr?%SPEECH_OFF%Du nickst und fragst, woher er das weiß. Er grinst.%SPEECH_ON%Weil ich sie gesehen habe und auch das, was sie angerichtet haben. Ich dachte mir, dass es nicht lange dauert, bis ein richtiges Heer oder ein Sklave der Krone vorbeikommt, um den Streit zu schlichten. Der Ifrit ist ein Ungeheuer der Rache, und er unterliegt nur dem, was ihn aus der Erde gerufen hat: der Grausamkeit.%SPEECH_OFF%Du trinkst aus, dankst dem Fremden für seine Worte und ziehst weiter. | Ein paar Leichen im Sand. Einige sind eine Düne halb hinuntergerutscht. Eine liegt am Fuß, eine andere weit davon entfernt. Offenbar wurde sie dorthin geschleudert. Dass der Sand sie noch nicht bedeckt hat, lässt vermuten, dass sie noch nicht lange tot sind. Was immer diese Leute angegriffen hat, es hat sie mit unglaublicher Kraft zermalmt und sich dann noch kurz an den Überresten ausgetobt und das Fleisch stellenweise bis auf den Knochen abgeschmirgelt. Die Ifrits müssen nah sein ...}"
 	}
 	{
 		en = "Watch where you step."
-		de = ""
+		de = "Passt auf, wo ihr hintretet."
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_153.png[/img]{At first glance, it is a mirage. The desert shifts and blurs at distance, and to the unwitting or exhausted, these sights alter and change to be whatever one wishes them to be. It is when the Ifrit turns around and rips a human body in half and slings the parts across the sands that you realize this is not an imagined monstrosity at all. It is a hellish creature, a spinning cloud of sand with stones shifting about to give it some shape of what a man might be. And as it leans forward you realize if nothing else it does share a man's disposition toward armed strangers on its land: murderous rage. | The sand dunes ahead slip from top to bottom, the sands curling toward you like a sheet being pulled off a bed. But a stone appears unearthed and another and another, and when the first stone rises you realize it is an Ifrit. A growl scratches out, a deep bellow that is crackling with the clash of sandy winds. The Ifrit takes some sloping, disjointed shape of a man, stones for bones, and sands for flesh, and it charges forth. | You find the Ifrit holding a distended sense of an arm down toward the earth. Sand blows out of the arm and the grains press a dead body into the desert, the force ripping away the clothes, and then peppering open the flesh, then it is stripped to the bone entirely and when the Ifrit is done it turns to you and ferociously growls.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_153.png[/img]{Auf den ersten Blick ist es ein Trugbild. In der Ferne verschiebt sich die Wüste und verschwimmt, und für den Ahnungslosen oder Erschöpften wandelt sich der Anblick in alles, was er sich nur wünscht. Erst als der Ifrit sich umdreht, einen Menschen in zwei Hälften reißt und die Teile über den Sand schleudert, begreifst du, dass dieses Ungetüm keine Einbildung ist. Es ist eine höllische Kreatur, eine wirbelnde Wolke aus Sand, in der Steine umherwandern und ihr so etwas wie die Gestalt eines Mannes geben. Und als sie sich vorbeugt, begreifst du, dass sie mit den Menschen zumindest eines gemeinsam hat, nämlich ihre Haltung gegenüber bewaffneten Fremden auf ihrem Land: mörderische Wut. | Die Sanddünen vor euch gleiten von oben nach unten, und der Sand rollt sich auf euch zu wie ein Laken, das man vom Bett zieht. Doch dann kommt ein Stein zum Vorschein, und noch einer, und noch einer, und als sich der erste erhebt, begreifst du, dass es ein Ifrit ist. Ein Knurren kratzt hervor, ein tiefes Brüllen, in dem sandige Winde knisternd aufeinanderprallen. Der Ifrit nimmt die schiefe, verrenkte Gestalt eines Mannes an, Steine als Knochen und Sand als Fleisch, und stürmt vor. | Du findest den Ifrit, wie er etwas, das wohl ein aufgeblähter Arm sein soll, zu Boden streckt. Sand schießt daraus hervor, und die Körner drücken einen Toten in die Wüste. Ihre Wucht reißt erst die Kleider fort, dann durchlöchert sie das Fleisch, und dann ist der Körper vollständig bis auf die Knochen abgetragen. Als der Ifrit fertig ist, wendet er sich dir zu und knurrt grimmig.}"
 	}
 	{
 		en = "Charge!"
-		de = ""
+		de = "Zum Angriff!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_160.png[/img]{As you reach the top of a sand dune, it immediately stretches away from your very feet. You find yourself sinking and roll out before the earth swallows you whole. As you tumble down the slopes, you find the adjacent dunes similarly receding, and in your belly there is a tremble, not of fear, but of the ground itself violently shaking. When it is over, you stand up and steady your feet. And Ifrits come to stand at the rim of the crater and look down at you. They scream at you, hissing ferocity scraping with the sound of sand crystalizing past one another. You are surrounded! | You pause and sigh. The desert just seems to go on and on, and just as you think that you find the view shrinking away. It takes a moment for you to realize the ground is shaking and as the sand shifts you are being sucked down. You roll away from danger and find yourself tumbling down the sand slopes. At the bottom you quickly jump to your feet and draw your weapon to face what you already know is there: the Ifrits. They stand at the rim of the dunes, staring down at you as though they trapped a rat. Their bodies are clouds of sand with floating stones to give a sort of staccato shape of what might be a man. They growl and descend downward!}"
-		de = ""
+		de = "[img]gfx/ui/events/event_160.png[/img]{Kaum habt ihr den Kamm einer Düne erreicht, weicht sie unter euren Füßen zurück. Du merkst, wie du versinkst, und rollst dich weg, bevor die Erde dich verschluckt. Während du den Hang hinunterstürzt, siehst du, dass auch die Dünen ringsum zurückweichen, und in deinem Bauch zittert es, nicht vor Angst, sondern weil der Boden selbst heftig bebt. Als es vorbei ist, stehst du auf und suchst festen Stand. Und da treten Ifrits an den Rand des Kraters und blicken auf euch herab. Sie schreien euch an, ein grimmiges Zischen, das kratzt wie Sandkörner, die aneinanderreiben. Ihr seid umzingelt! | Du hältst inne und seufzt. Die Wüste scheint einfach kein Ende zu nehmen, und kaum hast du das gedacht, schrumpft der Ausblick vor dir zusammen. Es dauert einen Moment, bis du begreifst, dass der Boden bebt und der rutschende Sand dich in die Tiefe saugt. Du rollst dich aus der Gefahr und stürzt die Sandhänge hinab. Unten springst du schnell auf die Beine und ziehst deine Waffe, um dich dem zu stellen, was dort ist, wie du längst weißt: den Ifrits. Sie stehen am Rand der Dünen und starren auf euch herab, als hätten sie eine Ratte gefangen. Ihre Leiber sind Wolken aus Sand, in denen Steine schweben und bruchstückhaft die Gestalt eines Mannes erahnen lassen. Sie knurren und kommen herunter!}"
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_160.png[/img]{The battle is over, but the Ifrits do not depart entirely. The sands which made their bodies bubble, and the stones which framed their bodies shift and tremble angrily. You can hear the hiss not of some monstrosity at all, but what is clearly the sound of humans. They hiss, the sound right at your ears. You twist around to find nothing. They hiss behind you again, and this time when you turn around the noise is gone and the sands are still and the stones earth bidden as they should be. The beasts are slain, and possibly whatever inhabited them, too. It is time to return to %employer%. | The Ifrits are slain, but the bodies only seemed to serve as vessels for something far more sinister. You catch glimpses of spirits soaring toward the horizon, but perhaps it is merely the desert itself playing tricks on you. There's no saying, except to say that the beastly nature of the Ifrits has been defeated and %employer% needs to pay you for that alone.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_160.png[/img]{Der Kampf ist vorbei, doch ganz verschwinden die Ifrits nicht. Der Sand, aus dem ihre Leiber waren, wirft Blasen, und die Steine, die sie zusammenhielten, rutschen und zittern vor Wut. Du hörst ein Zischen, aber es stammt nicht von einem Ungetüm, es ist eindeutig der Laut von Menschen. Sie zischen dir direkt in die Ohren. Du fährst herum, und da ist nichts. Wieder zischen sie hinter dir, und als du dich diesmal umdrehst, ist das Geräusch fort, der Sand liegt still, und die Steine ruhen auf der Erde, wie es sich gehört. Die Bestien sind erschlagen, und mit ihnen vielleicht auch das, was in ihnen hauste. Es wird Zeit, zu %employer% zurückzukehren. | Die Ifrits sind erschlagen, doch ihre Leiber waren wohl nur Gefäße für etwas weit Finstereres. Flüchtig siehst du Geister zum Horizont schweben, aber vielleicht spielt dir auch nur die Wüste selbst einen Streich. Wer kann das schon sagen. Sicher ist nur, dass die Ifrits als Bestien besiegt sind, und allein dafür muss %employer% dich bezahlen.}"
 	}
 	{
 		en = "It's done."
-		de = ""
+		de = "Es ist vollbracht."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_162.png[/img]{You try and enter %employer%'s room, but a guard stops you. With a bit of a brow raiser, you tell the man that the Vizier is expecting you. The guard stares down at you.%SPEECH_ON%He expects you, he does not wish to see you. Those are two different things, Crownling. The scouts have confirmed your doings in the deserts. Here is your pay, as agreed upon. Now depart. I said depart!%SPEECH_OFF%The guard stamps his foot and all the guards posted down the hall stamp their feet and face you. Now, you are no genius, but you get the feeling that it is probably time to go. | %employer% stares down at you from a throne of pillows and women. Slave women, judging by their chains, though perhaps that is just their thing. The sad faces say otherwise. The Vizier speaks, but it is almost as if it is a show for all those listening and you're just playing a part.%SPEECH_ON%Crownling, my little hawks have told me of your doings. The Ifrits have been put to rest and their sorcery shall be a threat no more! Such is the power of my gold. It is work which we have agreed to, and for that %reward% crowns is your reward.%SPEECH_OFF%As a servant hands you a purse of coins, the Vizier flitters his fingers dismissively toward you.%SPEECH_ON%Begone.%SPEECH_OFF% | You find %employer% turning an hourglass one way and back again. The sands are equally pitted to the halved bulbs. There are servants all along the wall with their heads bowed. At the adjacent wall are a line of cushions upon which sit gaudy women whose hair is tended to by women in chains. The Vizier slams the hourglass down. He crouches behind it, his eyes visile to either side of the glass, the pupils staring inward. You finally notice that the sands within are not shifting as they should, but instead twirling angrily.%SPEECH_ON%The Ifrits have been dealt with, this my hawks have told me so. Crownling, you have done your job as you were summoned to do, and for that you are to be given %reward% crowns. I hope your time in the deserts rewarded you not only with experience of combat and war, but also graced you with the notion of contemplation.%SPEECH_OFF%You're not sure what this man means. He yanks the hourglass up and starts to tilt it side to side again. The sands thrash as they bounce from side to side. A servant hands you a purse of coins and you could not depart the room faster. | You return to %employer% to find the Vizier facedown on a couch. A number of old men are knuckling his back or rubbing his feet. Across the room, a woman fans herself. She is entirely naked and her eyes never leave the Vizier's, nor his hers. The man talks almost as if you are not even in the room at all.%SPEECH_ON%Servants, hand this Crownling the purple purse with black thread. Crownling, you have done well in handling the spirits of the sands, these so-called Ifrits. It was my gold which ushered you into those deserts, and my gold which rewarded you, so let the scribes know that it is my gold which has settled this issue truly, and that the tool, this Crownling, was paid fairly.%SPEECH_OFF%A servant stabs a purple sack into your arms. The Vizier groans as an old man plants an elbow right into his ass crack.%SPEECH_ON%Need I tell you to depart, Crownling?%SPEECH_OFF% | An old man with no eyebrows greets you, stopping you just outside %employer%'s door. He pushes a sack into your arms.%SPEECH_ON%There are %reward% crowns in there, as the Vizier agreed.%SPEECH_OFF%The man looks around for listeners and seems to nod when you seeing you are the only one within earshot.%SPEECH_ON%The Ifrits are not just demons, they are wronged spirits, and you have set them free. But they will likely return, because men such as %employer% have nothing to offer this world but a waterfall of gold, and they forget that beneath that waterfall many are crushed or drowned.%SPEECH_OFF%You're not sure what he means, but an approaching guard ends the conversation and the old man slaps you across the face.%SPEECH_ON%Begone, Crownling! Take your pay and leave my sight!%SPEECH_OFF% | Of all things, a troop of cats welcome you enter %employer%'s room. You can just barely see the Vizier on the other side of a mesh with a crowd of equally amused onlookers.\n\n You look down and see the cats are carting around a piece of wood with a purse atop it. You look back up. The silhouettes are holding their breath. Sighing, you bend down and pick up the purse. One voyeur erupts and claps but is met by stern hushing. Their task complete, the cats fall down and spread out on the tile, dozing or grooming themselves or pawing at the shadows which flitter in the sunbeams. You're pretty sure %reward% crowns are in the sack, but not wanting to spend another second in the room you step outside to count.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_162.png[/img]{Du willst das Gemach von %employer% betreten, doch eine Wache hält dich auf. Mit gehobener Augenbraue erklärst du dem Mann, dass der Wesir dich erwartet. Die Wache starrt auf dich herab.%SPEECH_ON%Er erwartet dich, aber er wünscht nicht, dich zu sehen. Das sind zwei verschiedene Dinge, Kronling. Die Späher haben deine Taten in der Wüste bestätigt. Hier ist deine Bezahlung, wie vereinbart. Und nun geh. Ich sagte, geh!%SPEECH_OFF%Die Wache stampft mit dem Fuß auf, und alle Wachen im ganzen Gang stampfen ebenfalls und drehen sich zu dir. Du bist ja kein Genie, aber dich beschleicht das Gefühl, dass es wohl Zeit ist zu gehen. | %employer% starrt von einem Thron aus Kissen und Frauen auf dich herab. Sklavinnen, nach ihren Ketten zu urteilen, aber vielleicht gefällt ihnen das ja. Ihre traurigen Gesichter sagen etwas anderes. Der Wesir spricht, doch es wirkt fast wie eine Vorstellung für alle Zuhörer, in der du nur eine Rolle spielst.%SPEECH_ON%Kronling, meine kleinen Falken haben mir von deinen Taten berichtet. Die Ifrits sind zur Ruhe gebettet, und ihre Zauberei ist keine Gefahr mehr! So groß ist die Macht meines Goldes. Dies war die vereinbarte Arbeit, und %reward% Kronen sind dafür dein Lohn.%SPEECH_OFF%Während dir ein Diener einen Beutel Münzen reicht, scheucht dich der Wesir mit wedelnden Fingern fort.%SPEECH_ON%Hinfort.%SPEECH_OFF% | %employer% dreht eine Sanduhr immer wieder hin und her. Der Sand ist auf beide Hälften gleich verteilt. An der ganzen Wand stehen Diener mit gesenkten Köpfen. An der Wand daneben liegt eine Reihe Kissen, auf denen aufgeputzte Frauen sitzen, denen Frauen in Ketten das Haar richten. Der Wesir knallt die Sanduhr auf den Tisch. Er kauert sich dahinter, und links und rechts vom Glas sieht man seine Augen, die Pupillen nach innen gerichtet. Endlich fällt dir auf, dass der Sand darin nicht rieselt, wie er sollte, sondern zornig wirbelt.%SPEECH_ON%Um die Ifrits hat man sich gekümmert, das haben mir meine Falken berichtet. Kronling, du hast die Arbeit getan, zu der du gerufen wurdest, und dafür sollst du %reward% Kronen erhalten. Ich hoffe, deine Zeit in der Wüste hat dich nicht nur um Erfahrung in Kampf und Krieg bereichert, sondern dir auch ein wenig Besinnung geschenkt.%SPEECH_OFF%Du bist nicht sicher, was der Mann meint. Er reißt die Sanduhr hoch und kippt sie wieder von einer Seite auf die andere. Der Sand tobt hin und her. Ein Diener reicht dir einen Beutel Münzen, und du könntest das Gemach nicht schneller verlassen. | Du kehrst zu %employer% zurück und findest den Wesir bäuchlings auf einem Diwan. Ein paar alte Männer kneten ihm mit den Knöcheln den Rücken oder reiben ihm die Füße. Auf der anderen Seite des Raumes fächelt sich eine Frau Luft zu. Sie ist völlig nackt, und die beiden lassen einander keinen Moment aus den Augen. Der Mann redet beinahe, als wärst du gar nicht im Raum.%SPEECH_ON%Diener, reicht diesem Kronling den violetten Beutel mit dem schwarzen Faden. Kronling, du hast dich der Geister des Sandes, dieser sogenannten Ifrits, gut angenommen. Mein Gold hat dich in die Wüste geführt, und mein Gold hat dich belohnt, also sollen die Schreiber festhalten, dass in Wahrheit mein Gold diese Sache bereinigt hat und dass das Werkzeug, dieser Kronling, gerecht bezahlt wurde.%SPEECH_OFF%Ein Diener rammt dir einen violetten Beutel in die Arme. Der Wesir stöhnt, als ihm ein alter Mann den Ellbogen genau in die Arschspalte bohrt.%SPEECH_ON%Muss ich dir erst sagen, dass du gehen sollst, Kronling?%SPEECH_OFF% | Ein alter Mann ohne Augenbrauen begrüßt dich und hält dich direkt vor der Tür von %employer% auf. Er drückt dir einen Beutel in die Arme.%SPEECH_ON%Da sind %reward% Kronen drin, wie mit dem Wesir vereinbart.%SPEECH_OFF%Der Mann sieht sich nach Lauschern um und nickt, als er merkt, dass nur du in Hörweite bist.%SPEECH_ON%Die Ifrits sind nicht bloß Dämonen, sie sind Geister, denen Unrecht geschah, und du hast sie befreit. Aber wahrscheinlich kehren sie zurück, denn Männer wie %employer% haben dieser Welt nichts zu bieten als einen Wasserfall aus Gold, und sie vergessen, dass darunter viele zerschmettert werden oder ertrinken.%SPEECH_OFF%Du bist nicht sicher, was er meint, aber eine Wache nähert sich und beendet das Gespräch, und der alte Mann schlägt dir ins Gesicht.%SPEECH_ON%Hinfort, Kronling! Nimm deine Bezahlung und geh mir aus den Augen!%SPEECH_OFF% | Ausgerechnet eine Schar Katzen begrüßt dich, als du das Gemach von %employer% betrittst. Hinter einem Gitter kannst du den Wesir gerade so erkennen, umringt von ebenso vergnügten Schaulustigen.\n\n Du blickst nach unten und siehst, dass die Katzen ein Stück Holz umherkarren, auf dem ein Beutel liegt. Du blickst wieder auf. Die Umrisse halten den Atem an. Seufzend bückst du dich und hebst den Beutel auf. Einer der Zuschauer bricht in Klatschen aus, wird aber streng zum Schweigen gebracht. Die Katzen haben ihre Aufgabe erfüllt, lassen sich nieder und strecken sich auf den Fliesen aus, dösen, putzen sich oder tatzen nach den Schatten, die durch die Sonnenstrahlen huschen. In dem Beutel sind sicher %reward% Kronen, aber da du keinen Moment länger in diesem Raum bleiben willst, gehst du zum Zählen lieber nach draußen.}"
 	}
 	{
 		en = "A successful hunt."
-		de = ""
+		de = "Eine erfolgreiche Jagd."
 	}
 	{
 		en = "Rid the city of Ifrits"
-		de = ""
+		de = "Die Stadt von Ifrits befreit"
 	}
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

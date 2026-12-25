@@ -4,189 +4,137 @@ local pairs = [
 	// FILE: contracts.zip/data_001/scripts/contracts/contracts/hunting_alps_contract.nut
 	{
 		en = "Ending the Nightmare"
-		de = ""
+		de = "Den Albtraum beenden"
 	}
 	{
 		en = "alps"
-		de = ""
+		de = "Alps"
 	}
 	{
 		en = "dreamstealers"
-		de = ""
+		de = "Traumdiebe"
 	}
 	{
 		en = "soulstealers"
-		de = ""
+		de = "Seelendiebe"
 	}
 	{
 		en = "nightstalkers"
-		de = ""
+		de = "Nachtpirscher"
 	}
 	{
 		en = "nachtmars"
-		de = ""
+		de = "Nachtmahre"
 	}
 	{
 		en = "aufhockers"
-		de = ""
+		de = "Aufhocker"
 	}
 	{
 		en = "nightterrors"
-		de = ""
+		de = "Nachtschrecken"
 	}
 	{
 		en = "nightcreepers"
-		de = ""
-	}
-	{
-		en = "Offer"
-		de = ""
+		de = "Nachtschleicher"
 	}
 	{
 		// "End the nightmares haunting " + this.Contract.m.Home.getName() + " at night"
 		mode = "pattern"
-		en = "End the nightmares haunting <this.Contract.m.Home.getName()> at night"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Victory"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Encounter"
-		de = ""
-	}
-	{
-		en = "Banter"
-		de = ""
+		en = "End the nightmares haunting <town:str> at night"
+		de = "Beende die Albträume, die <town> nachts heimsuchen"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%employer% is found with a pillow in hand. A man at his side is touching its linens before bringing it to his nose. He sniffed it thrice and then shook his head before seeing fit to sniff it again anyway. %employer% waves you in.%SPEECH_ON%A peasant around these parts is reporting that a strange spirit is invading his sleep. He's offered his nightly adornments as evidence, but we know not what to make of them.%SPEECH_OFF%You look at the strange man who is nose deep in the linens again. You raise an eyebrow and state you can investigate this matter yourself. %employer% nods.%SPEECH_ON%Precisely why I'm glad you're here. I want you to stick around a night or two and see if anything spooky comes out at night. I'm sure it's nothing, but I'll pay you regardless of what shows. What say you, does this pique your interest?%SPEECH_OFF%The strange man is almost clutching into the pillow and drawing in gaping breaths as though suffocating himself. He asks if he can keep the pillow. | %employer% brings you to his desk where there's a scattering of drawings.%SPEECH_ON%I don't frequently give out my papers and pens to the local folk, but a handful of families demanded they draw out what they'd seen.%SPEECH_OFF%You take a look. Every page is different, most consisting of stick figures in rather chaotic arrangements. One of the more artistic drawings is of a strange beast crouched over a person and clutching their head as though to steal away with it. The townsman continues.%SPEECH_ON%Look like ordinary nightmares to me, but I investigated the homes and each did look mightily disturbed, as though something was slinking about while they'd slept. I want you to stick around, sellsword, and see what comes. It's probably just hooligans, but worth a look. Are you interested?%SPEECH_OFF% | You find %employer% listening to a peasant tell a tale, but upon seeing you the man suggests the layman tell it to you instead. He explains that he and many other families have been suffering horrible dreams lately. Not only this, but pets have gone missing and some children have reported being stolen away and having to walk back to their homes in the dead of night. %employer% nods.%SPEECH_ON%The whole town is on pins and needles about this, sellsword. I've heard tales of %enemy%, ghoulish cretins that feast upon one's dreams, but I'm sure it's just some damn kids up to no good. Either way, a purse has been collected and I'm prepared to dole it out for more proper protection. Are you interested?%SPEECH_OFF% | %employer% sits at his desk. He sighs heavily.%SPEECH_ON%Damn peasants are going on about %enemy% this, %enemy% that. Seems like a mountain of shit on my shoulders these days, or a mountain range even!%SPEECH_OFF%The man takes a seat and pours himself a mug of ale. He downs it quickly.%SPEECH_ON%Dream eaters this, stalkers of the night that, bah! Absolute rubbish. Well, the fools put together a chest of coin and are willing to give it out for some protection. I want you to stick around a night or two and see if these supposed spirits are real or we just got some tricksters on our hands. Are you interested?%SPEECH_OFF% | %employer% has his head in his hands and it turns side to side. You ask if you should come back another time. He slams his fists into the table.%SPEECH_ON%No! This is the perfect time. The townsfolk have been complaining of strange dreams for days now. And last night a nightmare visited upon me. I can't even make sense of it. I was standing in a field of wheat and I saw shadows passing through the stalks. But they weren't just shadows, they were flattening the wheat as they went and... well, when I woke I saw the legs of something just as they ran out my door. I... I mean we want you to stay the night and see if anything comes for you, too. Are you interested?%SPEECH_OFF% | You find %employer% flipping through a tome. Dust flutters with every page turn. He speaks without looking up.%SPEECH_ON%The town has collected payment for you to stay the night.%SPEECH_OFF%Grinning, you ask if there's a free meal with that offer. The man slowly closes the book. He looks at you rather plainly as if you'd said nothing at all.%SPEECH_ON%There is fear of bizarre monsters afoot, things that feed upon dreams. I thought it the error of superstition, but they came to me last night and I stared into its eyes. I woke in the attic praying to Davkul. What the fark is Davkul? Gods I know not what is going on, but I sure hope you take this offer. Stay through a night or two and see if we've more than rumor to fear out here.%SPEECH_OFF% | %employer% is found turning a small wooden trinket between his thumb and finger. It is shaped like a horned man. He throws it on his desk and nods at it.%SPEECH_ON%Carpenter made that. Said it visited him in the night. I said when. He said in his dreams, and it was at the foot of his bed when he awoke. Then, today, three entire families come to me stating they'd seen the same and that every one of their dogs are missing. Not found. Just gone. I know not what festers in these ungodly parts, sellsword, but I won't spend another night without some steel at our side. Are you interested in protecting %townname% for a night or two?%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{Du findest %employer% mit einem Kissen in der Hand. Ein Mann neben ihm befühlt den Bezug und hält ihn sich dann an die Nase. Er schnuppert dreimal, schüttelt den Kopf und hält es trotzdem für angebracht, noch einmal zu schnuppern. %employer% winkt dich herein.%SPEECH_ON%Dieser Bauer hier berichtet, dass ein seltsamer Geist in seinen Schlaf eindringt. Als Beweis hat er uns sein Bettzeug gebracht, aber wir wissen nicht, was wir damit anfangen sollen.%SPEECH_OFF%Du siehst den sonderbaren Mann an, dessen Nase schon wieder tief im Stoff steckt. Du hebst eine Augenbraue und sagst, dass du der Sache selbst nachgehen kannst. %employer% nickt.%SPEECH_ON%Genau deshalb bin ich froh, dass Ihr da seid. Bleibt eine Nacht oder zwei hier und seht nach, ob im Dunkeln etwas Unheimliches herauskommt. Es ist bestimmt nichts, aber ich bezahle Euch, ganz gleich, was sich zeigt. Was sagt Ihr, ist Eure Neugier geweckt?%SPEECH_OFF%Der sonderbare Mann krallt sich beinahe in das Kissen und zieht die Luft in tiefen Zügen ein, als wollte er sich ersticken. Er fragt, ob er das Kissen behalten darf. | %employer% führt dich zu seinem Schreibtisch, auf dem lauter Zeichnungen verstreut liegen.%SPEECH_ON%Normalerweise gebe ich Papier und Feder nicht an die Leute hier heraus, aber eine Handvoll Familien wollte unbedingt zeichnen, was sie gesehen haben.%SPEECH_OFF%Du siehst sie dir an. Jedes Blatt ist anders, die meisten zeigen Strichmännchen in einem ziemlichen Durcheinander. Auf einer der kunstvolleren Zeichnungen hockt eine seltsame Bestie über einem Menschen und umklammert seinen Kopf, als wollte sie sich damit davonstehlen. Der Bürgermeister fährt fort.%SPEECH_ON%Für mich sieht das nach gewöhnlichen Albträumen aus, aber ich habe mir die Häuser angesehen, und jedes wirkte gehörig durcheinandergebracht, als wäre dort etwas umhergeschlichen, während alle schliefen. Bleibt eine Weile hier, Söldner, und seht, was kommt. Wahrscheinlich sind es nur ein paar Rüpel, aber einen Blick ist es wert. Habt Ihr Interesse?%SPEECH_OFF% | %employer% hört sich gerade die Geschichte eines Bauern an, doch als er dich sieht, schlägt er vor, dass der Mann sie lieber dir erzählt. Der erklärt, dass er und viele andere Familien in letzter Zeit schreckliche Träume haben. Damit nicht genug, auch Haustiere sind verschwunden, und einige Kinder berichten, sie seien verschleppt worden und hätten mitten in der Nacht nach Hause laufen müssen. %employer% nickt.%SPEECH_ON%Der ganze Ort sitzt deswegen wie auf glühenden Kohlen, Söldner. Ich kenne die Geschichten über %enemy%, schaurige Gestalten, die sich an unseren Träumen laben, aber ich bin sicher, das sind nur ein paar verdammte Gören, die Unfug treiben. So oder so, wir haben Geld gesammelt, und ich bin bereit, es für ordentlichen Schutz auszugeben. Habt Ihr Interesse?%SPEECH_OFF% | %employer% sitzt an seinem Schreibtisch und seufzt schwer.%SPEECH_ON%Diese verdammten Bauern reden nur noch von diesem Zeug, %enemy% hier, %enemy% da. In letzter Zeit fühlt es sich an, als läge mir ein Berg aus Scheiße auf den Schultern, ach was, ein ganzes Gebirge!%SPEECH_OFF%Der Mann schenkt sich einen Krug Bier ein und stürzt ihn hinunter.%SPEECH_ON%Traumfresser hier, Jäger der Nacht da, pah! Völliger Blödsinn. Tja, die Narren haben eine Truhe voll Münzen zusammengelegt und wollen sie für ein wenig Schutz hergeben. Bleibt eine Nacht oder zwei hier und seht nach, ob es diese angeblichen Geister wirklich gibt oder ob uns nur ein paar Witzbolde zum Narren halten. Habt Ihr Interesse?%SPEECH_OFF% | %employer% hat den Kopf in die Hände gestützt und wiegt ihn hin und her. Du fragst, ob du ein andermal wiederkommen sollst. Er schlägt die Fäuste auf den Tisch.%SPEECH_ON%Nein! Der Moment könnte nicht besser sein. Seit Tagen klagen die Leute über seltsame Träume. Und letzte Nacht kam ein Albtraum auch zu mir. Ich werde nicht einmal schlau daraus. Ich stand in einem Weizenfeld und sah Schatten durch die Halme ziehen. Aber es waren nicht bloß Schatten, sie drückten den Weizen nieder, wo sie gingen, und ... nun, als ich aufwachte, sah ich gerade noch die Beine von irgendetwas, das zu meiner Tür hinauslief. Ich ... ich meine, wir wollen, dass Ihr über Nacht bleibt und seht, ob auch zu Euch etwas kommt. Habt Ihr Interesse?%SPEECH_OFF% | %employer% blättert gerade in einem dicken Buch. Mit jeder Seite wirbelt Staub auf. Er spricht, ohne aufzublicken.%SPEECH_ON%Der Ort hat Geld gesammelt, damit Ihr über Nacht bleibt.%SPEECH_OFF%Grinsend fragst du, ob zu dem Angebot auch eine warme Mahlzeit gehört. Langsam schlägt der Mann das Buch zu. Er sieht dich ausdruckslos an, als hättest du gar nichts gesagt.%SPEECH_ON%Man fürchtet, dass hier absonderliche Ungeheuer umgehen, Wesen, die sich von Träumen nähren. Ich hielt es für dummen Aberglauben, aber letzte Nacht kamen sie zu mir, und ich habe ihnen in die Augen gestarrt. Aufgewacht bin ich auf dem Dachboden, im Gebet zu Davkul. Wer zum Henker ist Davkul? Bei den Göttern, ich weiß nicht, was hier vor sich geht, aber ich hoffe sehr, dass Ihr das Angebot annehmt. Bleibt eine Nacht oder zwei und seht, ob wir hier draußen mehr als nur Gerüchte zu fürchten haben.%SPEECH_OFF% | %employer% dreht ein kleines Stück Holz zwischen Daumen und Zeigefinger. Es hat die Form eines gehörnten Mannes. Er wirft es auf den Schreibtisch und deutet mit dem Kopf darauf.%SPEECH_ON%Hat der Zimmermann gemacht. Sagt, es habe ihn in der Nacht besucht. Ich frage, wann. Er sagt, in seinen Träumen, und als er aufwachte, stand es am Fußende seines Bettes. Und heute kommen gleich drei Familien zu mir und sagen, sie hätten dasselbe gesehen und all ihre Hunde seien verschwunden. Nicht gefunden. Einfach weg. Ich weiß nicht, was in dieser gottlosen Gegend sein Unwesen treibt, Söldner, aber ich verbringe keine Nacht mehr ohne ein wenig Stahl an unserer Seite. Habt Ihr Interesse, %townname% eine Nacht oder zwei zu beschützen?%SPEECH_OFF%}"
 	}
 	{
 		en = "{How many crowns can you muster? | Let's talk pay. | Let's talk crowns. | We could look into this. For the right price.}"
-		de = ""
-	}
-	{
-		en = "Negotiation"
-		de = ""
+		de = "{Wie viele Kronen könnt Ihr aufbringen? | Reden wir über die Bezahlung. | Reden wir über Kronen. | Wir könnten uns das ansehen. Für den richtigen Preis.}"
 	}
 	{
 		en = "{This doesn't sound like mercenary work. | This doesn't sound like our kind of work. | That's not the kind of work we're looking for.}"
-		de = ""
+		de = "{Das klingt nicht nach Arbeit für Söldner. | Das klingt nicht nach unserer Art von Arbeit. | Das ist nicht die Art von Arbeit, die wir suchen.}"
 	}
 	{
 		en = "Near %townname%..."
-		de = ""
+		de = "Bei %townname% ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{As you pass the time, an old man comes down the path. Without any prompting, he states that if it is the pale men you seek then it is best you wait til night. %randombrother% asks what he means by pale men. The old man laughs.%SPEECH_ON%Truthfully, they is neither pale nor men, but I don't know how else to put them in this world. My elders called them %enemy%, monsters that put ill notions and visions in your head and then feed on the fear which crops. But yer a sturdy lot, ye'll do well.%SPEECH_OFF%He thumbs his nose and wishes you good luck. | While you're checking your map and getting a lay of the land, %randombrother% comes up with an elderly woman at his side. She's looks old as oak and waves you down with a trembling hand. You lend an ear and she speaks in a coarse tone.%SPEECH_ON%They come at night. Them and their visions.%SPEECH_OFF%She raises a finger.%SPEECH_ON%Only at night! They live for corruption. Not of the land, but of your mind. My mother called them %enemy%, givers of apparitions and the unreal. When you find them, you will hear the hissing of your sanity slipping away. Hold it tight and ye shall survive yet.%SPEECH_OFF% | %randombrother% comes to your side. He says that he's heard of these beasts before.%SPEECH_ON%Ye old monster tale about things which squat in your windowsill and watch you sleep, or they climb up on your bedrest and peel your dreams open and look in. Some say it ain't none of that. They say they can get ya while yer awake, put visions right in yer noggin to see things that ain't there.%SPEECH_OFF% | %randombrother% comes to you with a pensive look on his face. He explains that a long time ago he knew a man that'd been hanged for a murder. Said he chopped his children to bits. But the accused stated he'd just been butchering the chickens. Saw them and their feathers, said they was nothing if not fowl. He said when he came to and saw the atrocity before him that a beast snickered from his windowsill, squattin' there giggling all smarmlike. The sellsword nods.%SPEECH_ON%When they hanged that fella they said he yelled out at something and ran off the stool. Said he kept running, said he kept spitting vengeance despite the rope ripping his neck up onto his ears.%SPEECH_OFF% | %randombrother% comes to you with a scouting report. He states that locals haven't seen any beast, but they have been seeing things in the unusual way. When you ask for an explanation, the sellsword shrugs.%SPEECH_ON%I couldn't put it rightly, sir. Seems to me they're just seeing things. Visions and the like. I ain't one to trust such nonsense, but they was earnest about the matter.%SPEECH_OFF% | As you pass the time, an old man comes down the path. Without any prompting, he states that if it is the pale men you seek then it is best you wait til night. %randombrother% asks what he means by pale men. The old man laughs.%SPEECH_ON%Truthfully, they is neither pale nor men, but I don't know how else to put them in this world. My elders called them alps, monsters that plant nightmares in your head and feed on the fears which crop.%SPEECH_OFF%He thumbs his nose and wishes you good luck. | While you're checking your map and getting a lay of the land, %randombrother% comes up with an elderly woman at his side. She's looks old as oak and waves you down with a trembling hand. You lend an ear and she speaks in a coarse tone.%SPEECH_ON%They come at night.%SPEECH_OFF%She raises a finger.%SPEECH_ON%Only at night! They live for corruption. Not of the land, but of your mind. My mother called them %enemy%. When you find them, you will hear the hissing of your sanity slipping away. Hold it tight.%SPEECH_OFF% | %randombrother% comes to your side. He says that he's heard of these beasts before.%SPEECH_ON%You hear whispers about them now and again. Things which squat in your windowsill and watch you sleep, or they climb up on your bedrest and peel your dreams open and look in. They call them alps and the way I understand it they only come out at night. If they exist at all, of course.%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{Während ihr euch die Zeit vertreibt, kommt ein alter Mann den Weg herunter. Ungefragt erklärt er, wenn ihr die bleichen Männer sucht, dann wartet ihr am besten bis zur Nacht. %randombrother% fragt, was er mit bleichen Männern meint. Der Alte lacht.%SPEECH_ON%In Wahrheit sind sie weder bleich noch Männer, aber ich weiß nicht, wie ich sie sonst in dieser Welt unterbringen soll. Meine Ahnen nannten sie %enemy%, Ungeheuer, die Euch böse Gedanken und Trugbilder in den Kopf setzen und sich dann an der Angst laben, die daraus sprießt. Aber Ihr seid ein zäher Haufen, Ihr schafft das schon.%SPEECH_OFF%Er tippt sich an die Nase und wünscht euch viel Glück. | Du siehst gerade auf die Karte und machst dir ein Bild von der Gegend, als %randombrother% mit einer alten Frau an seiner Seite zu dir kommt. Sie sieht alt aus wie eine Eiche und winkt dir mit zitternder Hand. Du leihst ihr dein Ohr, und sie spricht mit rauer Stimme.%SPEECH_ON%Sie kommen in der Nacht. Sie und ihre Trugbilder.%SPEECH_OFF%Sie hebt einen Finger.%SPEECH_ON%Nur in der Nacht! Sie leben für das Verderben. Nicht das des Landes, sondern das Eures Geistes. Meine Mutter nannte sie %enemy%, Bringer von Erscheinungen und Dingen, die nicht sind. Wenn Ihr sie findet, hört Ihr zischend Euren Verstand entweichen. Haltet ihn gut fest, dann überlebt Ihr vielleicht.%SPEECH_OFF% | %randombrother% kommt zu dir. Er sagt, von diesen Bestien habe er schon einmal gehört.%SPEECH_ON%Ist so ein altes Schauermärchen über Dinger, die auf dem Fensterbrett hocken und dir beim Schlafen zusehen, oder sie klettern aufs Bett, pellen deine Träume auf und schauen hinein. Manche sagen, das stimmt alles nicht. Die sagen, sie kriegen dich auch, wenn du wach bist, und setzen dir Bilder direkt in den Schädel, bis du Sachen siehst, die gar nicht da sind.%SPEECH_OFF% | %randombrother% kommt mit nachdenklicher Miene zu dir. Er erzählt, dass er vor langer Zeit einen Mann kannte, der für einen Mord gehängt wurde. Er soll seine Kinder in Stücke gehackt haben. Der Beschuldigte behauptete aber, er habe nur die Hühner geschlachtet. Er habe sie und ihre Federn gesehen, es sei ganz sicher Federvieh gewesen. Als er wieder zu sich kam und die Gräueltat vor sich sah, habe eine Bestie auf dem Fensterbrett gehockt und schmierig vor sich hin gekichert. Der Söldner nickt.%SPEECH_ON%Als sie den Kerl gehängt haben, hat er irgendwas angebrüllt und ist vom Schemel gerannt, heißt es. Und immer weitergerannt, heißt es, und immer weiter hat er Rache gespuckt, obwohl ihm der Strick den Hals bis über die Ohren aufgerissen hat.%SPEECH_OFF% | %randombrother% kommt vom Auskundschaften zurück. Eine Bestie habe hier niemand gesehen, berichtet er, aber die Leute sähen Dinge auf eine ungewöhnliche Art. Als du nach einer Erklärung fragst, zuckt der Söldner mit den Schultern.%SPEECH_ON%Ich kann's nicht richtig beschreiben, Hauptmann. Mir scheint, sie sehen einfach Sachen. Trugbilder und dergleichen. Ich gebe sonst nichts auf solchen Unsinn, aber denen war es ernst damit.%SPEECH_OFF% | Während ihr euch die Zeit vertreibt, kommt ein alter Mann den Weg herunter. Ungefragt erklärt er, wenn ihr die bleichen Männer sucht, dann wartet ihr am besten bis zur Nacht. %randombrother% fragt, was er mit bleichen Männern meint. Der Alte lacht.%SPEECH_ON%In Wahrheit sind sie weder bleich noch Männer, aber ich weiß nicht, wie ich sie sonst in dieser Welt unterbringen soll. Meine Ahnen nannten sie Alps, Ungeheuer, die Euch Albträume in den Kopf pflanzen und sich an der Angst laben, die daraus sprießt.%SPEECH_OFF%Er tippt sich an die Nase und wünscht euch viel Glück. | Du siehst gerade auf die Karte und machst dir ein Bild von der Gegend, als %randombrother% mit einer alten Frau an seiner Seite zu dir kommt. Sie sieht alt aus wie eine Eiche und winkt dir mit zitternder Hand. Du leihst ihr dein Ohr, und sie spricht mit rauer Stimme.%SPEECH_ON%Sie kommen in der Nacht.%SPEECH_OFF%Sie hebt einen Finger.%SPEECH_ON%Nur in der Nacht! Sie leben für das Verderben. Nicht das des Landes, sondern das Eures Geistes. Meine Mutter nannte sie %enemy%. Wenn Ihr sie findet, hört Ihr zischend Euren Verstand entweichen. Haltet ihn gut fest.%SPEECH_OFF% | %randombrother% kommt zu dir. Er sagt, von diesen Bestien habe er schon einmal gehört.%SPEECH_ON%Ab und zu hört man etwas über sie munkeln. Dinger, die auf dem Fensterbrett hocken und dir beim Schlafen zusehen, oder sie klettern aufs Bett, pellen deine Träume auf und schauen hinein. Man nennt sie Alps, und soweit ich weiß, kommen sie nur nachts heraus. Falls es sie überhaupt gibt, natürlich.%SPEECH_OFF%}"
 	}
 	{
 		en = "{Keep your eyes peeled. | We need to be ready for this. | Stay awake, people.}"
-		de = ""
+		de = "{Haltet die Augen offen. | Darauf müssen wir vorbereitet sein. | Bleibt wach, Männer.}"
 	}
 	{
 		en = "[img]gfx/ui/events/event_102.png[/img]{%randombrother% hurriedly comes to your side.%SPEECH_ON%Something's moving just yonder.%SPEECH_OFF%You take your eyes to the perimeter of the patrol. Whatever it is, it's not moving so much as slipping over the ground. It looks like a skinned deer pacing backwards and its eyes leave streams of jet black behind as though to etch horror itself over the earth. You tell the men to grab their weapons. | Assessing your map by a torchlight, you suddenly see a black shape bounding through the darkness. It is a mess of limbs cartwheeling over the earth, flailing forward with unseemly speed. It stalks as low as a snake, yet you hear the choking snarl of someone dying in their sleep. You order the men to arms. | A pale shape stalks the rim of the company's patrol. It crouches in the tall grass and stares at the company. Finally, you walk forward and hold your arms out and close your eyes. Immediately, %randombrother% calls out.%SPEECH_ON%Sir get back! Sir, oh by the gods there are more!%SPEECH_OFF%You open your eyes and nod. Finally, they've come.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_102.png[/img]{%randombrother% kommt hastig zu dir.%SPEECH_ON%Da drüben bewegt sich was.%SPEECH_OFF%Du lässt den Blick über den Rand des Postengangs schweifen. Was immer es ist, es bewegt sich weniger, als dass es über den Boden gleitet. Es sieht aus wie ein gehäutetes Reh, das rückwärts schreitet, und seine Augen ziehen tiefschwarze Schlieren hinter sich her, als wollten sie der Erde das Grauen selbst einritzen. Du befiehlst den Männern, zu den Waffen zu greifen. | Du studierst gerade im Schein einer Fackel die Karte, als du plötzlich eine schwarze Gestalt durch die Dunkelheit springen siehst. Ein Gewirr aus Gliedmaßen schlägt Räder über den Boden und wirbelt mit widernatürlicher Geschwindigkeit voran. Es pirscht so tief wie eine Schlange, und doch hörst du das erstickte Knurren von jemandem, der im Schlaf stirbt. Du rufst die Männer zu den Waffen. | Eine bleiche Gestalt schleicht am Rand des Postengangs entlang. Sie duckt sich ins hohe Gras und starrt die Kompanie an. Schließlich trittst du vor, breitest die Arme aus und schließt die Augen. Sofort ruft %randombrother% nach dir.%SPEECH_ON%Hauptmann, zurück! Hauptmann, oh bei den Göttern, da sind noch mehr!%SPEECH_OFF%Du öffnest die Augen und nickst. Endlich sind sie da.}"
 	}
 	{
 		en = "Charge!"
-		de = ""
+		de = "Zum Angriff!"
 	}
 	{
 		en = "Alps"
-		de = ""
+		de = "Alps"
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_122.png[/img]{The monsters are slain. You take your sword and hack into one's neck. The blade cuts through with complete ease and the head lolls off into the grass. Its eyesockets are barren and concave. There's nothing inside, no flesh, no muscle. Whatever. You tell the men to get ready for a return march to %employer%. | The alps lay in the grass and though you know you saw them hurt, their flesh seems to have healed over and they seem more slain by your resilience than any weapon. You take your sword to saw a head off, only to find the blade slides right through the skin and the neckhole puckers closed. You stab the body a few times, twisting the blade to rend the flesh unmendable. Sinews slither briefly before coming to rest in the wound's hole. Not sure what to make of that, you shovel the head into a bag and tell the men ready a return to %employer%.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_122.png[/img]{Die Ungeheuer sind erschlagen. Du nimmst dein Schwert und hackst einem in den Hals. Die Klinge geht mühelos hindurch, und der Kopf kullert ins Gras. Seine Augenhöhlen sind leer und eingefallen. Da ist nichts drin, kein Fleisch, kein Muskel. Was soll's. Du sagst den Männern, sie sollen sich für den Rückmarsch zu %employer% bereit machen. | Die Alps liegen im Gras, und obwohl du genau gesehen hast, wie sie verwundet wurden, scheint ihr Fleisch wieder verheilt zu sein, als hätte sie eher euer Durchhaltevermögen erschlagen als irgendeine Waffe. Du willst einem mit dem Schwert den Kopf absägen, doch die Klinge gleitet einfach durch die Haut, und das Loch im Hals zieht sich wieder zusammen. Du stichst ein paarmal auf den Körper ein und drehst die Klinge, damit das Fleisch nicht mehr zusammenfindet. Die Sehnen schlängeln sich kurz, dann kommen sie in der Wunde zur Ruhe. Du weißt nicht recht, was du davon halten sollst, schaufelst den Kopf in einen Sack und sagst den Männern, sie sollen sich für die Rückkehr zu %employer% bereit machen.}"
 	}
 	{
 		en = "Payment awaits."
-		de = ""
+		de = "Die Bezahlung wartet."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%employer% asks to see the alp's remains. You take it out of the bag. The flesh has deflated and you hold the head more like a scalp than a skull. The townsman touches it with his finger and the alp skin twists away like snakeskin. He asks if they fought well. You shrug.%SPEECH_ON%Hardy creatures to be certain, but I won't lose sleep over them.%SPEECH_OFF%The man nods reluctantly.%SPEECH_ON%Right. Well, here is your reward as promised. And throw that awful thing away.%SPEECH_OFF% | You dump the alp's head onto %employer%'s desk. It flops over the wood until its maw rests wide, its emptied eyesockets drooping sadly at the world above. %employer% takes a fire iron and fishes around the skull before hanging its shapelessness in the air.%SPEECH_ON%What an awful thing this is. I should let you know that many folks came to me just hours ago stating they'd visions of fields being bathed in a glorious light. Like they'd dreamt the renewal of the world whole. So I don't know if every last one of these monsters is gone, but it seems %townname%'s plight has been well taken care of. I'll see to it that you get your reward as promised.%SPEECH_OFF% | %employer% meets you in his room and laughs at the knapsack you've brought. He shakes his head as he pours a drink.%SPEECH_ON%You need not show me that foul thing's face, sellsword. It visited me just hours ago, while I was sitting right there writing notes, an intrusion that was a dream, a sight of its death as though its spirit had been severed from mine and I was forced to see it go. And in its leaving I saw you standing there, sword in hand, victorious as all get out.%SPEECH_OFF%You nod and ask if you looked good. He laughs.%SPEECH_ON%You looked a slayer of worlds, certainly a slayer of that creature's world and, I must fear, perhaps a bit of mine as well. Stolen, permanently. Well, no matter, I as a man whole or a man sundered, I've promised you a good pay and here it is.%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%employer% will die Überreste des Alps sehen. Du holst sie aus dem Sack. Das Fleisch ist in sich zusammengefallen, und du hältst den Kopf eher wie einen Skalp als wie einen Schädel. Der Bürgermeister berührt ihn mit dem Finger, und die Haut des Alps windet sich davon wie eine Schlangenhaut. Er fragt, ob sie gut gekämpft haben. Du zuckst mit den Schultern.%SPEECH_ON%Zähe Kreaturen, ohne Zweifel, aber um den Schlaf bringen die mich nicht.%SPEECH_OFF%Der Mann nickt zögerlich.%SPEECH_ON%Gut. Nun, hier ist Eure Belohnung, wie versprochen. Und werft dieses scheußliche Ding weg.%SPEECH_OFF% | Du kippst den Kopf des Alps auf den Schreibtisch von %employer%. Er klatscht aufs Holz, bis sein Maul weit offen steht und die leeren Augenhöhlen traurig zur Welt hinaufblicken. %employer% nimmt einen Schürhaken, stochert am Schädel herum und lässt das formlose Etwas dann in der Luft baumeln.%SPEECH_ON%Was für ein scheußliches Ding. Ihr solltet wissen, dass erst vor ein paar Stunden viele Leute zu mir kamen und von Feldern erzählten, die in herrlichem Licht badeten. Als hätten sie von der Erneuerung der ganzen Welt geträumt. Ich weiß also nicht, ob auch das letzte dieser Ungeheuer fort ist, aber die Not von %townname% scheint gelindert. Ich sorge dafür, dass Ihr Eure Belohnung bekommt, wie versprochen.%SPEECH_OFF% | %employer% empfängt dich in seinem Zimmer und lacht über den Rucksack, den du mitgebracht hast. Kopfschüttelnd schenkt er sich etwas zu trinken ein.%SPEECH_ON%Ihr müsst mir die Fratze dieses Viehs nicht zeigen, Söldner. Vor ein paar Stunden hat es mich besucht, als ich genau dort saß und schrieb. Es drang in mich ein wie ein Traum, ein Bild seines Todes, als hätte man seinen Geist von meinem abgetrennt, und ich musste zusehen, wie er verging. Und dabei sah ich Euch dort stehen, das Schwert in der Hand, siegreich, wie man nur sein kann.%SPEECH_OFF%Du nickst und fragst, ob du dabei gut ausgesehen hast. Er lacht.%SPEECH_ON%Ihr saht aus wie einer, der Welten erschlägt, die Welt dieser Kreatur ganz gewiss und, wie ich fürchten muss, vielleicht auch ein Stück der meinen. Gestohlen, für immer. Nun, sei's drum. Ob ganzer Mann oder zerrissener, ich habe Euch gutes Geld versprochen, und hier ist es.%SPEECH_OFF%}"
 	}
 	{
 		en = "A successful hunt."
-		de = ""
+		de = "Eine erfolgreiche Jagd."
 	}
 	{
 		en = "Rid the town of unnatural nightmares"
-		de = ""
+		de = "Den Ort von unnatürlichen Albträumen befreit"
 	}
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_33.png[/img]{You wager the men have earned themselves a good rest and take a break in %townname%. The men spend the nap in slumbers so deep they might as well be dead. Awaking, the men stretch and yawn. Not a one has a dream or nightmare to speak of, the snooze but a brief touch of oblivion, and a much needed one at that.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_33.png[/img]{Du findest, dass sich die Männer eine ordentliche Rast verdient haben, und legst in %townname% eine Pause ein. Sie schlafen so tief, dass sie ebenso gut tot sein könnten. Als sie aufwachen, strecken sie sich und gähnen. Nicht einer weiß von einem Traum oder einem Albtraum zu berichten, der Schlaf war nur eine kurze Berührung mit dem Vergessen, und die hatten sie bitter nötig.}"
 	}
 	{
 		en = "I feel refreshed!"
-		de = ""
+		de = "Ich fühle mich wie neugeboren!"
 	}
 	{
 		en = "Refreshed from having a great night's sleep"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
-	}
-	{
-		en = "enemy"
-		de = ""
+		de = "Hat wunderbar geschlafen und fühlt sich erholt"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

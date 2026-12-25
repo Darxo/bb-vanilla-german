@@ -4,241 +4,179 @@ local pairs = [
 	// FILE: contracts.zip/data_001/scripts/contracts/contracts/hunting_hexen_contract.nut
 	{
 		en = "A Pact With Witches"
-		de = ""
-	}
-	{
-		en = "Offer"
-		de = ""
+		de = "Ein Pakt mit Hexen"
 	}
 	{
 		en = "Stay around %townname% and protect %employer%'s firstborn son"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Failure2"
-		de = ""
-	}
-	{
-		en = "Success"
-		de = ""
-	}
-	{
-		en = "Curse"
-		de = ""
-	}
-	{
-		en = "Encounter"
-		de = ""
-	}
-	{
-		en = "Banter"
-		de = ""
+		de = "Bleibe rund um %townname% und beschütze den erstgeborenen Sohn von %employer%"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{You find %employer% with a scapula around his neck, though its ordinary thaumaturgical arrangements have been replaced with garlic and onions. He has tears in his eyes.%SPEECH_ON%Oh sellsword am I glad to see you! Please, sit.%SPEECH_OFF%Ducking under herb-heavy streamers, you come and sit before the man. Your eyes slim and begin to water. He continues.%SPEECH_ON%Look, this is going to make me sound like the biggest goddam fool you've ever come by, but listen. Many years ago my firstborn, %protectee%, came into this world clothed in illness. Desperate, I sought the aid of witches...%SPEECH_OFF%You hold up your hand. You ask him if he made a pact and if they're here to collect on the debt. The man nods.%SPEECH_ON%Aye. Eighteen years is what they promised and tonight is his eighteenth upon the earth. This is no simple task, sellsword. These women are dangerous beyond any steel's proper reckoning, and I wager they'll be all the more hellish once they learn I refuse to pay. Are you sure you wish to help me protect my child?%SPEECH_OFF%Wiping your eyes, you weigh the options... | %employer% is found in the corner of his room. He's contorted to look out the window like a marmot from its warren. Seeing your shadow stretch over him, he leaps and clutches his chest. His wink of cowardice is no laughing matter, though, and he comes to you earnestly.%SPEECH_ON%Witches have hexed my family! Well, hexed my bloodline. Well, more specifically my firstborn, %protectee%. Many moons ago I struggled to put it in... you know, with the wife. I asked the witches for help and they brewed me something proper for the bedroom. Of course, witches being what they is, they're now back and asking to take my firstborn away!%SPEECH_OFF%You're amazed that witches would do that to him and express your sympathy. %employer% snaps at you.%SPEECH_ON%This is no joking matter! I need protection for my firstborn, are you willing to help save %protectee% or not?%SPEECH_OFF% | You find %employer% fervently flipping through books. It's in a manner which suggests he's pored over them previously and now he's just hurriedly hunting for any missed clue. There is none and he throws the tomes off his table with a burst of anger. Seeing you, he wipes his forehead and explains.%SPEECH_ON%I've searched high and low for an answer, but it seems I will have to resort to steel. That would be your steel, sellsword. I'll be honest with you. I made dealings with witches many years ago to protect my firstborn, %protectee%, from a hellish fever. The child survived, but now those awful women are coming back and demand my child as payment.%SPEECH_OFF%You nod. This is almost as bad as the schemes of some loan sharks. He continues, poling a finger into the desk.%SPEECH_ON%I need you here, sellsword. I need a sword to protect %protectee% through the night, and to kill these damned wenches so that my bloodline can live on beyond this nightmare. Are you willing to help?%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%employer% trägt ein Skapulier um den Hals, doch statt der üblichen wundertätigen Anhänger baumeln Knoblauch und Zwiebeln daran. Er hat Tränen in den Augen.%SPEECH_ON%Oh, Söldner, bin ich froh, Euch zu sehen! Bitte, setzt Euch.%SPEECH_OFF%Du duckst dich unter den mit Kräutern behängten Schnüren hindurch und nimmst vor dem Mann Platz. Deine Augen werden schmal und fangen an zu tränen. Er fährt fort.%SPEECH_ON%Hört zu, das lässt mich jetzt klingen wie den größten gottverdammten Narren, der Euch je begegnet ist, aber hört mich an. Vor vielen Jahren kam mein Erstgeborener, %protectee%, schwer krank zur Welt. In meiner Verzweiflung bat ich Hexen um Hilfe ...%SPEECH_OFF%Du hebst die Hand. Du fragst, ob er einen Pakt geschlossen hat und ob sie nun kommen, um die Schuld einzutreiben. Der Mann nickt.%SPEECH_ON%Ja. Achtzehn Jahre haben sie ihm versprochen, und heute Nacht wird er achtzehn. Das ist keine leichte Aufgabe, Söldner. Diese Frauen sind gefährlicher als aller Stahl, und ich wette, sie werden zu wahren Furien, wenn sie erfahren, dass ich nicht zahlen will. Seid Ihr sicher, dass Ihr mir helfen wollt, mein Kind zu beschützen?%SPEECH_OFF%Du wischst dir die Augen und wägst ab ... | Du findest %employer% in der Ecke seines Zimmers. Verrenkt späht er aus dem Fenster wie ein Murmeltier aus seinem Bau. Als dein Schatten auf ihn fällt, fährt er hoch und greift sich an die Brust. Über seine Furcht lässt sich aber nicht lachen, und er kommt mit ernster Miene zu dir.%SPEECH_ON%Hexen haben meine Familie verflucht! Also, mein Blut. Also, genauer gesagt meinen Erstgeborenen, %protectee%. Vor vielen Monden hatte ich Mühe, ihn reinzu... Ihr wisst schon, bei meiner Frau. Ich bat die Hexen um Hilfe, und sie brauten mir etwas Anständiges fürs Schlafzimmer. Aber Hexen sind nun mal Hexen, und jetzt sind sie zurück und wollen mir meinen Erstgeborenen nehmen!%SPEECH_OFF%Du staunst, dass Hexen ihm so etwas antun, und sprichst ihm dein Mitgefühl aus. %employer% fährt dich an.%SPEECH_ON%Das ist nicht zum Lachen! Ich brauche Schutz für meinen Erstgeborenen. Seid Ihr bereit, %protectee% zu retten, oder nicht?%SPEECH_OFF% | %employer% blättert wie im Fieber durch seine Bücher. Offenbar hat er sie alle schon gründlich gelesen und sucht nur noch hastig nach einem Hinweis, der ihm entgangen ist. Es gibt keinen, und in einem Wutausbruch fegt er die Wälzer vom Tisch. Als er dich sieht, wischt er sich über die Stirn und erklärt es dir.%SPEECH_ON%Ich habe überall nach einer Lösung gesucht, aber wie es aussieht, muss ich auf Stahl zurückgreifen. Das wäre Euer Stahl, Söldner. Ich will ehrlich zu Euch sein. Vor vielen Jahren habe ich mich mit Hexen eingelassen, um meinen Erstgeborenen, %protectee%, vor einem höllischen Fieber zu bewahren. Das Kind überlebte, aber jetzt kommen diese grässlichen Weiber zurück und verlangen es als Bezahlung.%SPEECH_OFF%Du nickst. Das ist fast so schlimm wie die Machenschaften mancher Geldverleiher. Er fährt fort und bohrt den Finger in den Schreibtisch.%SPEECH_ON%Ich brauche Euch hier, Söldner. Ich brauche ein Schwert, das %protectee% durch die Nacht bringt und diese verdammten Weiber tötet, damit mein Blut diesen Albtraum überdauert. Seid Ihr bereit zu helfen?%SPEECH_OFF%}"
 	}
 	{
 		en = "{You'll have to pay us very well in order to take on this enemy. | Convince me this is worth it with a full pouch of crowns. | I expect to be paid very well to fight an enemy as this.}"
-		de = ""
-	}
-	{
-		en = "Negotiation"
-		de = ""
+		de = "{Für so einen Gegner müsst Ihr uns schon sehr gut bezahlen. | Überzeugt mich mit einem prallen Beutel Kronen, dass sich das lohnt. | Für so einen Gegner erwarte ich eine sehr gute Bezahlung.}"
 	}
 	{
 		en = "{Sounds to me like you should honor your pact. | This won't be worth the risk. | I'd rather not get the company involved with an enemy like this.}"
-		de = ""
+		de = "{Klingt für mich, als solltet Ihr Euren Pakt einhalten. | Das ist das Risiko nicht wert. | Mit so einem Gegner soll sich die Kompanie lieber nicht anlegen.}"
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%randombrother% comes up to you. He's auguring his ear with a pinky.%SPEECH_ON%Hey there captain. You seen any of them saucy broads yet?%SPEECH_OFF%Hearing this, %randombrother2% comes over. He leans in.%SPEECH_ON%Hey, the way I hear it them hexes ARE quite the lookers, but that's how they get ya. They fool ya with their charms and then eat yer very soul.%SPEECH_OFF%Laughing, %randombrother% wipes the wax on %randombrother2%'s garb.%SPEECH_ON%They'll have to go to %randomtown% to get my soul, then, cause another woman done beat them to the punch.%SPEECH_OFF% | You're inspecting inventory when %randombrother% comes up. You'd sent him to scout the lands and he's readied a report.%SPEECH_ON%Sir, nothing sighted as of yet, but I got talking to some of the locals. The way they have it, the witches make pacts with regular folk and then trade on the investment years later, usually with great interest. They said they can fool you into seeing them as licentious minxes. They can bed you right into the grave! I said that sounded like cicada cockamamie to me.%SPEECH_OFF%Nodding, you ask the man what the hell a cicada is. He laughs.%SPEECH_ON%Seriously? It's a kind of nut, sir.%SPEECH_OFF% | The brothers are idling the time away, bantering about women and witches alike and if there's any real significant difference at all. %randombrother% holds his hand out.%SPEECH_ON%Now in all seriousness, I've heard tales of these wenches. They can put a hex on you to make you see things. They'll make you sign bloodpacts and if you don't pay they'll cut your kneecaps out and use them for divination. Hell, when I was a child, my neighbor made a deal with one and then he disappeared. I later saw a mysterious woman walking around with a fresh skull being used for a lantern!%SPEECH_OFF%%randombrother2% nods attentively.%SPEECH_ON%That's incredible, but does anybody know what a witch does?%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%randombrother% kommt zu dir. Er bohrt mit dem kleinen Finger im Ohr.%SPEECH_ON%He, Hauptmann. Schon eins von diesen scharfen Weibern gesehen?%SPEECH_OFF%Das hört %randombrother2% und kommt herüber. Er beugt sich vor.%SPEECH_ON%He, soweit ich gehört hab, sind diese Hexen wirklich eine Augenweide, aber genau so kriegen sie dich. Erst blenden sie dich mit ihren Reizen, und dann fressen sie dir die Seele auf.%SPEECH_OFF%Lachend wischt %randombrother% das Ohrenschmalz an der Kleidung von %randombrother2% ab.%SPEECH_ON%Dann müssen sie für meine Seele aber nach %randomtown%, da war nämlich schon eine andere schneller.%SPEECH_OFF% | Du gehst gerade die Vorräte durch, als %randombrother% zu dir kommt. Du hattest ihn zum Auskundschaften losgeschickt, und jetzt will er dir berichten.%SPEECH_ON%Hauptmann, bisher nichts zu sehen, aber ich bin mit ein paar Leuten hier ins Gespräch gekommen. Sie sagen, die Hexen schließen Pakte mit einfachen Leuten und holen sich Jahre später zurück, was sie hineingesteckt haben, meist mit gewaltigen Zinsen. Angeblich können sie dich täuschen, dass du sie für lüsterne Luder hältst. Die vögeln dich geradewegs ins Grab! Ich hab gesagt, für mich klingt das nach dem reinsten Zikadenquatsch.%SPEECH_OFF%Du nickst und fragst den Mann, was zum Teufel eine Zikade ist. Er lacht.%SPEECH_ON%Im Ernst? Das ist eine Art Nuss, Hauptmann.%SPEECH_OFF% | Die Männer vertreiben sich die Zeit, scherzen über Frauen und Hexen und darüber, ob es da überhaupt einen nennenswerten Unterschied gibt. %randombrother% hebt die Hand.%SPEECH_ON%Jetzt mal ganz im Ernst, ich kenne Geschichten über diese Weiber. Die können dich verhexen, damit du Sachen siehst. Die lassen dich mit Blut einen Pakt unterschreiben, und wenn du nicht zahlst, schneiden sie dir die Kniescheiben raus und lesen daraus die Zukunft. Verdammt, als ich ein Kind war, hat mein Nachbar mit einer einen Handel gemacht, und dann war er verschwunden. Später hab ich eine geheimnisvolle Frau herumlaufen sehen, mit einem frischen Schädel als Laterne!%SPEECH_OFF%%randombrother2% nickt aufmerksam.%SPEECH_ON%Unglaublich, aber weiß eigentlich jemand, was eine Hexe so macht?%SPEECH_OFF%}"
 	}
 	{
 		en = "Stay focused, lads."
-		de = ""
+		de = "Bleibt bei der Sache, Jungs."
 	}
 	{
 		en = "Near %townname%"
-		de = ""
+		de = "Bei %townname%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{A lone woman crosses your path and approaches between a gap of trees. She saunters with her thighs slipping in and out of a silk dress. Her skin is spotless and emerald eyes stare between locks of red with licentiousness you haven't seen since you were just a lad. You know this woman is a witch for such perfection can't stand in this world and in these parts it's like putting on makeup to go to the grave. Which is what she's done. You draw your sword and tell her to face her doom with honor. The witch's skin wrinkles to true, ghastly form, and she cackles with delight.%SPEECH_ON%Ah, for a moment I had you, but the cock slackens, and the pride returns. You've such delightful scents, sellsword. I'll make sure they save you just for me.%SPEECH_OFF%Before you can ask what she means, the two trees she stands between blossom with the stretching of spider legs. Great black bulbs emerge from the thicket and scuttle to the terra below, the webknechts clacking their mandibles with imago hunger. The witch's hands go up and her fingers dance like a puppeteer in command of the clouds above.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_106.png[/img]{Eine einzelne Frau kreuzt deinen Weg und kommt durch eine Lücke zwischen zwei Bäumen auf dich zu. Sie schlendert, und ihre Schenkel gleiten immer wieder aus dem seidenen Kleid. Ihre Haut ist makellos, und zwischen roten Locken blicken dich smaragdgrüne Augen so lüstern an, wie du es nicht mehr erlebt hast, seit du ein junger Bursche warst. Du weißt, dass diese Frau eine Hexe ist, denn solche Vollkommenheit hat in dieser Welt keinen Bestand, und in dieser Gegend wirkt es, als hätte sie sich für den Gang ins Grab geschminkt. Und genau das hat sie getan. Du ziehst dein Schwert und sagst ihr, sie soll ihrem Ende mit Würde begegnen. Die Haut der Hexe schrumpelt zu ihrer wahren, grässlichen Gestalt zusammen, und sie gackert vor Vergnügen.%SPEECH_ON%Ah, einen Moment lang hatte ich dich, aber der Schwanz wird schlaff, und der Stolz kehrt zurück. Du duftest so köstlich, Söldner. Ich sorge dafür, dass sie dich für mich ganz allein aufheben.%SPEECH_OFF%Bevor du fragen kannst, was sie meint, erblühen die beiden Bäume neben ihr und strecken Spinnenbeine aus. Große schwarze Leiber quellen aus dem Dickicht und huschen zu Boden, und die Webknechte klappern hungrig mit den Kieferklauen. Die Hexe hebt die Hände, und ihre Finger tanzen, als wäre sie eine Puppenspielerin und die Wolken über ihr die Puppen.}"
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Hexen"
-		de = ""
+		de = "Hexen"
 	}
 	{
 		en = "Spider Queen"
-		de = ""
+		de = "Spinnenkönigin"
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% whistles and tips his cap at the beautiful ladies which have arrived seemingly out of nowhere to swoon before the company. You hold the sellsword back and step forward, but before you can speak one of the women holds her hands up and strides to meet you.%SPEECH_ON%Let me show you my true self, sellsword.%SPEECH_OFF%Her arms go to her sides and there turn grey and shrivel like wet almond skin. Once bright and silken hair falls out in long wispy strands until her grotesque skull is bared, the last roots there holding clumped assemblage of gnats and lice like final congregates upon a dying world. She bows, her face up toward you with a yellow grin shorn across it.%SPEECH_ON%We've great power, sellsword, of this you surely see. I offer you a deal.%SPEECH_OFF%She produces a tiny vial in each hand, one carrying a drop of green liquid, the other blue. She smiles and spins them in her fingers as she talks.%SPEECH_ON%A drink for the body, or for the spirit. Men would kill for either. I offer you one in exchange for the firstborn's life. What worth is the offspring of a stranger? You've slaughtered your fair share, have you not? Stand aside, sellsword, and let us have this one. Or confront us, risk your men's lives, and your own, all for some runt who won't remember your face in due time. It's your choice.%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% pfeift und tippt sich an die Mütze, als wie aus dem Nichts schöne Damen auftauchen und die Kompanie anschmachten. Du hältst den Söldner zurück und trittst vor, doch bevor du etwas sagen kannst, hebt eine der Frauen die Hände und kommt dir entgegen.%SPEECH_ON%Ich will dir mein wahres Ich zeigen, Söldner.%SPEECH_OFF%Sie lässt die Arme sinken, und sie werden grau und schrumpeln wie die Haut einer nassen Mandel. Das eben noch glänzende, seidige Haar fällt in langen Strähnen aus, bis ihr grotesker Schädel bloßliegt, und an den letzten Wurzeln klumpen sich Mücken und Läuse wie die letzte Gemeinde einer sterbenden Welt. Sie verneigt sich, das Gesicht zu dir gehoben, und ein gelbes Grinsen klafft darin.%SPEECH_ON%Wir haben große Macht, Söldner, das siehst du wohl. Ich biete dir einen Handel an.%SPEECH_OFF%In jeder Hand hält sie plötzlich ein winziges Fläschchen, das eine mit einem Tropfen grüner Flüssigkeit, das andere mit blauer. Sie lächelt und dreht sie beim Sprechen zwischen den Fingern.%SPEECH_ON%Ein Trank für den Körper oder einer für den Geist. Männer würden töten für jeden von beiden. Einen davon biete ich dir für das Leben des Erstgeborenen. Was ist dir die Brut eines Fremden wert? Du hast doch auch schon genug Leute abgeschlachtet, nicht wahr? Tritt beiseite, Söldner, und überlass uns diesen einen. Oder stell dich uns und setz das Leben deiner Männer aufs Spiel, und dein eigenes dazu, und das alles für einen Knirps, der dein Gesicht bald vergessen hat. Du hast die Wahl.%SPEECH_OFF%}"
 	}
 	{
 		en = "I will never yield that boy to you hags. To arms!"
-		de = ""
+		de = "Den Jungen überlasse ich euch Vetteln niemals. Zu den Waffen!"
 	}
 	{
 		en = "I desire a drink for the body."
-		de = ""
+		de = "Ich begehre einen Trank für den Körper."
 	}
 	{
 		en = "I desire a drink for the spirit."
-		de = ""
+		de = "Ich begehre einen Trank für den Geist."
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{The witch smiles.%SPEECH_ON%A man is nothing without an able body to maneuver him through the world. Here you are, sellsword. Please, do not waste it.%SPEECH_OFF%She tosses you the vial. Twisting through the air, it winks viridian spectra across the earth, each dip of its faint light springing forth a tiny flower out of unseeded mud. You catch the glass. It vibrates in your hand, and the ache of your bones slowly depart, as though your fist had been asleep all this time and you just didn't know it. When you look up for an explanation the witches are already gone. A lone cry is all that's left, piping up in the great distance yet with no way to ascertain just how far off it is. No doubt it is the demise of %employer%'s firstborn.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_106.png[/img]{Die Hexe lächelt.%SPEECH_ON%Ein Mann ist nichts ohne einen tüchtigen Körper, der ihn durch die Welt trägt. Hier, Söldner. Bitte, verschwende ihn nicht.%SPEECH_OFF%Sie wirft dir das Fläschchen zu. Es dreht sich in der Luft und lässt grünes Licht über die Erde blitzen, und wo immer der schwache Schein den Boden streift, sprießt eine winzige Blume aus dem unbestellten Schlamm. Du fängst das Glas auf. Es vibriert in deiner Hand, und langsam weicht der Schmerz aus deinen Knochen, als wäre deine Faust die ganze Zeit eingeschlafen gewesen, ohne dass du es gemerkt hast. Als du aufblickst und eine Erklärung willst, sind die Hexen schon fort. Nur ein einsamer Schrei bleibt, er kommt aus weiter Ferne, und wie weit sie ist, lässt sich nicht sagen. Ohne Zweifel ist es das Ende des Erstgeborenen von %employer%.}"
 	}
 	{
 		en = "Too good a trade to refuse."
-		de = ""
+		de = "Den Handel konnte man nicht ausschlagen."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail * 2, "Betrayed " + this.Contract.getEmployer().getName() + " and struck a deal with witches");
 		mode = "pattern"
-		en = "Betrayed <this.Contract.getEmployer().getName()> and struck a deal with witches"
-		de = ""
+		en = "Betrayed <name:str> and struck a deal with witches"
+		de = "<name> verraten und einen Handel mit Hexen geschlossen"
 	}
 	{
 		// text = "You gain " + item.getName()
 		mode = "pattern"
-		en = "You gain <item.getName()>"
-		de = ""
+		en = "<you:word> gain <item:str>"
+		de = "Du erhältst: <item>"
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{With a flip of her hand and a bump of her wrist the witch shunts the green vial down her sleeve. The remaining blue vial she holds out to you.%SPEECH_ON%A smart man you are, sellsword.%SPEECH_OFF%She snorts harshly, her fat nose shriveling into a maggot's girth before flopping back down.%SPEECH_ON%I do sense sharp minded men in your blood, sellsword. I'd almost want to have the blood for myself.%SPEECH_OFF%Her eyes stare at you like a cat upon a delimbed cricket, a cricket which still dares to move. But then her smile returns, more gum than teeth, more black than pink.%SPEECH_ON%Ah, well, a deal is a deal. Here you are.%SPEECH_OFF%She throws the vial through the air and by the time you catch it and look back the witches are gone. You hear the faint cry of horrific torture, its distance seemingly both near and far, and you've little doubt that it is the demise of %employer%'s firstborn.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_106.png[/img]{Mit einer Drehung der Hand und einem Ruck des Gelenks lässt die Hexe das grüne Fläschchen im Ärmel verschwinden. Das blaue hält sie dir hin.%SPEECH_ON%Du bist ein kluger Mann, Söldner.%SPEECH_OFF%Sie schnaubt laut, und ihre dicke Nase schrumpft auf die Breite einer Made zusammen, bevor sie wieder herunterklappt.%SPEECH_ON%Ich spüre Männer mit scharfem Verstand in deinem Blut, Söldner. Fast hätte ich es gern für mich selbst.%SPEECH_OFF%Sie starrt dich an wie eine Katze eine Grille, der sie die Beine ausgerissen hat und die es trotzdem noch wagt, sich zu bewegen. Doch dann kehrt ihr Lächeln zurück, mehr Zahnfleisch als Zähne, mehr schwarz als rosa.%SPEECH_ON%Ach, nun, abgemacht ist abgemacht. Hier, bitte.%SPEECH_OFF%Sie wirft dir das Fläschchen zu, und als du es gefangen hast und wieder aufblickst, sind die Hexen fort. Du hörst einen leisen Schrei, wie unter furchtbarer Folter, nah und fern zugleich, und du zweifelst kaum daran, dass es das Ende des Erstgeborenen von %employer% ist.}"
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% whistles and yells out.%SPEECH_ON%We've company. Nice... beautiful company...%SPEECH_OFF%A licentious looking woman is approaching the band. She sashays over the ground with ease, one finger playing with her ear, the other pinching a stone hanging over her bulging bosom. You clap the sellsword on the shoulder.%SPEECH_ON%That's no ordinary lady.%SPEECH_OFF%Just as the words leave your lips, the woman's ample and youthful features shrivel into a patterned grey and her luxurious hair withers from her pate and what you're left with is a hag, grinning with nothing but evil intentions. To arms! Keep %protectee% safe! | You spot a woman approaching the party. She's wearing bright red and a necklace sways over and between her ample bosom. It's quite the sight, but she is flawless and such a thing does not exist in this world.\n\nYou draw your sword. The lady sees the steel and then looks at you with a wily grin. Plots of hair fall from her head and what's left shrivels into grey wisps. Her skin shrinks into pale valleys and her fingernails grow so long they curl. She points a finger at you and screams that nobody will prevent the conclusion of the pact she's made. You yell out to the company to make sure %protectee% is kept out of harm's way. | A woman is spotted approaching the company. The sellswords are ensorcelled by her beauty, but you know better. You draw your sword and clang it loud enough to draw the ire of this supposed lady. She sneers and her lips snap back with a grin that goes from nearly ear to ear. Her skin tightens until it creases and turns a pale grey. She laughs and laughs as her hair falls out. The witch points a finger at you.%SPEECH_ON%Ah, I smell your ancestry, sellsword, but it matters not where you come from. The pact must be paid by the firstborn's blood and anyone who stands in our way will bleed in kind!%SPEECH_OFF%The company falls into formation and you tell %protectee% to keep his head down.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% pfeift und ruft laut.%SPEECH_ON%Wir bekommen Gesellschaft. Nette ... hübsche Gesellschaft ...%SPEECH_OFF%Eine lüstern dreinblickende Frau nähert sich der Kompanie. Mit leichtem Hüftschwung kommt sie heran, ein Finger spielt mit ihrem Ohr, die andere Hand mit einem Stein, der über ihrem prallen Busen hängt. Du klopfst dem Söldner auf die Schulter.%SPEECH_ON%Das ist keine gewöhnliche Dame.%SPEECH_OFF%Kaum hast du das gesagt, schrumpeln die üppigen, jugendlichen Züge der Frau zu fleckigem Grau, ihr prächtiges Haar welkt ihr vom Schädel, und übrig bleibt eine Vettel, deren Grinsen nichts als Böses verheißt. Zu den Waffen! Beschützt %protectee%! | Du entdeckst eine Frau, die auf euch zukommt. Sie trägt leuchtendes Rot, und eine Halskette schaukelt auf ihrem üppigen Busen hin und her. Ein herrlicher Anblick, aber sie ist makellos, und so etwas gibt es in dieser Welt nicht.\n\nDu ziehst dein Schwert. Die Dame sieht den Stahl und blickt dich dann mit verschlagenem Grinsen an. Das Haar fällt ihr büschelweise vom Kopf, und was bleibt, verkümmert zu grauen Strähnen. Ihre Haut schrumpft zu bleichen Tälern, und ihre Fingernägel wachsen, bis sie sich kringeln. Sie zeigt mit dem Finger auf dich und kreischt, dass niemand die Vollendung ihres Paktes verhindern wird. Du rufst der Kompanie zu, dass %protectee% nichts geschehen darf. | Eine Frau nähert sich der Kompanie. Die Söldner sind von ihrer Schönheit verzaubert, aber du weißt es besser. Du ziehst dein Schwert und schlägst laut genug dagegen, um den Zorn dieser angeblichen Dame zu wecken. Sie lächelt höhnisch, und dann reißen ihre Lippen auf zu einem Grinsen, das fast von einem Ohr zum anderen reicht. Ihre Haut spannt sich, bis sie Falten wirft und fahlgrau wird. Sie lacht und lacht, während ihr die Haare ausfallen. Die Hexe zeigt mit dem Finger auf dich.%SPEECH_ON%Ah, ich rieche deine Ahnen, Söldner, aber es ist gleich, woher du kommst. Der Pakt muss mit dem Blut des Erstgeborenen bezahlt werden, und wer uns im Weg steht, wird ebenso bluten!%SPEECH_OFF%Die Kompanie geht in Formation, und du sagst %protectee%, er soll den Kopf unten halten.}"
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
-		// Text = "[img]gfx/ui/events/event_124.png[/img]{As you start your return trip to %employer%, you find %superstitious% staring down at a witch. You can see the damned woman\'s lips are still moving and you rush over. She\'s speaking in curses which you shutup with the heel of your boot. Teeth flutter from rent gums as she laughs. You draw your sword and stab it between her eyes, putting her to rest once and for all. %superstitious% is just about shaking.%SPEECH_ON%She knew all about me! She knew everything, captain! She knew everything! She knew when I\'d die and how!%SPEECH_OFF%You tell the man to ignore every word the witch told him. Nodding, he rejoins the company, but his face grimaces with fortunes that can\'t go unheard.}",
-		mode = "pattern"
 		en = "[img]gfx/ui/events/event_124.png[/img]{As you start your return trip to %employer%, you find %superstitious% staring down at a witch. You can see the damned woman's lips are still moving and you rush over. She's speaking in curses which you shutup with the heel of your boot. Teeth flutter from rent gums as she laughs. You draw your sword and stab it between her eyes, putting her to rest once and for all. %superstitious% is just about shaking.%SPEECH_ON%She knew all about me! She knew everything, captain! She knew everything! She knew when I'd die and how!%SPEECH_OFF%You tell the man to ignore every word the witch told him. Nodding, he rejoins the company, but his face grimaces with fortunes that can't go unheard.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_124.png[/img]{Als ihr euch auf den Rückweg zu %employer% macht, steht %superstitious% da und starrt auf eine Hexe hinab. Du siehst, dass sich die Lippen des verdammten Weibes noch bewegen, und eilst hinüber. Sie murmelt Flüche, und du stopfst ihr mit dem Stiefelabsatz das Maul. Zähne rieseln aus dem aufgerissenen Zahnfleisch, während sie lacht. Du ziehst dein Schwert, rammst es ihr zwischen die Augen und bringst sie ein für alle Mal zur Ruhe. %superstitious% zittert am ganzen Leib.%SPEECH_ON%Sie wusste alles über mich! Sie wusste alles, Hauptmann! Sie wusste alles! Sie wusste, wann ich sterbe und wie!%SPEECH_OFF%Du sagst ihm, er soll kein Wort von dem glauben, was die Hexe erzählt hat. Nickend geht er zur Kompanie zurück, doch seinem Gesicht sieht man an, dass er manche Weissagung nicht mehr vergessen kann.}"
 	}
 	{
 		en = "Don't think about it."
-		de = ""
+		de = "Denk nicht darüber nach."
 	}
 	{
 		// text = this.Contract.m.Dude.getName() + " is afraid"
 		mode = "pattern"
-		en = "<this.Contract.m.Dude.getName()> is afraid"
-		de = ""
+		en = "<name:str> is afraid"
+		de = "<name> hat Angst"
 	}
 	{
 		en = "Was cursed by a witch"
-		de = ""
+		de = "Wurde von einer Hexe verflucht"
 	}
 	{
 		en = "[img]gfx/ui/events/event_124.png[/img]{As the men recover from battle, a young peasant runs across the field hollering and whooping. You turn to see him fall before a witch and hold her ghastly, leathery body up, clutching it between his arms and rocking back and forth. Seeing you, he spits curses.%SPEECH_ON%Why'd you do it, huh? Goddam bastards the lot of ya! She was wed to me a fortnight ago and now I must bury her. Well I say take me with her! Do your worst, you savages! This world will bury us both, my love!%SPEECH_OFF%You raise an eyebrow. The man must have been bewitched sometime before your arrival, probably a lackey for the witches. Whatever you think, a few of the men are a bit disturbed by the sight of the grieving boy. However, one hardier sellsword with a slick grin and his hand on his weapon asks if he should grant the kid his request. You shake your head no and order the men back into formation.} "
-		de = ""
+		de = "[img]gfx/ui/events/event_124.png[/img]{Während sich die Männer vom Kampf erholen, rennt ein junger Bauer heulend und schreiend über das Feld. Du drehst dich um und siehst, wie er vor einer Hexe auf die Knie fällt, ihren grässlichen, ledrigen Leib an sich drückt und ihn in seinen Armen hin und her wiegt. Als er dich sieht, stößt er Flüche aus.%SPEECH_ON%Warum habt ihr das getan, he? Gottverdammte Mistkerle, alle miteinander! Vor vierzehn Tagen haben wir geheiratet, und jetzt muss ich sie begraben. Also, nehmt mich doch gleich mit! Macht schon, ihr Wilden! Diese Welt soll uns beide begraben, meine Liebste!%SPEECH_OFF%Du hebst eine Augenbraue. Der Mann muss irgendwann vor eurer Ankunft verhext worden sein, wahrscheinlich war er ein Handlanger der Hexen. Was du auch davon hältst, einige der Männer verstört der Anblick des trauernden Burschen doch ein wenig. Ein abgebrühterer Söldner mit schmierigem Grinsen und der Hand an der Waffe fragt allerdings, ob er dem Kleinen den Wunsch erfüllen soll. Du schüttelst den Kopf und befiehlst die Männer zurück in Formation.} "
 	}
 	{
 		en = "Poor fool."
-		de = ""
+		de = "Armer Narr."
 	}
 	{
 		en = "[img]gfx/ui/events/event_124.png[/img]{The battle over, %randombrother% comes to your side. He says %protectee% died during the fight. Says his eyeballs are gone as is his tongue, that his face looks like two wet rags folding in on each other. No point in going back to %employer% now. | You look down at %protectee%'s corpse. The eyeballs have been yanked and hang down his cheeks like wet craw. His face is stretched into a smile, though whatever put it that way couldn't have been the least bit funny. %randombrother% asks if the company should return to %employer% and you shake your head no. | You find %employer%'s firstborn crumpled on the ground. Every joint has been scooped or carved out, though when or how this happened is beyond you. %randombrother% tries to move the body, but it twists and clatters like a stringless puppet. The sellsword grimaces and throws the corpse back to the ground where it rimples into a basket of its own ribcage, the head egglike in the nest. There's no point in returning to %employer% now.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_124.png[/img]{Der Kampf ist vorbei, und %randombrother% kommt zu dir. Er sagt, dass %protectee% im Kampf umgekommen ist. Die Augäpfel sind weg, sagt er, und die Zunge auch, und das Gesicht sieht aus wie zwei nasse Lappen, die ineinanderfallen. Zu %employer% braucht ihr jetzt nicht mehr zurückzukehren. | Du blickst auf die Leiche von %protectee% hinab. Die Augäpfel wurden herausgerissen und hängen wie nasse Kröpfe an den Wangen. Das Gesicht ist zu einem Lächeln verzerrt, doch was immer es dazu gebracht hat, kann kein bisschen lustig gewesen sein. %randombrother% fragt, ob die Kompanie zu %employer% zurückkehren soll, und du schüttelst den Kopf. | Du findest den Erstgeborenen von %employer% zusammengekrümmt am Boden. Jedes Gelenk wurde ausgehöhlt oder herausgeschnitten, doch wann und wie das geschehen ist, kannst du dir nicht erklären. %randombrother% will die Leiche bewegen, aber sie verdreht sich und klappert wie eine Marionette ohne Fäden. Der Söldner verzieht das Gesicht und wirft sie wieder hin, wo sie in den Korb ihrer eigenen Rippen zusammensackt, der Kopf darin wie ein Ei im Nest. Zu %employer% braucht ihr jetzt nicht mehr zurückzukehren.}"
 	}
 	{
 		en = "Shite, shite, shite!"
-		de = ""
+		de = "Scheiße, Scheiße, Scheiße!"
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, "Failed to protect " + this.Contract.getEmployer().getName() + "\'s firstborn son");
 		mode = "pattern"
-		en = "Failed to protect <this.Contract.getEmployer().getName()>'s firstborn son"
-		de = ""
+		en = "Failed to protect <name:str>'s firstborn son"
+		de = "Den Erstgeborenen von <name> nicht beschützt"
 	}
 	{
 		en = "[img]gfx/ui/events/event_16.png[/img]{%employer% was paying you to protect %protectee%. The firstborn is hard to protect when you leave %townname% and abandon him to the witches. Don't bother going back for your pay. | You had been tasked to keep %protectee% safe in %townname%, or did you forget? Don't bother going back, the firstborn is no doubt already dead or, worse, taken by the witches for some nefarious purpose.}"
-		de = ""
+		de = "[img]gfx/ui/events/event_16.png[/img]{Du wurdest von %employer% bezahlt, um %protectee% zu beschützen. Das ist schwierig, wenn du %townname% verlässt und den Erstgeborenen den Hexen überlässt. Deine Bezahlung brauchst du dir nicht mehr abzuholen. | Du solltest in %townname% auf %protectee% aufpassen, oder hast du das vergessen? Zurückzugehen kannst du dir sparen, der Erstgeborene ist ohne Zweifel schon tot oder, schlimmer noch, von den Hexen zu irgendeinem finsteren Zweck verschleppt worden.}"
 	}
 	{
 		en = "Oh, damn."
-		de = ""
+		de = "Oh, verdammt."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_79.png[/img]{%employer% embraces %protectee%, holding the firstborn tight. He looks at you.%SPEECH_ON%So it's done then, all the witches are dead?%SPEECH_OFF%You nod. The townsman nods back.%SPEECH_ON%Thank you! Thank you, mercenary!%SPEECH_OFF%He points you to a chest in the corner of the room. It's full of your payment. | You return %protectee% to %employer%. The townsman and firstborn embrace like the telling of two separate dreams of identical circumstance, slowly coming together despite the appeals of reality. Finally, they hug and clench one another and pause to stare at one another to be sure it's all real. You tell %employer% that every witch is dead, but that he should keep the tale to himself. He nods.%SPEECH_ON%Spirits feed on hubris, I know that much, and I shall take this story to the grave. I thank you for what you've done today, sellsword. I thank you to such lengths you could not possibly know. I've but one way to express my appreciation.%SPEECH_OFF%He brings you a satchel of gold. The sight of the bag bulging with coin brings a warm smile to your face. | %protectee% runs from your side and into the arms of %employer%. The townsman looks over his firstborn's shoulders.%SPEECH_ON%So it's done then, we are free of the curse?%SPEECH_OFF%You shrug and respond.%SPEECH_ON%You're free of the witches.%SPEECH_OFF%The townsman purses his lips and nods.%SPEECH_ON%Well, that's good enough. Your payment is over there in the satchel, as much as promised.%SPEECH_OFF%}"
-		de = ""
+		de = "[img]gfx/ui/events/event_79.png[/img]{%employer% schließt %protectee% in die Arme und drückt seinen Erstgeborenen fest an sich. Er sieht dich an.%SPEECH_ON%Dann ist es also vollbracht, die Hexen sind alle tot?%SPEECH_OFF%Du nickst. Der Bürgermeister nickt ebenfalls.%SPEECH_ON%Danke! Danke, Söldner!%SPEECH_OFF%Er zeigt auf eine Truhe in der Ecke des Zimmers. Sie ist randvoll mit deiner Bezahlung. | Du bringst %protectee% zurück zu %employer%. Vater und Sohn umarmen sich, als erzählten sie einander zwei Träume mit demselben Inhalt, die langsam zueinanderfinden, so sehr die Wirklichkeit auch dagegenspricht. Schließlich halten sie sich fest umschlungen und blicken einander immer wieder an, um sicher zu sein, dass alles wahr ist. Du sagst %employer%, dass alle Hexen tot sind, er die Geschichte aber für sich behalten soll. Er nickt.%SPEECH_ON%Geister nähren sich vom Hochmut, so viel weiß ich, und diese Geschichte nehme ich mit ins Grab. Ich danke Euch für das, was Ihr heute getan habt, Söldner. Ihr könnt gar nicht ahnen, wie sehr ich Euch danke. Und ich kenne nur einen Weg, meine Dankbarkeit zu zeigen.%SPEECH_OFF%Er bringt dir eine Tasche voll Gold. Beim Anblick der vor Münzen prallen Tasche wird dir warm ums Herz, und du lächelst. | %protectee% rennt von deiner Seite los und %employer% in die Arme. Der Bürgermeister blickt über die Schulter seines Erstgeborenen.%SPEECH_ON%Dann ist es also vollbracht, wir sind vom Fluch befreit?%SPEECH_OFF%Du zuckst mit den Schultern und antwortest.%SPEECH_ON%Von den Hexen seid Ihr befreit.%SPEECH_OFF%Der Bürgermeister spitzt die Lippen und nickt.%SPEECH_ON%Nun, das genügt mir. Eure Bezahlung ist dort drüben in der Tasche, so viel wie versprochen.%SPEECH_OFF%}"
 	}
 	{
 		en = "All worked out in the end."
-		de = ""
+		de = "Am Ende ging alles gut aus."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, "Protected " + this.Contract.getEmployer().getName() + "\'s firstborn son");
 		mode = "pattern"
-		en = "Protected <this.Contract.getEmployer().getName()>'s firstborn son"
-		de = ""
+		en = "Protected <name:str>'s firstborn son"
+		de = "Den Erstgeborenen von <name> beschützt"
 	}
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
-	}
-	{
-		en = "superstitious"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
-	}
-	{
-		en = "protectee"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
