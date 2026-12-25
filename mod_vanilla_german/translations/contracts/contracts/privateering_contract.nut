@@ -7,10 +7,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Travel to the lands of %feudfamily%"
 		de = ""
 	}
@@ -27,16 +23,8 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
 		en = "Took sides in the war"
-		de = ""
+		de = "Im Krieg Partei ergriffen"
 	}
 	{
 		// local party = f.spawnEntity(origin.getTile(), origin.getName() + " Company", true, this.Const.World.Spawn.Noble, 190 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult(), this.Contract.getMinibossModifier());
@@ -46,15 +34,7 @@ local pairs = [
 	}
 	{
 		en = "Professional soldiers in service to local lords."
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
+		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}
 	{
 		// this.Contract.m.BulletpointsObjectives.push("Destroy " + obj.getName() + " near " + obj.getSettlement().getName());
@@ -71,30 +51,14 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Return"
-		de = ""
-	}
-	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{You step into %employer%'s room and he immediately begins talking.%SPEECH_ON%{Good seeing you, sellsword. I need a raiding party to make a mess of %feudfamily%'s pots and pans, if you get my meaning. You don't? Well, basically I need you to go into their territories and burn down everything you can get your hands on. I'd say about %days% of this will do some real damage to their war efforts. And be very, very careful of enemy patrols. | Ah, mercenary. Look, I need some hardy men to go into %feudfamily% territory and burn every caravan and crop they come across. Not the most honorable of work, but efforts like these will help end the war. I'd say spend %days% out there and then head on back. | I need raiders to dive into %feudfamily% territory for %days% and destroy as many of their resources as can be done. You'll be hated and they'll come after you hard and fast, but if you can avoid their patrols the job should be quick and easy. What say you? | We're at war with %feudfamily%, but wars require a bit more than clashing armies against one another. Sometimes they demand a bit of subterfuge. What I need, sellsword, is for you to raid their territories for %days%. Destroy caravans, burn farms, anything that will help the war cause. Of course, you should be wary of enemy patrols. I know if you were coming after my lands and peoples, I'd come after you doubly hard. So, what say you? | Let me be brief. I need someone to raid %feudfamily%'s territories for %days%. Of course, they'll be expecting men such as yourself so I'd work hard to avoid any patrols while you're out there. Are you interested? | I got the perfect job for you, sellsword. I need you to raid %feudfamily%'s territories and destroy as much as you can for about %days%. Efforts such as these can help end wars. Of course, they'll understand that little fact, too, and will do everything they can to stop you.}%SPEECH_OFF% | %employer% welcomes you into his room and points at a map stretched across a table.%SPEECH_ON%Did you know that one of the best ways to fight a man, is to ensure that he is unable to fight at all? I read that in an old book.%SPEECH_OFF%A very artsy view of war, but true. You nod. The man continues.%SPEECH_ON%I want you to head into %feudfamily% lands and tear up as much as their territory as possible. Destroy caravans, burn farms, you get the idea. Do as much damage as you can in %days% and then head on back. Oh, one last thing. Be wary of enemy patrols. They will not take kindly to your... excursions.%SPEECH_OFF% | You find %employer% perusing a book. He's making notes in it with a quill pen.%SPEECH_ON%My grandfather once defeated an army ten times his size. How did he do it? The historians and scribes, who is paid and fed by my family, tell stories of grandeur on the battlefield. But that is not the truth. Do you know the truth?%SPEECH_OFF%You shrug and guess that his grandfather used subterfuge of some sort. The nobleman claps the book shut and briefly points a finger.%SPEECH_ON%Exactly! He took a mere handful of men and burned down all their farms, granaries, and food stores. Of what use is such a large army if you cannot feed it? I need you to do the same, sellsword. Go into %feudfamily% territories for %days% and destroy as much as you can. Avoid the patrols, of course. They sure as shite will fight hard to have your neck if they catch ya.%SPEECH_OFF% | You step into %employer%'s room to find him combating with a very old general. The commander straightens up.%SPEECH_ON%I will not sully my family's name with such deplorable actions. Get some low born sod to do it if you want to take this route!%SPEECH_OFF%The commander grabs his things and leaves in a huff, turning his nose up at you as he heads out. %employer% smiles as you walk in. He opens his arms and speaks.%SPEECH_ON%Well, speak of a very needed devil. Sellsword, I need someone to raid %feudfamily% territory for %days%. My noble commanders think this is beneath them, but I think you'll do it just fine. Of course, our enemies will think it is beneath them, too, and so if they find you be prepared because they'll be coming especially hard.%SPEECH_OFF% | %employer% is staring at spilt milk running across his table and dripping off the edge.%SPEECH_ON%Did you ever have a day ruined over something very simple like this?%SPEECH_OFF%You nod. Who hasn't? The man continues.%SPEECH_ON%My intentions were to make cheese, but now I cannot because the ingredients have been ruined. Sellsword, this prompt and entirely coincidental adage also applies to war. I need you to raid %feudfamily%'s territory and, proverbially speaking, spill their milk: destroy caravans, burn farms, collapse mines, whatever it takes. %days% of that kind of work should do the job. Of course, beware their patrols while you're out there. I sure as shite would be looking to put your head on a pike if you were doing these things in my territories!%SPEECH_OFF% | A guard leads you to %employer% who is tending to some crops in his garden. The plants are keeled over, their leaves serrated and mottled by the munching of invasive insects. Picking up one of the dead plants, %employer% speaks.%SPEECH_ON%This was looking like it was going to be the strongest season for these crops. And yet, here they are, felled by the smallest of bugs which ran wild through here. I'm sure it was a grand ol' time for those tiny bastards.%SPEECH_OFF%He drops the plant and claps you on the shoulder.%SPEECH_ON%Sellsword, I need someone to be the devilish insect in my enemy's garden. I need you to raid %feudfamily%'s territories for at least %days%. Of course, if they catch you, expect them to treat you like a bug and squash you like one, too. So keep clear of the boots on the ground. You know, like a bug would.%SPEECH_OFF% | %employer% is humoring a wench when you walk into his room. She quickly gathers her things and leaves in a hurry, diverting her eyes from yours. The rather smug nobleman pours himself a glass of wine.%SPEECH_ON%Don't mind her. She's friends with my wife. That's all.%SPEECH_OFF%He sets the decanter back on his desk.%SPEECH_ON%Speaking of just friends, why don't you be a friend of mine and go and raid %feudfamily%'s territories?%SPEECH_OFF%The man wobbles as he steps before sitting on the edge of a desk. He sniffs his fingers, shrugs, and drinks the wine.%SPEECH_ON%Go into their lands and destroy as much as you can for %days%. Then head on back. I mean, you can stay out there if you want, but I highly suggest coming back because their armies won't be putting up with your shite for long. Noblemen don't fancy raiders with much regard. I'm sure you understand the politics there.%SPEECH_OFF% | %employer% is surrounded by his commanders. He beckons you forth and points a finger as if to accuse you of a crime you didn't even know had been committed.%SPEECH_ON%This is our man! This is the one who will do it! Mercenary! I need hard fighters to raid %feudfamily%'s lands for %days%. Destroy as much as you can, whatever hurts their ability to wage war. Of course, stay nimble on your feet. They'll be looking to expediently crush any raids they discover.%SPEECH_OFF%}"
@@ -105,16 +69,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{This isn't worth it. | We're needed elsewhere. | It's too long a commitment for the company.}"
 		de = ""
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_90.png[/img]{You near a farmstead when suddenly one of the shutters bursts open. An old lady yells in a scraggly voice while waving a white flag around. %randombrother% goes to check it out, listening to her for a time before quickly hurrying back.%SPEECH_ON%Sir, she said that %feudfamily% knows where we are and there is a large contingent of enemy forces coming for us. And yes, she used the word 'contingent.'%SPEECH_OFF% | As you pass a homestead a little boy comes running out.%SPEECH_ON%Oooh, are you the ones going to kill the raiders?%SPEECH_OFF%You ask who told him that. The boy shrugs.%SPEECH_ON%I was footsing around the pub and heard that %feudfamily% knew where the raiders were and was sending big men to smash them good!%SPEECH_OFF%The kid claps his hands together as if he was smooshing a bug. You rub the tyke's hair.%SPEECH_ON%Sure, that's us. Now run on back home.%SPEECH_OFF%You quickly inform the %companyname% of the news. | %randombrother% comes running down one of the hillsides. He seizes up next to you, drawing for air.%SPEECH_ON%Sir, I... they...%SPEECH_OFF%He straightens up.%SPEECH_ON%I need to exercise. But that's not what I came to tell you! There is a very large group of enemy soldiers coming our way right this minute. I think they know exactly where we are, sir.%SPEECH_OFF%You nod and tell the men to prepare themselves. | A scouting mission reports that a huge enemy patrol seemingly knows your location and is coming now! The %companyname% should prepare themselves, whether it is to run or stand their ground and fight. | You've been spotted and a large force of %feudfamily% soldiers are coming! Prepare the men as best you can, because reports state that these enemies are well armed. | %randombrother% reports to you what he's been hearing from some of the locals. They say a large group of soldiers carrying a banner are heading your way. You ask the mercenary to describe the sigil and he does so in great detail: it belongs to %feudfamily%'s men. They must've caught up to you somehow. The %companyname% should brace itself for a hell of a fight! | A group of women cleaning clothes in a creek ask what you're still doing here. You ask what they mean. One laughs, a barbarous call if there ever was one.%SPEECH_ON%Come again? We asked you what you were still doing here. You know %feudfamily%'s coming hard for the likes of men such as ye. The way I hear it, they'll be on yer arse real soon.%SPEECH_OFF%You ask how they know this. One of the other ladies slaps a shirt in the creek.%SPEECH_ON%Sir, you must be dumber than hell. Rumors travel faster than any horse. Don't ask how. Just the way it is.%SPEECH_OFF%If what these harlots say is true, then surely the %companyname% has a great fight before them! | You step atop a hillside and give the surrounding land as good of a look as you can. Ain't much to the sight except for a large group of men flying the banner of %feudfamily% who seem to be stepping your way. That is one hell of a sight and pretty soon you'll get to see it up close and personal.\n\n Enemies have caught up to the %companyname%! You should prepare yourself for a hell of a fight on account of burning all their shite.}"
@@ -122,7 +82,7 @@ local pairs = [
 	}
 	{
 		en = "Be on your guard!"
-		de = ""
+		de = "Seid auf der Hut!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_36.png[/img]{It's been nearly %maxdays% now. The company should start heading back to %employer% for payment. | The company has been in the field for %maxdays% now. %employer% will be expecting your return now. | With %maxdays% spent raiding, you've reached the time to return to %employer% for pay. No need to spend another second doing what you won't be getting paid for. | %employer% hired you for %maxdays%. The company shouldn't spend another moment in the field that it doesn't have to. Return to the man for your pay. | The %companyname% has put %maxdays% work into doing %employer%'s bidding. That's all the time he was willing to pay so you'd best get back to him now. | %employer% paid for %maxdays% and that's what you've put in. The %companyname% should return to him quickly for payment. | While ravaging the lands is growing on you, %employer% is only paying for %maxdays% work. You'd best get back to him now. | You've put in good work, but it's time to return %employer% as he's only paying you for %maxdays% worth of your services.}"
@@ -154,7 +114,7 @@ local pairs = [
 	}
 	{
 		en = "Changed sides in the war"
-		de = ""
+		de = "Seitenwechsel im Krieg"
 	}
 	{
 		en = "NeverTrustAMercenary"
@@ -163,12 +123,12 @@ local pairs = [
 	{
 		// text = "You gain " + this.Contract.m.Item.getName()
 		mode = "pattern"
-		en = "You gain <this.Contract.m.Item.getName()>"
-		de = ""
+		en = "<you:word> gain <item:str>"
+		de = "Du erhältst: <item>"
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{%employer% welcomes you into his room. He gives you a satchel of %reward_completion% crowns.%SPEECH_ON%Good work out there, sellsword. You did just about all that could have been asked of you.%SPEECH_OFF% | %employer% is found tending to a bunch of chickens. You shoo your way through the flock to get to him and tell him the news. He responds positively.%SPEECH_ON%Ah yeah? Well that's good. Do you want to be paid in chicken feed or crowns?%SPEECH_OFF%The nobleman stares at you straight-laced before a smirk betrays him.%SPEECH_ON%You can find %reward_completion% crowns being held by that guard standing yonder. He'll know to hand it over.%SPEECH_OFF% | %employer% is too busy to meet you, but the %reward_completion% crowns one of his guards hands over seems ample enough measurement of how happy he is about your work. | %employer% stirs a finger in a goblet of wine.%SPEECH_ON%Raiding is messy work, but you did good out there. Gotta admit, a part of me was hoping you'd bring the apocalypse itself to my enemies, but what you did is fair enough I suppose.%SPEECH_OFF%He takes his finger out and licks it before throwing you a satchel of %reward_completion% crowns. | %employer% sinks into one of his chairs, hands limp over the rests, his feet kicked out.%SPEECH_ON%Your pay of %reward_completion% crowns is yonder.%SPEECH_OFF%He nods to a corner of the room where a bag is leaning against the wall. You go to retrieve it as he continues talking.%SPEECH_ON%I'd say you did a good enough job. That satchel should weigh heavy with my happiness.%SPEECH_OFF% | You find %employer% out in the kennels feeding his dogs.%SPEECH_ON%Good job, sellsword. If all my soldiers were of your constitution and drive, this war would've been over before it saw its first moon. A shame, isn't it?%SPEECH_OFF%He suddenly turns to you, staring intently. You think this is a sly effort to recruit you to his army. You politely give a very political decline before inquiring about the pay. He continues, pointing with a floppy bacon strip to a man standing across the way.%SPEECH_ON%That guard has it. %reward_completion% crowns in total.%SPEECH_OFF% | %employer% thanks you for your service. That's about all he says before handing you a sum of %reward_completion% crowns. | You find %employer% surrounded by his commanders. They're adjusting the battle map according to the extent of your work. The nobleman straightens up and stares at the results.%SPEECH_ON%It's not all that I could ask for, but it's good. Very good. My guard standing yonder will have %reward_completion% crowns for you.%SPEECH_OFF% | %employer% is standing before a map hanging from the wall. He's using a quill pen to make notes and you notice that these markings follow the path the %companyname% took through %feudfamily%'s territories. The nobleman hums and nods to himself. He speaks without looking at you.%SPEECH_ON%It's not the best, but it's good. %reward_completion% crowns is for you in the corner.%SPEECH_OFF% | One of %employer%'s commanders stops you from entering his room. He hands over a satchel of %reward_completion% crowns.%SPEECH_ON%The lord is busy. Please take your pay and go.%SPEECH_OFF%}"
@@ -185,8 +145,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{%employer% and his commanders are getting drunk when you enter their room. One burly general slaps you on the shoulder, looks to say something, then turns and vomits. You hurry your feet away and find %employer% himself.%SPEECH_ON%Ah, sellsword! I -hic- well, here. %reward_completion% crowns.%SPEECH_OFF%He holds out a satchel which you quickly take lest it suffer a fate similarly dispensed by the commander still upchucking behind you. %employer% wobbles backward before leaning against his desk for support.%SPEECH_ON%You damn near punched a hole in %feudfamily%'s war efforts. A damn -hic- fine job! The damned, finest, jobbest, job I ever did -hic- hear of.%SPEECH_OFF%You retreat from the room, weaving around the festivities and puke cities. | %employer% slams a goblet of wine down, sloshing most of it all over himself.%SPEECH_ON%Excellent! Outstanding! Perfection! That is what I have to say about your work, sellsword. Hell, we even got a few deserters from %feudfamily%'s armies who are very worried their side has already lost! Here, have %reward_completion% crowns. It's on me.%SPEECH_OFF%The man bursts into laughter before taking a long drink. | You step into %employer%'s room to find him studying a war map. He tickles his chin with a quill pen, humming to himself and nodding now and again.%SPEECH_ON%You know, I just about ran out of ink tracking your movements through %feudfamily%'s territory. That's how damn good of a job you did, sellsword. You can find %reward_completion% crowns in the corner yonder.%SPEECH_OFF% | A man greets you outside %employer%'s room with a satchel that weighs heavy in your hands.%SPEECH_ON%%reward_completion% crowns for your services. My liege is busy, but most pleased. Hopefully this is a sign of how appreciative he is of your work.%SPEECH_OFF%It's a pretty good sign, yes. | A guard leads you to %employer% who is behind a locked door. There's a woman in there with him and he seems to be in a bit of a... celebratory mood. The guard knocks on the door, then thinks better of it.%SPEECH_ON%I was supposed to tell him you were here, but he doesn't like to be interrupted. Not during times like this. You know. Good times.%SPEECH_OFF%You nod and ask where your pay is. The guard leads you to the treasury. You meet a hawkfaced man sitting behind towers of papers and coins. He pushes a satchel of %reward_completion% crowns your way before noting the exchange on a scroll. | %employer% meets you in his garden. He's overseeing some servants putting plants in the fine soil.%SPEECH_ON%What do you have in your garden, sellsword?%SPEECH_OFF%You gently inform the man that you are not the gardening type. He nods as though this was very interesting to him.%SPEECH_ON%I'm thinking of putting turnips in for the coming season. Anyway, enough of that talk. See the servant over there sweating? He's the one holding the heavy satchel. Heavy because it contains %reward_completion% crowns. Your reward for a job well done, sellsword. Maybe you can buy yourself a garden!%SPEECH_OFF% | %employer% and his commanders are crooning over a battle map. One pushes a token with your company's sigil on it. He tracks the token all across the map, using an inked stick to dab marks every so often. You cross your arms and speak loudly.%SPEECH_ON%Enjoying my work, are we?%SPEECH_OFF%The nobleman and his commanders look up at you. %employer% grins and quickly crosses the room.%SPEECH_ON%Don't you know it! You did an amazing job, mercenary. Truly. That guard standing yonder has %reward_completion% crowns as payment for your services.%SPEECH_OFF% | %employer% is standing amongst his commanders. He whoops as you enter the room.%SPEECH_ON%God, damn, son! You near destroyed all that they had! What more could a man like me ask for aside from a smiting bolt from the heavens? You'll get paid %reward_completion% crowns, which I find more than sufficient for a job of this quality!%SPEECH_OFF% | You find %employer% sitting in his room. He looks very happy with you.%SPEECH_ON%{Well well, if it isn't the man of the day. I had a flock of my little birds flying through my window to speak of your work. Word travels fast when you do a job as good as that! %feudfamily% will be crippled and the war brought many steps closer to its ending! I've prepared a satchel of %reward_completion% crowns for you in the corner yonder. | You should carry a little more gusto, sellsword. What you did to %feudfamily% was beyond even what I had asked for. I'm surprised you didn't take it one step further and just kill that whole bloodline while you were at it. Ah, all things in good time. Right now, you got %reward_completion% crowns waiting for you over there in that corner.}%SPEECH_OFF% | You find %employer% crouching before a table with a war map on it. His eyes peer over the edge, scanning a horizon of tokens.%SPEECH_ON%Greetings sellsword.%SPEECH_OFF%He jumps to his feet. With one hand, he slowly picks up tokens representing %feudfamily% and begins tossing them aside.%SPEECH_ON%Enjoy your handiwork, sellsword. You managed to cripple my enemies with hardly any effort! I suppose I speak for myself on that front, but what you've done here beats anything a large battle could do! %reward_completion% crowns are waiting for you in the corner yonder. I hope that pay is sufficient, because the job you did certainly was.%SPEECH_OFF% | You find %employer% and his commanders and a bevy of womenfolk that don't look properly attired for any war that you know of.%SPEECH_ON%Sellsword! Come on in%SPEECH_OFF%%employer% wheels backward on his heels, a woman notched to each arm. You follow him in as best you can. A woman tries to drag you into the party, but a general commandeers her. %employer% falls into his seat, the women in his lap.%SPEECH_ON%You are the cause for celebration, mercenary. You did such a good job raiding %feudfamily%'s territories that I think you brought us much closer to ending this war than any big battle ever could have done! Cheers!%SPEECH_OFF%You look around.%SPEECH_ON%Festivities are nice, but I don't have to fight for women and drinks. You owe me money.%SPEECH_OFF%Your employer nods.%SPEECH_ON%Of course, of course! Visit my treasurer and give him your sigil. He'll have %reward_completion% crowns waiting for you.%SPEECH_OFF%}"
@@ -205,42 +165,18 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "noblehouse"
-		de = ""
-	}
-	{
-		en = "rivalhouse"
-		de = ""
-	}
-	{
-		en = "feudfamily"
-		de = ""
-	}
-	{
-		en = "maxdays"
-		de = ""
-	}
-	{
 		en = "five days"
-		de = ""
-	}
-	{
-		en = "days"
 		de = ""
 	}
 	{
 		// days > 1 ? "" + days + " days" : "1 day"
 		mode = "pattern"
-		en = "<days> days"
-		de = ""
+		en = "<n:int> days"
+		de = "<n> Tage"
 	}
 	{
 		// days > 1 ? "" + days + " days" : "1 day"
 		en = "1 day"
-		de = ""
-	}
-	{
-		en = "nameditem"
 		de = ""
 	}
 ]

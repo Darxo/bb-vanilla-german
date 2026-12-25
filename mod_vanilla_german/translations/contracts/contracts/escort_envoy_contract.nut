@@ -15,41 +15,9 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		// "Escort %envoy% %envoy_title% to " + this.Contract.m.Destination.getName() + " in the %direction%"
 		mode = "pattern"
 		en = "Escort %envoy% %envoy_title% to <this.Contract.m.Destination.getName()> in the %direction%"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Arrival"
-		de = ""
-	}
-	{
-		en = "Waiting"
 		de = ""
 	}
 	{
@@ -59,26 +27,14 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Departure"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
 		// "Escort %envoy% %envoy_title% back to " + this.Contract.m.Home.getName()
 		mode = "pattern"
 		en = "Escort %envoy% %envoy_title% back to <this.Contract.m.Home.getName()>"
 		de = ""
 	}
 	{
-		en = "Success1"
-		de = ""
-	}
-	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_63.png[/img]{%employer%'s got a man standing beside him. You can hardly see his face and when you shift your head to get a better look, he does the same to make sure you don't.%SPEECH_ON%Please, mercenary. This is %envoy%. You don't need to see him. I just need for you to get him to %objective%. He's going there to convince them that our cause is one worth joining. Of course, %enemynoblehouse% won't be happy about that, so discretion is of some import.%SPEECH_OFF%You nod, understanding the intricacies of politics between the houses.%SPEECH_ON%Good, mercenary. Now, are you interested?%SPEECH_OFF% | A man, seemingly stepping out of the shadows of %employer%'s room, comes toward you with his hand jetted forth. You shake it and he introduces himself.%SPEECH_ON%I'm %envoy% in the employ of %employer% here. We've...%SPEECH_OFF%%employer% steps in.%SPEECH_ON%I need you to guard this man to %objective%. That's %enemynoblehouse% territory, obviously, so some secrecy is necessary here. That's where you step in. You just need to make sure this man gets there. After that, bring him back and you'll get paid. Does that suit your field of work and expertise?%SPEECH_OFF% | %employer% slaps a scroll into your chest.%SPEECH_ON%There's a man, an envoy, standing outside my door. His name is %envoy% and he's destined to go to %objective% to convince them to join us.%SPEECH_OFF%Taking the scroll, you inquire about the obvious issue at hand: that's %enemynoblehouse%'s fiefdom. %employer% nods.%SPEECH_ON%Yes, it is. Hence why you're here and not one of my bannermen. No need to start a war, right? I just need you to get %envoy% there and bring him back. If you're interested, let's talk numbers then you can give that there scroll to the envoy and be on your way.%SPEECH_OFF% | Looking at a map, %employer% asks if you're into politics. You shrug and he nods.%SPEECH_ON%I figured as much. Well, unfortunately, I got something political for you to do. I need you to guard an envoy by the name of %envoy%. He's going to %objective% to... well, do tasks of a political nature, convincing the people there to join us, nothing to lose sleep over. Obviously, that's not our territory which is why I'm hiring a faceless man such as yourself. No offense.%SPEECH_OFF%You wave it off. %employer% continues.%SPEECH_ON%Well, if you're interested, just get the man there and bring him back. Sounds easy enough, right? You don't even have to do any talking!%SPEECH_OFF% | %employer%'s studies a map, most particularly the colors that indicate where his borders are in comparison to %enemynoblehouse%. He slams his fist on their side of the territories.%SPEECH_ON%Alright, mercenary. I need some sturdy men to guard %envoy%, an envoy of mine. He's going to %objective% which, if you know your politics, is not under my control.%SPEECH_OFF%You nod, letting the nobleman know that you understand the implications of what he is asking.%SPEECH_ON%You get him there, he does the talking, and then you bring him back. As far as you're concerned, you're just a bannerless grunt following him around, got it? So if you're interested, let's talk payment, shall we?%SPEECH_OFF% | %employer% tosses a scrap of beaten-up paper onto his table, clearly a scroll of bad news.%SPEECH_ON%My daughters are being married off, but I don't have enough taxable territories to adequately give them the celebrations they deserve.%SPEECH_OFF%You don't care about this and suggest the man get to the point.%SPEECH_ON%Alright, alright. Bullshit aside, I need you to guard an envoy of mine, %envoy%, to %objective%. He's going to try and convince them to come under our banner. Now, that little place is %enemynoblehouse%'s territory and it's safe to assume they won't be happy to know we're footing about their parts. Hence why I am hiring you, faceless sellsword, to be the caretaker of my envoy.%SPEECH_OFF%The man folds his hands into his lap.%SPEECH_ON%Does this little gambit interest you? All you have to do is get him there and back. Easy payday, easy!%SPEECH_OFF% | Reading a scroll, %employer% begins to laugh and then seems unable to stop himself from grinning.%SPEECH_ON%Good news, sellsword! The people of %enemynoblehouse% no longer seem content with their rule!%SPEECH_OFF%You raise an eyebrow and nod facetiously. Scooting his chair up to his desk and perusing a map laid across it, the man continues.%SPEECH_ON%The better news is that I have an envoy by the name of %envoy% going to %objective% today to do some... talking. Obviously, the roads are laden with skeevy thieves and the lords of %enemynoblehouse% are ever skeevier, so this man needs some protection! That's where you come in. All you have to do is get him there and back.%SPEECH_OFF% | %employer%'s got a man standing beside him. He shakes your hand and introduces himself as %envoy%, an envoy of sorts. You inquire as to the import of the man and %employer% is quick to explain.%SPEECH_ON%He's going to %objective% - a fiefdom of %enemynoblehouse%'s, if you don't know. We may be able to persuade the people there to come under our rule. Now that you know this man and his mission, surely you understand why I have you here and not one of my bannermen.\n\nI need you to get this man to %objective% and then, when he's finished with what he must do, bring him back. After that, you get paid. Are you in?%SPEECH_OFF%}"
@@ -89,16 +45,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{You'll have to find protection elsewhere. | This is not the kind of work we're looking for.}"
 		de = ""
 	}
 	{
 		en = "At %objective%"
-		de = ""
+		de = "Am Ziel: %objective%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_20.png[/img]{You've made it to %objective%. %envoy% %envoy_title% goes into a building, quietly shutting the door behind him. You jack a boot against the wall and wait for him to return. A few peasants come and go. Birds chirp. Been awhile since you paid attention to their songs.\n\nThis could take a while, it seems. Perhaps you should make use of the time by stocking up on supplies for the journey back? | The envoy dips into a council building in %objective%. You got him there safely, now it's just time for him to do the rest. For a time, you listen to the talk, leaning against one of the windows and soaking it in. The man's got a quick tongue and he's rallying the men to his cause better than you and a few swords ever could. The envoy sees you through the window and subtly waves you off. You duck away and wait for him to finish. | A few well-dressed men welcome you into %objective%. They ask %envoy%  %envoy_title% if you're with him. He nods and passes a quick whisper to the councilmen. They nod in return and soon all the men dip away into a local pub. You wait outside. Perhaps you should use the time to stock up on supplies for the journey back? | %employer%'s suspicions that %objective% might turn to his cause appear to be true: the people here are already out in the streets in a great mob. A row of guards stands outside a large building and push back with their spears turned aside. One wealthy man leans out of a window trying to disperse the crowd with words, but their ears are too stuffed with anger. %envoy% slips through the crowds with ease and meets a few councilmen wearing cloaks. They slip into a nearby building and you wait outside. | %objective%'s looking rather down - peasants in the street, either angry about something or lazy about nothing. Neither's a good sign of a healthy community. %envoy%  %envoy_title% walks into a local pub where a group of huddled men cautiously greet him. He waves you off and so you stand outside and wait for him to finish up.}"
@@ -118,7 +70,7 @@ local pairs = [
 	}
 	{
 		en = "At %townname%"
-		de = ""
+		de = "In %townname%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_51.png[/img]{Just as you're leaving town, a man in a cloak comes and talks to you. He keeps his face in the shade of his shawl, all you see are his teeth now and again and the nob of a pointy chin.%SPEECH_ON%When the time comes, will you look the other way, mercenary?%SPEECH_OFF%Before you can answer, he is gone. | While preparing to leave town, a man bumps into you. He doesn't apologize, instead he peers out from beneath a long, black cloak.%SPEECH_ON%There will come a time you have to make a decision. Stay and fight, or leave and live to see another day. Gold will follow you on the second road, a shovel will bury you on the first...%SPEECH_OFF%You reach out to grab the man, but he simply steps back, being absorbed into a rush of laymen that just happened to be scurrying by. | As you get ready to leave %townname%, a man in a dark cloak comes to your side. He doesn't look at you, just talks.%SPEECH_ON%My benefactor expected you. %employer% was wise to hire you. However, you have a choice and when the time comes... what path will you walk?%SPEECH_OFF%You tell the man to take his omens elsewhere. | A man in black cuts you off as you leave %employer%'s presence. He glances over your shoulders, then whispers.%SPEECH_ON%%employer%'s paying you well, but I know someone who'll pay even better. Look the other way when the time comes...%SPEECH_OFF%The stranger takes a step back and slips behind a door. When you open it to give chase, he's gone. Only a kitchen hand is standing there, looking as if {he'd | she'd} seen nothing at all. | With %employer%'s task in hand, you get ready to head on out. While prepping the supplies, a stranger in a cloak approaches. They talk as if they have gravel in their throat.%SPEECH_ON%Many birds are watching you, sellsword. Take your next steps carefully. You still have a chance to get out of this. When the time comes, we merely ask that you step aside.%SPEECH_OFF%You draw your sword to threaten the man, but he dips away, his fluttering cloak slipping into a crowd of peasants who seem alarmed at your sudden arming.}"
@@ -130,7 +82,7 @@ local pairs = [
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_07.png[/img]{While on your way, a group of armed men emerge seemingly out of nowhere to stand in your way. Amongst them is the shady figure you'd seen earlier. They announce their intention to take the envoy off your hands. In return, you'll get a large sum of money - %bribe% crowns.\n\nOtherwise, well, they'll have to take him by force... | You're just getting into the swing of things - listening to the envoy's banter, ignoring it, wishing he'd just go off into the woods alone to never return - when suddenly a group of armed men surprise you. Standing with them is the stranger that met you earlier. They state that the envoy must be handed over. In return, you'll get the sum of %bribe% crowns. If you refuse, well, they'll just go ahead and use more violent methods.\n\nAs you mull your options the envoy is, for once, completely silent. | Marching on the road, a group of armed men come out to stop you. You recognize the stranger from earlier is standing with them. They ask you hand over the envoy, gesturing toward a very large satchel of crowns, the sum of %bribe% crowns they claim. They're also gesturing toward their weapons, suggesting they've come prepared to use other means in case you refuse.}"
@@ -163,8 +115,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Flags.get("Bribe") + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Flags.get(Bribe)>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_50.png[/img]{You push the envoy behind you with one arm while the other draws out your sword. The mysterious man nods and slowly fades behind his own battle line.%SPEECH_ON%'Tis a shame, but my business here must still be pursued. I'm sure you understand.%SPEECH_OFF% | The mysterious man stretches an arm out, the hand's fingers curling as if to reel the envoy away from you. Instead, you push the envoy back behind your battleline. The stranger nods instantly.%SPEECH_ON%Understandable. But not pursuable. We both have our benefactors, sellsword. You must be loyal to yours and I to mine. Let the best of us remain standing to reward those who put their faith in our hands.%SPEECH_OFF% | The envoy pleads with you, but you tell him to shut up before turning back toward the outfit of killers.%SPEECH_ON%The envoy walks out of here alive.%SPEECH_OFF%Nodding, the mysterious stranger simply fades behind his battleline.%SPEECH_ON%I understand. Business is business, and for now, that business must be pursued.%SPEECH_OFF%His men step forward, drawing their swords.}"
@@ -172,7 +124,7 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Mercs"
@@ -180,7 +132,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{You return to %employer%, the envoy alongside you.%SPEECH_ON%Ah, sellsword, I see you did as I asked. And you, envoy...?%SPEECH_OFF%%envoy% dips forward and whispers into the nobleman's ears. He leans back, nodding.%SPEECH_ON%Good, good. Let's talk... Oh, and mercenary, your pay is waiting for you outside. Just ask one of the guards.%SPEECH_OFF%The two men turn and walk away. You go out into the hall and a burly man is there to hand you a satchel of %reward_completion% crowns. | Returning to %employer%, the envoy leaves your side and quickly - and quietly - tells the man some news. %employer% nods, giving away nothing about what said news was, and then snaps his finger at a nearby guard. The armed man steps forward and hands you a satchel. By the time you take it and look up, the nobleman and envoy are gone. | Having kept %envoy% safe, the envoy thanks you for your services. %employer% is not so amicable, instead ignoring you to talk to secretive emissary. While you stand around for pay, a guard sneaks up and slams a wooden chest into your arms.%SPEECH_ON%It's %reward_completion% crowns. You can count it if you want.%SPEECH_OFF% | You learn little of what %employer%'s sneaky little delegate was doing in that town. The envoy and employer greet and immediately talk, huddling close and keeping their voices low. When you step forward to inquire about pay, a guard intercepts you, shoving a satchel into your arms. %reward_completion% crowns are there, as promised. Having no interest in politics, you don't stick around long to see what those two men are up to. | %employer% welcomes you with open arms.%SPEECH_ON%Ah, you kept %envoy% safe!%SPEECH_OFF%He hugs the envoy, but only shakes your hand, crossing it with a purse of crowns at the same time.%SPEECH_ON%I knew I could trust you, mercenary. Now, please...%SPEECH_OFF%He gestures toward the door. You depart, leaving the two men to talk.}"
@@ -188,21 +140,15 @@ local pairs = [
 	}
 	{
 		en = "Crowns well earned."
-		de = ""
+		de = "Ehrlich verdiente Kronen."
 	}
 	{
 		en = "Safely escorted an envoy"
 		de = ""
 	}
 	{
-		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
-		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
-	}
-	{
 		en = "After the battle"
-		de = ""
+		de = "Nach dem Kampf"
 	}
 	{
 		en = "[img]gfx/ui/events/event_60.png[/img]{The envoy didn't make it. %employer% can accept losses here and there, but he's not going to be happy about this. Try not to fail him again. | Sadly, %envoy% %envoy_title% is dead at your feet. What a terrible fate for a man promised safety! Oh well. Going into the future, it'd be best to not keep failing %employer%. | Well, would you look at that: the envoy is dead. Your only job was to keep that man breathing. Now, he's not doing that. You needn't talk to %employer% to know he won't be happy about this. | You promised to keep the envoy safe from harm. It's hard to get anymore harmed than being outright dead, so it appears you failed quite spectacularly at this here task. | Guard the envoy. Just keep the envoy alive. The envoy must survive. Hey, I'm an envoy, I'm too important to die!\n\n These words must have fallen on deaf ears because the envoy is indeed dead. | It's hard to keep a man alive when the world wants him dead. Sadly, %envoy% %envoy_title% did not make his journey. %employer% is unlikely to be happy about this lost soul.}"
@@ -210,27 +156,7 @@ local pairs = [
 	}
 	{
 		en = "Damn this!"
-		de = ""
-	}
-	{
-		en = "objective"
-		de = ""
-	}
-	{
-		en = "bribe"
-		de = ""
-	}
-	{
-		en = "envoy"
-		de = ""
-	}
-	{
-		en = "enemynoblehouse"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
+		de = "Verdammt noch mal!"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

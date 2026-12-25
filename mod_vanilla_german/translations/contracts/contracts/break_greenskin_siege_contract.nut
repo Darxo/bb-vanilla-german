@@ -7,23 +7,11 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Travel to %objective%"
 		de = ""
 	}
 	{
 		en = "Break the greenskin siege"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
 		de = ""
 	}
 	{
@@ -34,19 +22,11 @@ local pairs = [
 	}
 	{
 		en = "Professional soldiers in service to local lords."
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
+		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}
 	{
 		en = "Company broke a contract"
-		de = ""
+		de = "Die Kompanie hat einen Auftrag abgebrochen"
 	}
 	{
 		en = "Destroy any greenskin siege engines"
@@ -57,26 +37,14 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{%employer% hands you a goblet of wine.%SPEECH_ON%Drink up.%SPEECH_OFF%You can almost taste the bad news on his breath. Downing the drink in one go, you nod at the man. He nods back.%SPEECH_ON%The greenskins are swarming through the region and it looks like they plan to take %objective%.%SPEECH_OFF%He pours another drink, downs it, then pours another.%SPEECH_ON%If it falls, then I think we can assume the rest of the region will go with it. I don't know how learned you are about what happened ten years ago the last time these brutes came through, but not many around here want to see it happen again. Now, my spies tell me the siege has just started and the greenskins are not at full strength, meaning we can attack now and break it before things get out of control. If you're interested, which by the old gods I surely hope you are, then I need you to go there and break that siege!%SPEECH_OFF% | The guards are around %employer%. They've got their helmets off, their heads laden with sweat, and some are shaking in their armor. %employer%, seeing you through the crowd of despair, waves you forward.%SPEECH_ON%Sellsword! I have some... particularly horrible news. Perhaps you've already heard, but I'll lay it out quick as time is running out: greenskins have possibly invaded the region and they are threatening to take %objective%. They're currently sieging it, but reports say the greenies aren't yet full strength. I need you to go there and break it before things get out of our control.%SPEECH_OFF% | %employer%'s got a few scribes standing at side. They take turns whispering, the nobleman simply nodding to everything they say. Eventually, %employer% turns his attention to you.%SPEECH_ON%Sellsword, you ever broken a siege before? %objective% in the region is currently besieged by greenskins. We've little time before they overrun the place, and then maybe take the whole damned region! After that... well, I'm sure you know what happened ten years ago.%SPEECH_OFF%The scribes nod in unison and bow their heads. %employer% continues.%SPEECH_ON%So what do you say, interested in a bit of military action?%SPEECH_OFF% | %employer% welcomes you with a concerned face.%SPEECH_ON%We're in a bit of a bind, sellsword, and we need your help! %objective% has been besieged by greenskins and I don't have enough troops to go break it just by myself. But I think you're up to the task. Are you? I'll pay handsomely.%SPEECH_OFF% | %employer%'s standing with arms tented on a table. His shoulders are hunched, like a crow staring down at a kill. He shakes his head.%SPEECH_ON%Sellsword, I need more bodies to help lift an army of greenskins besieging %objective%. Are you up to it? I need to know right now.%SPEECH_OFF% | %employer% stands upon your entering. There's sweat on his face and he gives a frantic, sideways smile.%SPEECH_ON%Sellsword! So, so glad you are here! News has come that greenskins have besieged %objective% and I need your help! Are you interested or not? I need a decision fast.%SPEECH_OFF% | You find %employer% buried deep into his chair, as though he wished the back of it would just close and shut him out of this world forever. He lazily gestures toward a map on a table.%SPEECH_ON%Well, the news is that greenskins are back and they're besieging %objective%. I need as many men as I can muster to go there and relieve it. The pay will be appropriate, are you in?%SPEECH_OFF%}"
@@ -87,12 +55,8 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{This isn't worth it. | We have other obligations.}"
-		de = ""
+		de = "{Das ist die Sache nicht wert. | Wir haben andere Verpflichtungen.}"
 	}
 	{
 		en = "At %townname%..."
@@ -108,7 +72,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]All the noble soldiers have died en route to the siege. Better them than you. The %companyname% presses on towards %objective%."
@@ -136,7 +100,7 @@ local pairs = [
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_68.png[/img]{The greenskins have assembled some siege weaponry close by. You'll have to destroy them to help lift the siege! | Your men spot a few pieces of siege equipment nearby. The greenskins must have been preparing an assault! You will need to destroy them to help lift the siege!}"
@@ -147,15 +111,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Shaman"
-		de = ""
-	}
-	{
 		en = "[img]gfx/ui/events/event_48.png[/img]{As you approach the sieging goblins, you spot a rather unique silhouette standing amongst their ranks. It is that of a shaman. You tell your men to prepare themselves appropriately. | A rather unique profile stands tall amongst the goblins. You see it barking orders in that horrid tongue they think to be a language. The foul thing is wreathed in strange plants and what appears to be a necklace of animal bones.%SPEECH_ON%That's a shaman.%SPEECH_OFF%%randombrother% says as he joins our side.%SPEECH_ON%I'll alert the rest of the men.%SPEECH_OFF% | %randombrother% returns from scouting. He shares news that a goblin shaman is within the invading greenskins group. The man seems rather miffed.%SPEECH_ON%I love killing me some gobbos, but them pricks will give us a proper headache this time.%SPEECH_OFF%}"
-		de = ""
-	}
-	{
-		en = "Warlord"
 		de = ""
 	}
 	{
@@ -164,7 +120,7 @@ local pairs = [
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]{The battle's over, the greenskins routed from the field. %objective% is saved and %employer% will be most pleased. You step over the mounds of corpses, man and beast alike, collecting your men for the march back. | Bodies litter the field, clouds of flies already starting to gather and busy themselves. You gather your men and prepare a return to %employer% for your pay. | %objective% is saved! Well, what's left of it. Soldiers and greenskins, dead and dying, litter the ground as far as the eye wants to see. It's a cruel sight, so freshly produced. You order the %companyname% to prepare to return to %employer% for your pay. | Mounds of corpses stacked two, three, sometimes even four bodies high. Survivors are found buried beneath these dead, six-feet under despite being above ground. It is a horrific sight, and an even worse display of sound as the wounded and dying call out for help. Spotting them in the sea of body parts is like trying to find a sailor bobbing atop a dark ocean. You turn away from the scene and gather the men of the %companyname%. %employer% should be happily awaiting your return. | The battle won and over, you watch as pike-armed men carefully traipse the field. They use the weapon-given distance to safely dispatch any wounded greenskins still lying about. The rest of the noble soldiers sink to the ground, drinking water and washing the blood from their faces. You've no time for such rest and quickly gather your sellswords to return to %employer%. | Blood muddies the earth and your boots sink deep into the muck. Corpses lay about, bodies rendered unfamiliar, body parts detached and spread far from their owners. Decapitated heads here and there, eyes frozen in shock. Broken arrows, splintered spears, deserted swords. Parts of shattered armor crinkling underfoot. It was one hell of a battle and it has certainly left its mark for all to come and see.\n\n With %objective% saved, you slowly gather the %companyname% to return to %employer% for its big payday. | The battle over, the noble soldiers spare no time in decapitating every greenskin they can find. They stab the heads onto pikes and raise them high, mirroring the barbarity of the savages they'd just dispatched. You've no time for such theatrics. %objective% is saved and that is what you will be paid for. The %companyname% quickly gathers for a return trip to %employer%. | The battle over, you carefully step across the field. Each corpse tells a story of how it came to be. Some stabbed in the back, others without heads, their stories somewhere else, others yet have been gutted and are found clutching their innards with shocked expressions of having been witness to things not meant to be seen. Nothing new, all the same, just a different place. What matters most is that %objective% is still standing. You gather the %companyname% to return to %employer% and receive your pay. | %randombrother% comes to your side. He's holding the head of a greenskin, but quickly tosses it away as if whatever novelty there was to it had just faded. He puts his hands to his hips and nods at the battlefield.%SPEECH_ON%Well, that's something.%SPEECH_OFF%Corpses, sometimes stacked three or four high, litter the ground. Limbs twisting, faces strained, blood heard leaking. Men march through it, their legs retching great sprays of pooled blood as though they were marching through a creekbed. %objective%, burning it may be, still stands in the distance and that's all that matters to you. The %companyname% should now return to %employer% for its pay. | The siege has been lifted, though the greenskins did not give it up willingly. Dead men and beasts litter the land as far as you can see and no doubt accurately fulfill any imagination beyond. %randombrother% comes to your side. He lifts a strap of green flesh off his shoulder and whips it away like a wet rag.%SPEECH_ON%Hell of a fight, sir.%SPEECH_OFF%You nod and order him to prepare the men. %employer% should be most happy to hear that %objective% has been saved.}"
@@ -172,11 +128,11 @@ local pairs = [
 	}
 	{
 		en = "Victory!"
-		de = ""
+		de = "Sieg!"
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{You return to %employer% with a few of his lieutenants behind you. They report the news and your employer quickly nods and hands you a large satchel of crowns. His lieutenants give you a few jealous stares as you make your leave. | The siege was broken and you report as much to %employer%. He nods and gives you a satchel of crowns.%SPEECH_ON%They'll speak of you. Those not yet born, I mean.%SPEECH_OFF% | You give %employer% the news of the broken siege. He stands up and shakes your hands.%SPEECH_ON%By the old gods your service here today shan't ever be forgotten!%SPEECH_OFF%But in your head you wonder if that exact line has been said to a man who, now, is just bone and dust. You take the reward anyway, leaving heritage and history to the philosophers. | %employer% readily welcomes your return, quickly springing to his feet and almost tripping over one of his dogs.%SPEECH_ON%Mercenary, I've already heard the great news! The siege has been lifted and so you have earned a mighty reward indeed!%SPEECH_OFF%He heaves a heavy chest onto his desk. You take it, counting the crowns, then make your leave. | %employer%'s sitting behind his desk when you enter.%SPEECH_ON%Come on in, 'hero.' What shall they inscribe next to your name?%SPEECH_OFF%You ask what it is he is going on about.%SPEECH_ON%Sellsword, please. Don't be so modest, what you accomplished is worthy of being carried on the tongues of those not even born yet!%SPEECH_OFF%You nod.%SPEECH_ON%Yeah, sure. That's great and all. Where's my money?%SPEECH_OFF%Your employer's lips purse. He nods in return and hands the satchel over.%SPEECH_ON%A man of many tasks, I'm sure. This one is nothing to you, but it means a lot to us!%SPEECH_OFF% | %employer%'s looking down at his feet when you enter. There is someone under his desk and he makes no attempts to hide his mistress.%SPEECH_ON%Welcome back, sellsword! Your pay is in the corner. That corner, over there. Don't try and take a gander.%SPEECH_OFF%You get your reward and head for the door. %employer% calls out to you, a thumb firmly planted in the air.%SPEECH_ON%Good job, by the way.%SPEECH_OFF%You nod and leave. | You enter %employer%'s room with a few of his lieutenants right behind you. The man stands up at the sight of your lot, but quickly waves for his soldiers to get on out. They obey and sluggishly depart. You shake your head.%SPEECH_ON%They fought, too.%SPEECH_OFF%%employer% waves you off.%SPEECH_ON%Sure they did, and they're already on salary. You, however, are on contract and that contract has been fulfilled. By the way, it is probably for the best that those men do not see what I pay you anyway.%SPEECH_OFF%You take your reward. It is definitely a jealousy spurring amount and you hide it as you walk the halls on your way out.}"
@@ -184,7 +140,7 @@ local pairs = [
 	}
 	{
 		en = "%objective% is saved."
-		de = ""
+		de = "%objective% ist gerettet."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "Broke siege of " + this.Flags.get("ObjectiveName"));
@@ -195,12 +151,12 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "Around %objective%"
-		de = ""
+		de = "Rund um %objective%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_68.png[/img]{You took too long and now %objective% lies in ruin. The greenskins overran the walls with shock and awe tactics. Given the smell drifting wind-wise, it doesn't take much to realize that everyone inside was slaughtered. | The %companyname% did not break the siege in time and now %objective% has paid for it. They thought you were going to save them, but instead you let them all down. If there is any good news, it's that nobody survived to whine about your failures. Your employer, %employer%, though, is a different matter. The nobleman will no doubt be furious with your inaction. | %objective% has been overrun! The orcs drove terrifying war machines to the walls and destroyed the defenses. Murderous greenskins flooded the town, killing everything in their path, or taking them prisoner to the gods know where. Your employer, %employer%, is furious with your failure to do your job! | You did not relieve %objective% in time! The greenskins smashed in the front gates and, well, the town has been wiped out. Considering %employer% is paying you for the exact opposite result, it is safe to assume he is not happy with this development. | With you mucking about not doing your job, %objective% fell to the greenskins! May the gods have mercy on its citizens, and do not expect %employer% to be happy with this result.}"
@@ -208,7 +164,7 @@ local pairs = [
 	}
 	{
 		en = "%objective% has fallen."
-		de = ""
+		de = "%objective% ist gefallen."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, "Failed to break the siege of " + this.Flags.get("ObjectiveName"));
@@ -226,15 +182,11 @@ local pairs = [
 	}
 	{
 		en = "Greenskin Horde"
-		de = ""
+		de = "Grünhaut Horde"
 	}
 	{
 		en = "A horde of greenskins marching to war."
-		de = ""
-	}
-	{
-		en = "objective"
-		de = ""
+		de = "Eine Horde Grünhäute auf dem Weg in den Krieg."
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

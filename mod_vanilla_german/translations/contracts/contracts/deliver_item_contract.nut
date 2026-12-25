@@ -7,43 +7,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Deliver cargo to %recipient% in %objective% about %days% to the %direction% by road"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Mercenaries1"
-		de = ""
-	}
-	{
-		en = "Thieves1"
 		de = ""
 	}
 	{
@@ -55,12 +19,8 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Thieves2"
-		de = ""
-	}
-	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_112.png[/img]{%employer% shoves a sizeable crate into your hands before he or you even says a word.%SPEECH_ON%Look at that, the cargo I need delivering has already found someone to ship it off! What wonder!%SPEECH_OFF%He drops the theatrics.%SPEECH_ON%I need that taken to %objective% where a man by the name of %recipient% is waiting for it. It may look small, but I'm willing to pay good crowns to be sure it gets there safe and sound. You interested? Or is it a little too heavy for your arms?%SPEECH_OFF% | You find %employer% closing a box up. He quickly glances up, as though he's been caught with his pants down.%SPEECH_ON%Sellsword! Thank you for coming.%SPEECH_OFF%He locks the latches with a few quick snaps. Then he pats the crate a few times, even leans on it as though it needed one more, fat latch.%SPEECH_ON%This here cargo has to be delivered safely to %objective%. A man by the name of %recipient% is waiting for it. I do not believe the task will be easy, as the cargo is rather precious to certain people who'd go to great lengths to acquire it, which is why I'm turning to a man of your... experiences. Are you interested in doing this for me?%SPEECH_OFF% | As you enter %employer%'s room he and one of his servants are nailing a box shut.%SPEECH_ON%Good seeing you, sellsword. One moment, please. No, idiot, hold the nail that way! I know I hit your thumb before, but I won't do it again.%SPEECH_OFF%His servant reluctantly holds a nail while the man hammers it home. Finished, he wipes the sweat off his brow and looks to you.%SPEECH_ON%I need this here crate delivered to %objective% about %days% %direction% by road. It's going to %recipient%, you know. Him. Alright, maybe you don't know him. What I do know is that this may not ordinarily be your line of work, but I'm willing to pay some serious crowns for you to see it through. That's your real business, right? Earning some crowns?%SPEECH_OFF% | %employer% folds his hands together when he sees you.%SPEECH_ON%This might be a strange question, but how interested are you in making a delivery for me?%SPEECH_OFF%You explain that, for the right price, such a journey would be a welcome departure from the usual killing and dying that goes on around you. The man claps his hands together.%SPEECH_ON%Excellent! Unfortunately, I don't expect it to be quite like that. It's of enough import to garner unsavory attention, which is why I'm looking to hire sellswords in the first place. It's going to %objective%, %days% or so %direction% of here by road, where a man by the name of %recipient% is waiting for it to fall into his hands. So, you see, this won't be the 'departure' you speak of, but it can be a fine payday if you're interested.%SPEECH_OFF% | %employer%'s men are standing around a bit of cargo. Their employer shoos them away when he sees you.%SPEECH_ON%Welcome, welcome. Good seeing you. I'm in need of armed guards to have this here package delivered to a man by the name of %recipient% in %objective%. I reckon it's about %days% of travel for a company as your. How interested would you be in doing that for me?%SPEECH_OFF% | %employer%'s got his feet up on his table when you enter. He puts his hands behind his head, looking a little too relaxed for your tastes.%SPEECH_ON%Good tidings, captain. What say you take a leave from all that killing and dying.%SPEECH_OFF%He raises an eyebrow at your response, which is precisely none at all.%SPEECH_ON%Huh, I figured you'd jump on that opportunity. No matter, it was a lie: I need you to take a certain package to %recipient%, a fellow residing in %objective%. This cargo has undoubtedly garnered some ill-intentioned eyes which is why I need your men watching it for me. If you're interested, which you should be, let's talk numbers.%SPEECH_OFF% | %employer% welcomes you, waving you in.%SPEECH_ON%Very well, now that you're here, would you please shut the door behind you?%SPEECH_OFF%One of the man's guards pokes his head around the corner. You smile as you slowly shut him out. Turning around, you find %employer% walking toward a window. He stares out as he talks.%SPEECH_ON%I need something... it's a, uh, well you don't need to know what it is. I need this 'something' delivered to a fellow called %recipient%. He's waiting for it in %objective%. It's important that it actually gets there, important enough for an armed escort for %days% of travel, which is why I'm turning to you and your company. What say you, mercenary?%SPEECH_OFF% | Dim candles barely light the room enough for you to see, it's %employer% sitting behind his desk while his shadows dance on the walls by the tune of flickering lights.%SPEECH_ON%Would you lend your swords to me if I paid you good coin? I need {a small chest | something dear to me | something valuable} delivered safely to %recipient% in %objective%, about %days% of travel %direction% of here. Men have killed each other over this, so you must be ready to defend it with your life.%SPEECH_OFF%He takes a pause, measuring your response.%SPEECH_ON%I will write a sealed letter with instructions to pay you as you deliver the item to my contact in %objective%. What say you?%SPEECH_OFF% | A servant bids you to wait for %employer%, who, he says, will be right with you. And so you wait, and wait, and wait. And finally, as you are about to leave for the second time, %employer% throws open the doors and rushes towards you.%SPEECH_ON%Who's this, again? The mercenary?%SPEECH_OFF%His assistant nods and %employer% sets on a smile.%SPEECH_ON%Oh most fortuitous to have you in %townname%, good captain!\n\nIt is imperative that some precious commodities of mine reach %objective% as safely and quickly as possible. You are precisely who I need, for no common brigand would dare attack you and your men.\n\nYes, I'd like to hire you for escort. Make sure the items are delivered to %recipient%, no detours of course. Can we come to an understanding?%SPEECH_OFF%}"
@@ -71,12 +31,8 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{Not interested. | Our travels will not take us there for a while. | This is not the kind of work we're looking for.}"
-		de = ""
+		de = "{Kein Interesse. | Unser Weg führt uns so bald nicht dorthin. | Das ist nicht die Art von Arbeit, die wir suchen.}"
 	}
 	{
 		en = "[img]gfx/ui/events/event_112.png[/img]{One of the Vizier's aldermen approaches with a retinue of servants. They're laboring a modestly sized crate in your general direction.%SPEECH_ON%Crownling, the Vizier has use for you. Have these servants load the crate into your keeping then take it to %recipient% in %objective%, a good %days% by road to the %direction%.%SPEECH_OFF%The alderman bows.%SPEECH_ON%Though a simple task it may be, the Vizier is willing to pay a plentiful sum for the task's completion.%SPEECH_OFF% | You find %employer% awaiting in the foyer. He is listening to a row of merchants, each with their own request or offer, and all the while a scribe at his side makes notations in a ledger which unfurls ever longer across the marbled floor. Seeing you, the Vizier snaps his fingers and a man off to the side approaches.%SPEECH_ON%Crownling, the majesty wishes to make use of your services. Take a crate with this labeling to %recipient% in %objective%, about %days% by road. You will be compensated upon arrival.%SPEECH_OFF% | A man with peacock feathers in a jaunty cap approaches you seemingly out of nowhere. He sidles along with a ledger in hand, though the ledger carries the emblem of one of %townname%'s Viziers and his guard.%SPEECH_ON%%employer% wishes to employ your services, Crownling. You are to handle a fine material, crated away from your devilish eyes of course, and secret it to %recipient% in %objective%, located %days% by road to the %direction%. Once the material is delivered, you will then be paid at the location upon which you have arrived.%SPEECH_OFF%The man rakes the feathers back and briefly shakes his head.%SPEECH_ON%Do you find this offer congruent with your current financial wishes?%SPEECH_OFF% | You're first hailed by a pigeon with a note, the note pointing you to a young boy who then takes you to a servant, the servant guides you through a harem hall of naked women after which you arrive to the room of a wealthy merchant.%SPEECH_ON%Ah, finally, you have arrived. I set out a simple task to my indebted and it takes this long to complete? I'll have to look into that.%SPEECH_OFF%The merchant tosses you a ledger and simultaneously falls into a pile of cushions.%SPEECH_ON%I, excuse me, the Vizier needs you to take a crate of goods to %recipient% in %objective%, located %days% on the road to the %direction%. You are not to open said goods, only deliver them. If you open the goods, the Vizier will hear of it. And trust me, Crownling, the Vizier only likes to hear of splendid things. That is why I am here instead of the majesty.%SPEECH_OFF%What a courtesy.}"
@@ -84,7 +40,7 @@ local pairs = [
 	}
 	{
 		en = "Along the road..."
-		de = ""
+		de = "Auf der Straße ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_07.png[/img]{While on the road, a band of well-armed men cross your path. | Marching toward %objective%, a few men interrupt your quiet travels, the clinky-clank of their weapons and armor filling the air as they step into formation. | Your travels, unfortunately, are not to be simple. A number of men have stepped out in front of you, clearly blocking your way. | Some armed and well armored men have come out to make something of a metal impasse. They look as though they intend to make sure you go no farther. | A few of the men come to a stop. You go to the front to figure out what is going on, only to see a line of well-armed men standing in %companyname%'s way. Well, this should be interesting.} The enemy lieutenant steps forward and pounds his chest with his fist clenched.%SPEECH_ON%{It is us, the %mercband%, that stand before you. Slayers of beasts beyond imagination, the last hope of this godsforsaken land! | The name is %mercband% and we're well known throughout this land as splitters of heads, drinkers of kegs and lovers of ladies! | 'Tis the legendary %mercband% standing before you. It is we, saviors of %randomtown% and slayers of the false king! | Behold my proud band, the %mercband%! We, who fought off a hundred orcs to save a city from certain doom. What have you to your name? | You're talking to a man of the %mercband%. No common brigand, foul greenskin, bag of coins or skirt ever escaped from us!}%SPEECH_OFF%After the man finishes his posturing and personal pontificating, he points at the cargo you are carrying.%SPEECH_ON%{So now that you realize the danger you are in, why don't you go ahead and hand that cargo over? | I hope you realize who you've come to face, pathetic sellsword, so that you may best make sure your men make it to their beds tonight. All you need to do is hand over the cargo and we won't have to add you to the history of %mercband%. | Ah, I bet you'd like to be a part of our history, wouldn't you? Well, good news, all you gotta do is not hand over that cargo and we'll scribble you in with our swords. Of course, you can escape the scribe's pen if you just give us that cargo. | Now, if it isn't the %companyname%. As much as I'd like add you to our list of victories, I'll give you a chance here, mercenary to mercenary. All you have to do is hand over that cargo and we'll be on our way. How's that sound?}%SPEECH_OFF%{Hmm, well it was a bombastic request if nothing else. | Well, the theatrics were pretty entertaining if nothing else. | You don't quite understand the need for showmanship, but there's little doubt about the seriousness of this new situation you've found yourself in. | While you appreciated the superlatives and hyperbole, there remains the very terse reality that these men do actually mean business.}"
@@ -100,10 +56,6 @@ local pairs = [
 	}
 	{
 		en = "It's not worth dying over. Take that damn cargo and be gone."
-		de = ""
-	}
-	{
-		en = "Mercenaries2"
 		de = ""
 	}
 	{
@@ -128,7 +80,7 @@ local pairs = [
 	}
 	{
 		en = "During camp..."
-		de = ""
+		de = "Im Lager ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_05.png[/img]{You raise up from a nap and turn over, looking for the package as though it were a lover. But she's not there and neither is the cargo. Quickly getting to your feet, you begin ordering the men to attention. %randombrother% runs up and says he's tracked some footprints leading off from the site. | While taking a rest, you hear a disturbance somewhere in the camp. You rush to it to find %randombrother% face down in the dirt, rubbing the back of his head.%SPEECH_ON%Sorry sir, I was taking a piss, and then they went on ahead and took it out of me. Also, they stole the package.%SPEECH_OFF%You tell him to repeat that last part.%SPEECH_ON%Goddamn thieves have stolen the goods!%SPEECH_OFF%Time to track those bastards down and get it back. | Naturally, it wouldn't be an ordinary trip. No, this world is too shite for that to be the case. It appears thieves have taken off with the cargo. Luckily, they've left a hell of a lot of evidence, namely footprints and dragmarks from toting the package around. They should be easy to find... | Just once you'd like to have a nice walk from one town to the next. Instead, your agreement with %employer% has attracted trouble once again. Thieves, somehow, managed to sneak into the camp and make off with the cargo. The good news is that they didn't manage to sneak back out: you've found their footprints and they won't be hard to follow.}"
@@ -140,7 +92,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]{Thief blood runs thick. You manage to find your employer's goods still in the camp, all locked and safe. He doesn't need to know about this little excursion. | Well, everything's right where it should be. %employer%'s cargo was found underneath a thief's writhing body. You made sure to kick him off before running him through. Wouldn't want to get blood on the package, after all. | Killing off the last of the thieves, you and the men spread out through the brigands' camp looking for the package. %randombrother% spots it right quick, the container still held in the clutches of a dead fool. The mercenary fumbles with the corpse's grasp and, in frustration, simply cuts the arms off the bastard. You retrieve the package and hold it a little closer for the trip going forward. | Staring over the bodies of the felled thieves, you wonder if %employer% needs to know about this. The package looks alright. Some blood and bone on it, but you can rub that right off. | The package's a little scuffed, but it'll be fine. Alright, there's blood all over it and a thief's degloved finger is all smashed up into one of the latches. Those issues aside, everything is perfectly fine.}"
@@ -152,7 +104,7 @@ local pairs = [
 	}
 	{
 		en = "At %objective%"
-		de = ""
+		de = "Am Ziel: %objective%"
 	}
 	{
 		en = "{The cemetery is layered in fog - that or a thick miasma given off by the dead. Wait... that IS the dead! To arms! | You eye a tombstone with a mound of soil unearthed at its base. Blots of mud lead away like a crumb trail. There are no shovels... no men... As you follow the lead, you come across a band of undead moaning and groaning... now staring at you with insatiable hunger... | A man lingers deep in the rows of tombstones. He seems to be wavering, as though ready to pass out. %randombrother% comes to your side and shakes his head.%SPEECH_ON%That's no man, sir. There's undead afoot.%SPEECH_OFF%Just as he finishes talking, the stranger in the distance slowly turns and there in the light reveals he's missing half his face. | You come to find many of the graves are emptied. Not just emptied, but unearthed from below. This is not the work of graverobbers...}"
@@ -160,11 +112,11 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_55.png[/img]{While on the move, you notice that something else is moving, too: the cargo. The lid on it is jumping around and there's a strange glow emerging from its sides. %randombrother% approaches, looks at it, then looks at you.%SPEECH_ON%Should we open it, sir? Or I can take it and throw it in the closest pond because none of that right there is alright.%SPEECH_OFF%You jab the man and ask if he's scared. | Moving along the paths, you begin to hear a low hum emanating from the package %employer% had given you. %randombrother% is standing beside it, poking it with a stick. You slap him back. He explains himself.%SPEECH_ON%Sir, there's something that ain't right with the cargo we're tugging...%SPEECH_OFF%You take a good look at it. There's a faint color brimming at the edges of the lid. As far as you know, fire can't breathe in such a space, and the only thing else that glows in the dark are the moons and the stars. You worry that curiosity is starting to get the better of you... | The cargo rests in the wagon beside you, jostling about to the tilts and turns of the paths. Suddenly, it begins to hum and you swear you saw the lid float upward for just a second. %randombrother% glances over.%SPEECH_ON%You alright, sir?%SPEECH_OFF%Just as he finishes talking, the lid explodes outward, a swirl of colors, mist, ash, fiery heat and brutish cold. You throw your arms up, shielding yourself, and when you take a peek through your elbows the package is completely still, the lid back on. You exchange a glance with the sellsword, then both of you stare at the cargo. This might be a little more than an ordinary delivery... | A low hum emanates from nearby. Thinking a bee hive nearby, you instinctively duck, only to realize the sound is coming from the cargo %employer% had handed you. The lid atop the container is rattling side to side, jostling the latches and nails that are supposed to keep it there. %randombrother% looks a little frightened.%SPEECH_ON%Let's just leave it here. That thing ain't right.%SPEECH_OFF%}"
@@ -200,7 +152,7 @@ local pairs = [
 	}
 	{
 		en = "It's done."
-		de = ""
+		de = "Es ist vollbracht."
 	}
 	{
 		en = "[img]gfx/ui/events/event_55.png[/img]{You shake your head and get another crate, carefully pushing the floating artifact into it then closing the lid. %employer% was paying you good money and, well, you plan on seeing it through. But for some reason you're not sure if that choice is your own, or if this strange relic's whispering is guiding your hand for you. | You go and retrieve a wooden chest and lift it up to the artifact, quickly closing the lid over it. A few of the mercenaries shake their head. It's probably not the best of ideas, but for some reason you fill compelled to finish your task. | Better judgment says you should destroy this horrible relic, but better judgment fails once more. You take a wooden chest and move it over the artifact before closing the lid and snapping shut the latches. You've no idea what you are doing this, but your body is filled with newfound energy as you get ready to get back on the road.}"
@@ -216,7 +168,7 @@ local pairs = [
 	}
 	{
 		en = "Crowns well deserved."
-		de = ""
+		de = "Wohlverdiente Kronen."
 	}
 	{
 		en = "Delivered some cargo"
@@ -225,43 +177,22 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_163.png[/img]{%SPEECH_START%Ah, the Crownling.%SPEECH_OFF%The voice comes from a nearby alley. Usually that means you're about to have some coin lifted off ya, but instead find a man offering you gold.%SPEECH_ON%I am %recipient%, and that package belongs to me. Send %employer% my regards, or don't, I don't care.%SPEECH_OFF%The man steals away and is gone just as soon as he came. | %recipient% is a squat man and he carries the Vizier's emblem and signage as though it were as heavy as the crate you just brought him.%SPEECH_ON%I've given the Vizier much, and what does he use to repay me? A Crownling's sweat. May the Gilder blink when gazing upon that man's future.%SPEECH_OFF%You say nothing to this, in part because you wonder if it is a 'test' to see if you'll agree with him and turn yourself out to be an enemy of the ever majestic Vizier. The man stares at you for a moment, then shrugs and continues.%SPEECH_ON%I have your payment here. The coin is all accounted for, though I will not take offense if you wish to count it yourself. Ah, I see you already are. Good. See? It's all there. Now run along little Crownling.%SPEECH_OFF% | You find %recipient% holding court over a small throng of children. He quickly singles you and teaches them a lesson about keeping to their studies lest they end up like you. After the kids are dismissed, the man comes over with a satchel of crowns.%SPEECH_ON%My men told me you had arrived and that the material was still in good standing. Here is your motly payment, Crownling.%SPEECH_OFF% | You enter %recipient%'s home where the package is finally dropped off and whisked away by servants. Staring at you from a comfortable looking chair, %recipient% asks if your journey went well. You state that idle talk does not fill your pockets and then inquire about your pay. The man raises an eyebrow.%SPEECH_ON%Ah, have I offended the Crownling with my kind, civilized sensibilities? How dare I. Well then, your pay is in the corner and it is in full as agreed upon.%SPEECH_OFF% | %recipient% is pontificating about the nature of birds to a mirror. When he sees you in the reflection, he turns around and speaks as though nothing unusual had been going on at all.%SPEECH_ON%A Crownling. Of course the Vizier sends a Crownling. I like to imagine you did not dare profane the materials of the crate with your eyes, but I can't even trust such professionalism out of your sort. But you can expect it of me: your payment is in the corner, and in full.%SPEECH_OFF%}"
 		de = ""
 	}
 	{
-		en = "objective"
-		de = ""
-	}
-	{
-		en = "recipient"
-		de = ""
-	}
-	{
-		en = "mercband"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
-	}
-	{
-		en = "days"
-		de = ""
-	}
-	{
-		// days <= 1 ? "a day" : days + " days"
 		en = "a day"
-		de = ""
+		de = "einen Tag"
 	}
 	{
 		// days <= 1 ? "a day" : days + " days"
 		mode = "pattern"
-		en = "<days> days"
-		de = ""
+		en = "<n:int> days"
+		de = "<n> Tage"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

@@ -7,10 +7,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Equip up to three of your men with arena collars"
 		de = ""
 	}
@@ -33,32 +29,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Task"
-		de = ""
-	}
-	{
 		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Success"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Failure2"
-		de = ""
+		de = "Übersicht"
 	}
 	{
 		en = "At the Arena"
-		de = ""
+		de = "In der Arena"
 	}
 	{
 		en = "{We shall turn the sand red with blood! | I want to hear the crowd chant our names! | We'll slaughter them like lambs!}"
@@ -238,11 +214,7 @@ local pairs = [
 	}
 	{
 		en = "I'll have to think it over."
-		de = ""
-	}
-	{
-		en = "Start"
-		de = ""
+		de = "Ich muss mir das noch überlegen."
 	}
 	{
 		en = "[img]gfx/ui/events/event_155.png[/img]{As you wait your turn, the crowd's bloodlust crawls through the dark, sheets of dust falling from above, the stomps of feet thunderous. They murmur in anticipation, and roar at killings. The quiet between battles is mere moments, and this silence is snatched away as the rusted gate lurches upward, chains rankling, the crowd abuzz once more. You step out into the light and so thunderous is the noise against your heart it could surely yet spur a dead man forth... | The arena's crowd is shoulder to shoulder, most blathering drunk. They scream and shout, their languages a mix of local and foreign, though the appeal to their bloodlust needs little articulation beyond their maddened faces and pumping fists. Now, the %companyname%'s men will satiate these mad fools... | Cleaners hurry about the arena. They drag away the bodies, collect what's worth collecting, and occasionally throw a trophy into the crowds, eliciting a moblike rendition of the arena's battles in the stands themselves. The %companyname% is now a part of this affair. | The arena awaits, the crowd alight, and the %companyname%'s turn to gain glory is at hand! | The crowd booms as the %companyname%'s men stride into its bloody pit. Despite the mindless bloodlust of the peoples, you can't help but feel a beat of pride in your chest, knowing that it is your company ready to put on a show. | The gate rises. Nothing is heard save the rattle of chains, the creak of pulleys, the grunts of slaves at work. When the men of the %companyname% step out of the arena's bowels they can hear the crunch of sand underfoot until they come to stand in the center of the pit. A strange voice screams from the tops of the stadium, some lost language beyond your knowing, but the words echo just once before the crowd erupts with cheers and roaring. Now is the time your men shall prove themselves before the watchful eye of the commoner. | The %companyname%'s business is rarely done before the eyes of those who would prefer themselves distantly separated from such violence. But in the arena, the commoner greedily awaits death and suffering, and it growls with bloodlust as your men enter the pits, and roars as the sellswords draw their weapons and ready for battle. | The arena is shaped like the pit of some sore, its ceiling torn away by the gods, revealing the vanity, bloodlust, and savagery of man. And it is man there, yelling and screaming, and if the blood sprays hit them, they wash their faces in the gore and grin at one another as though it were a joke. They fight one another for trophies and relish in the pain of others. And it is before these peoples that the %companyname% will fight, and for them they shall entertain and entertain well. | The arena's crowd is a mash of classes, rich and poor, for only the Viziers separate themselves out into stations above all. Briefly unified, the peoples of %townname% have graciously come together to watch men and monsters murder one another. With pleasure, the %companyname% seeks to do its part. | Boys sitting on the shoulders of fathers, young girls throwing flowers to the gladiators, women fanning themselves, men wondering if they could do it. These are the peoples of the arena - and the rest are all drunk out of their gourd and screaming nonsense. You hope the %companyname% can contribute to at least an hour or two to entertaining this mad lot. | The crowd roars as the %companyname%'s men step into the pit. One would be dumb to confuse excitement for desire, for as soon as the applause ends there is a smattering of empty beer mugs and rotten tomatoes and the general giggling delight of those watching the matter. You wonder if the %companyname%'s men are really best spent here, but then think hard on the gold and glory to be won, and that at the end of the day these mongrels in the stands will go home to their shit lives, and you'll go home to your shit life as well, but at least your pockets will be a bit deeper.}"
@@ -254,11 +226,11 @@ local pairs = [
 	}
 	{
 		en = "Arena"
-		de = ""
+		de = "Arena"
 	}
 	{
 		en = "We're not doing this. I don't want to die!"
-		de = ""
+		de = "Das machen wir nicht. Ich will nicht sterben!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_147.png[/img]{The arena master talks as if he doesn't even remember your face, then again he probably doesn't.%SPEECH_ON%Here's your pay, please come again.%SPEECH_OFF%The arena will be closed for the day, but you could return as early as tomorrow. | Without even raising his head from a rag of papyrus, the arena master throws you a purse of coin.%SPEECH_ON%I heard the crowds, and so here are your crowns. May you come visit the pits again.%SPEECH_OFF%The arena will be closed for the day, but you could return as early as tomorrow. | The arena master is waiting for you.%SPEECH_ON%That was a mighty fine show, Crownling. Would not mind it in the slightest if you come back again.%SPEECH_OFF%The arena will be closed for the day, but you could return as early as tomorrow.}"
@@ -269,24 +241,26 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Gladiators"
-		de = ""
-	}
-	{
 		en = "Gladiator"
-		de = ""
+		de = "Gladiator"
 	}
 	{
 		// text = bro.getName() + " is now " + this.Const.Strings.getArticle(skill.getName()) + skill.getName()
 		mode = "pattern"
-		en = "<bro.getName()> is now <this.Const.Strings.getArticle(skill.getName()) + skill.getName()>"
-		de = ""
+		en = "<name:str> is now a <trait:str>"
+		de = "<name> ist jetzt <trait>"
+	}
+	{
+		skip_unmatched = true // second article
+		mode = "pattern"
+		en = "<name:str> is now an <trait:str>"
+		de = "<name> ist jetzt <trait>"
 	}
 	{
 		// text = "You gain a " + a.getName()
 		mode = "pattern"
-		en = "You gain a <a.getName()>"
-		de = ""
+		en = "You gain a <item:str>"
+		de = "Du erhältst: <item>"
 	}
 	{
 		en = "[img]gfx/ui/events/event_147.png[/img]{The %companyname%'s men have been defeated, either dead or, perhaps worse, badly mangled. At least the crowds are happy. In the pits, any showing, even that which ends in demise, is a good showing.}"
@@ -294,7 +268,7 @@ local pairs = [
 	}
 	{
 		en = "Disaster!"
-		de = ""
+		de = "Eine Katastrophe!"
 	}
 	{
 		en = "{[img]gfx/ui/events/event_155.png[/img]The time for your arena match has come and passed, but you didn't show up there. Perhaps something more important came up, or perhaps you've just been hiding like cowards. Either way, your reputation will suffer because of this."
@@ -302,11 +276,7 @@ local pairs = [
 	}
 	{
 		en = "But..."
-		de = ""
-	}
-	{
-		en = "Collars"
-		de = ""
+		de = "Aber ..."
 	}
 	{
 		en = "{[img]gfx/ui/events/event_155.png[/img]The time for your arena match has come, but none of your men bear the arena collars, and so they aren't let in.\n\nYou should decide on who is to fight by equipping them with the arena collars that you've been given, and the match will start once you enter the arena again."
@@ -314,7 +284,7 @@ local pairs = [
 	}
 	{
 		en = "Oh, right!"
-		de = ""
+		de = "Ach ja, richtig!"
 	}
 	{
 		en = "{[img]gfx/ui/events/event_85.png[/img]The fight over, you find a few women sauntering upon you and the gladiators. They are practically swooning, faces blushed, and the men take special care of them. A little tired yourself, you have one of the fans help you count inventory. | [img]gfx/ui/events/event_147.png[/img]The battle's over, but a shadow suddenly crosses the ground. In a flash, you unsheathe and slash the sky. Flower petals shower your glistening body and you catch the rest of the bouquet in your teeth. A woman stands there fanning herself.%SPEECH_ON%I wondered why you didn't fight.%SPEECH_OFF%She says. You sheathe your blade and tie the bouquet to your belt. You tell her that if you fought, it wouldn't be a 'fight' at all. The fan goes weak at the knees and finds comfort on the ground. Before leaving, you tell her to drink plenty of water and make sure she stretches in the mornings. | [img]gfx/ui/events/event_97.png[/img]%SPEECH_START%Can I learn to fight like you men?%SPEECH_OFF%The voices catches you off guard and before you know it you have your blade an inch from a little boy's face. His eyes are shut, and he slowly opens one. You sheathe the sword and laugh.%SPEECH_ON%No. What I am cannot be learned.%SPEECH_OFF%You use a bit of ash and blood from the field to sign the kid's shirt and then make your leave. | [img]gfx/ui/events/event_97.png[/img]%SPEECH_START%Are you... are you gladiators?%SPEECH_OFF%You look to see a boy standing there with awe on his face. He almost cries he's so giddy.%SPEECH_ON%You're amazing!%SPEECH_OFF%Tussling the boy's hair, you tell him thanks, and make your leave. | [img]gfx/ui/events/event_97.png[/img]%SPEECH_START%H-how did you get so good?%SPEECH_OFF%You turn to see a boy nervously staring at you. Smiling, you give him the truth.%SPEECH_ON%When I was your age, I was killing men my age.%SPEECH_OFF%Grinning back, he asks if he works on it, can he be like you. Nodding, you answer.%SPEECH_ON%You can't know until you try, kid. Now go on home.%SPEECH_OFF%The boy brandishes a butter knife and fiendishly turns and sprints away. He's a good lad.}"
@@ -322,18 +292,6 @@ local pairs = [
 	}
 	{
 		en = "{Damn, we're good. | We're the best.}"
-		de = ""
-	}
-	{
-		en = "number"
-		de = ""
-	}
-	{
-		en = "amount"
-		de = ""
-	}
-	{
-		en = "champion1"
 		de = ""
 	}
 ]

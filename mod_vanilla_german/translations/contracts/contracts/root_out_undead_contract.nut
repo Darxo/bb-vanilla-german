@@ -7,10 +7,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Destroy %objective1%"
 		de = ""
 	}
@@ -20,61 +16,25 @@ local pairs = [
 	}
 	{
 		en = "Return to %townname%"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
+		de = "Kehre nach %townname% zurück"
 	}
 	{
 		en = "Kill the fleeing necromancers"
 		de = ""
 	}
 	{
-		en = "Aftermath1"
-		de = ""
-	}
-	{
-		en = "Aftermath2"
-		de = ""
-	}
-	{
 		en = "Necromancers"
-		de = ""
-	}
-	{
-		en = "Bandits"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
+		de = "Nekromanten"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{You find %employer% rolling up a map and tilting the end of it into a candle. The flames rise quickly and blackened paper drips in the wake of the fire. He waves you in.%SPEECH_ON%Bad maps are like poison to an army. A good map, however, is gold.%SPEECH_OFF%With the fire starting to lick his fingers, the man drops the paper and stomps it. He takes a seat and brings out another scroll, unfurling it across the entirety of the desk. It is, simply, the most beautiful map you've ever seen. %employer% uses two sticks to pinpoint two distinct spots.%SPEECH_ON%'%objective1%' and '%objective2%', two colorful names. This is where my spies say the undead are coming from. Well, the most of those monsters, anyway. Go to both, sellsword, and help put an end to these horrors.%SPEECH_OFF% | You step into %employer%'s room. His generals are red-faced, the crimson bookend of an argument gone south. The nobleman waves you in.%SPEECH_ON%Ah, a man I'd actually like to farkin' speak to. Men, make a path.%SPEECH_OFF%Being scornfully eyed, you step through the sea of haughty commanders. %employer% slaps a map into your chest. There are two locations highlighted with circles and crudely drawn skulls and crossbones.%SPEECH_ON%Go to both, sellsword. '%objective1%' and '%objective2%'. My scribes believe that these are critical to the waves of undead. My commanders disagree, but why not have a look? Now if you see any of those scary shits, kill them, destroy whatever goddam holes they're crawling out of, and return to me with the brilliant news of your heroics. Sound like a deal?%SPEECH_OFF% | %employer% is tending to his garden. The vegetables have gone grey. His fingers scrape ash off the vines.%SPEECH_ON%I'm saddened, sellsword, by the state of things, but at the very least my farkin' food isn't coming back alive to bite my arse.%SPEECH_OFF%You laugh and respond.%SPEECH_ON%Give it time. We've no measure of how vengeful a vegetable may be.%SPEECH_OFF%The nobleman nods earnestly, as though you were a philosopher and not a jokester. He throws you a map.%SPEECH_ON%You'll find two spots marked, '%objective1%' and '%objective2%'. Supposedly, both are warrens for the undead. Go there, kill them all, and destroy their homes. Or graves. Pits. Whatever.%SPEECH_OFF% | A sad looking peasant, which is to say an ordinary peasant, leaves %employer%'s room as you enter. He waves you to his desk.%SPEECH_ON%Glad you are here, sellsword, because I have quite the task for you. My scouts report of two spots of keen interest to me and the people of these lands. They're called '%objective1%' and '%objective2%' and, supposedly, the undead are pouring out of both. So, what say you go there and find out? And by find out I mean kill them all if it's true and come back to me with the good news.%SPEECH_OFF% | You find %employer% staring at a dead cat on his desk. The feline critter has a dagger sticking out of its chest and you realize the nobleman is holding another blade in hand. A guard stands by the wayside, sword already out, and a scribe near to him with a quill pen and scroll. You step across the room as everybody slowly relaxes. Blades are sheathed, pens are set to scribbling. The scribe hurries the cat away to the gods know what purposes. %employer% takes a seat.%SPEECH_ON%Greetings, sellsword. We were having a bit of an experiment. We didn't believe cats really had nine lives, but in this new world of horrors they just might have two. As it turns out, no. They don't. One is all they got.%SPEECH_OFF%The nobleman pulls out a map and slaps it across his desk. He points to two marks.%SPEECH_ON%'%objective1%', here. '%objective2%' is here. Go to both. If my scouts are right, you'll find the undead there. Lots of them. You are to destroy everything there and ensure this undead filth is nipped at the bud.%SPEECH_OFF% | %employer% is standing with a road-worn scout at his side. The pathfinder is eating his fill of food and drink, replenishing whatever he lost sprinting across the lands. %employer% presents you a crudely drawn map.%SPEECH_ON%'%objective1%' and '%objective2%'. We, well, my sir friendly bird here, believes that these are repositories for the undead, now doubt aptly named. From these spots spawn all manner of unholies. Go to them, destroy all that you see, and come back a hero.%SPEECH_OFF%You shrug.%SPEECH_ON%The %companyname% prefers crowns to accolades.%SPEECH_OFF% | %employer% welcomes you with a map.%SPEECH_ON%'%objective1%' and '%objective2%', recognize those places? No, of course not. But I want you to go to each, root out what evil lies in them, and come back. Short and simple jaunt into the repositories of the dead, right?%SPEECH_OFF%Right. What could possibly go wrong? | %employer% asks if you fear the undead. You shrug and respond.%SPEECH_ON%I fear dying with regret that I did not do all that I wanted to do. That's about all I fear. That and horses.%SPEECH_OFF%The nobleman laughs.%SPEECH_ON%Well, alright then. Here's a map. You'll see marked '%objective1%' and '%objective2%'. My scouts believe they are havens for the undead. Makes sense as that is where we put our dead in the first place. Go to both, destroy them, and head on back for your pay. Simple enough, yeah?%SPEECH_OFF% | %employer% greets you at his door with a map in hand.%SPEECH_ON%'%objective1%' and '%objective2%', marked clearly, see? Of course you do. Well my little birds say great evils are pouring out of both. If that's true, then I need a man of fearless, killing stature to go to both and destroy all that is there. I believe you are such a man. Are you?%SPEECH_OFF% | A well-armed, though sad-faced man is seen leaving %employer%'s room. When you enter, the nobleman waves you to his desk to look at a map.%SPEECH_ON%Yer not fearful of the dead, are you? How about the undead? No? Perfect. '%objective1%' is there, and '%objective2%' there. Go to both, destroy them, and show that recreant who just walked out that door what a real man can do.%SPEECH_OFF%You hold up a corrective finger.%SPEECH_ON%What a real man can do - for the right price.%SPEECH_OFF% | %employer% welcomes you into his room with an odd question.%SPEECH_ON%Ever been to a graveyard, sellsword?%SPEECH_OFF%Before you answer, the man pours himself a drink and takes a swig, holding the other hand out to keep you silent.%SPEECH_ON%They're curious things. Unnatural, really. What sort of creature takes its dead and goes out to some land, a good piece of land no less, and buries them there? How gaudy. How inconsequential. Is it any surprise, then, that the dead come back? Perhaps they're haunting us for breaking the natural order.%SPEECH_OFF%The man tosses you a scroll and upon it is a well-drawn map. Two spots are marked.%SPEECH_ON%'%objective1%' and '%objective2%'. I need you to go to both, destroy them, and come on back. Simple enough for a man of your profession, right?%SPEECH_OFF% | You find %employer% shaking his head as he works a quill pen across a map.%SPEECH_ON%'%objective1%' and '%objective2%', two little shiteholes not so far from here, need destroyin'. O'course, they're home to the dead and, thusly, the undead. They've given us no rest and now, well, can one of these corpses be put to rest? Who knows. But kill them all, got it?%SPEECH_OFF% | %employer% is found tending to dozens of caged birds. Some flaps around their jails, banging into the bars. The nobleman picks up a dead bird, frightful legs stiff in the air. He tosses you the body.%SPEECH_ON%I've got a task for you, sellsword. '%objective1%' and '%objective2%' not far from here need destroying. My scouts have reported, courtesy of these little birds, that these locations are home to the undead, perhaps a source, or a base of operations, if the corpses could ever organize such a thing.%SPEECH_OFF%The man starts throwing birdseed into the dens. A few birds stare at the feed and choose to not eat, not being compulsory in the theft of the greatest gift nature has to offer. Birds with clipped wings, however, chow down. %employer% turns to you, clapping the residue off his hands.%SPEECH_ON%So, do we have a deal?%SPEECH_OFF% | You find %employer% surrounded by his guards with all eyes on a corpse in the middle of the room. An awful smell greets you well before the nobleman does. A miasma wafts off the body, a hue of lazy grey as though it was a pile of ash in a breezeway.%SPEECH_ON%Sellsword! Good to have you here! Ignore this commotion, if you can. We had an issue with a guardsman committing suicide and, well, coming back. A complicated plan of assassination, perhaps? Hard to say in this world. Come, I have something for you.%SPEECH_OFF%He waves you forward, a scroll in an outreached hand. You take it and unfurl a map. The man explains what it is.%SPEECH_ON%'%objective1%' and '%objective2%', if you recognize them, are repositories from which we believe that the undead are coming out of. I need a man of your, eh, steely stature to go there and put an end to both spots. Hopefully it is something that interests you.%SPEECH_OFF% | %employer% welcomes you into his room, but a guard checks your throat with the blade of a polearm. You keep calm as the nobleman quickly orders his man to stand down. The nobleman apologizes.%SPEECH_ON%Sorry for that unfortunate event, but the men are on edge. The other night one of them died in his sleep and, well, he came back. A ghoulish, growling beast that killed three men before anyone even knew what was happening.%SPEECH_OFF%You rub your chin, remarking you needed a good shave anyway. %employer% nods with a grin.%SPEECH_ON%Mmm, that's what I like you, sellsword. Always in good spirit. Look at this map I have. See these spots? '%objective1%' and '%objective2%' the peasantry calls them. We have reason to believe that both are incredible sources of power fueling the undead hordes. I need a man of your stature and resolve to go there and destroy them. Does this interest you, mercenary?%SPEECH_OFF% | You find %employer% leaning back in his chair. He throws you a map.%SPEECH_ON%Read it, study it. See '%objective1%' and '%objective2%'? My spies believe they are home to incredible powers that are fueling the undead. I think they're just home to a lot of dead bodies for the undead to reincarnate. Regardless, I need you to go to both, destroy them both, and then return to me. Does this interest you or not?%SPEECH_OFF%}"
@@ -85,16 +45,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{This isn't worth it. | We're needed elsewhere.}"
-		de = ""
+		de = "{Das ist die Sache nicht wert. | Wir werden anderswo gebraucht.}"
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_57.png[/img]{A familiar stench begins to waft over the company. %randombrother% remarks that they must be getting close to the repository. You remark that he is a goddam genius and should be making inventions and discoveries for the betterment of mankind. You can practically hear his silence over the laughter of the company. | As you near your objective, it becomes increasingly obvious that %employer%'s assessments of the area were correct. The stench is undeniable: whatever dead were in this area have returned to roam the lands. | You find a corpse tangled in a bush, its branch-strung hands repeatedly pedaling outward with a sort of deadly indifference. %randombrother% steps close, carefully keeping his distance, and puts a blade through its skull. He steps back, cleaning his weapon and remarks that the company must be getting close to what you came to destroy. | Judging by the overbearing smell of ripened bodies and the belching gasses they produce, it's of little doubt that this %objective% is near. | You find half a man crawling across the ground. It stares up at you, groaning mindlessly, indifferent to its newfound existence though yet yearning to end yours. With a boot, you push its head into the mud. Its growls become gurgles and you carefully put a dagger through its earhole. %randombrother% looks around.%SPEECH_ON%This %objective% shan't be too far off now.%SPEECH_OFF% | Your destination is barely in view yet, but its smells are hitting the nose with a ferocity you hope is not reflected by whatever dwells there. You should prepare the men for the upcoming battle. | %randombrother% points off the path to a bunch of corpses strewn there in what appears to be a series of most acrobatic deaths. You've no idea what happened, but the bodies have been long dead and yet there's no sign of flies or other animals having set upon them. You inform the men that your destination is close and that they should ready themselves for a coming fight. | The company stumbles upon a shambling corpse with shackled hands and legs. Imprisonment in life did not end upon reanimation and so you do what an executioner should have however long ago and remove the wiederganger's head. %randombrother% asks if your destination is close and you nod. It surely is, and with it will come a battle which the %companyname% would best prepare for. | Your destination mustn't be far off if the horrid smell wafting over the company is anything to go by. Whether it is the walking dead or a man with most pernicious bowel movements, the %companyname% should prepare for a fight. | The walking dead greet you one by one, a series of easily dispatched breadcrumbs leading the %companyname% straight to its target. You should prepare for a fight because soon you'll have the whole loaf on your plate. | An old man greets the company and states that %objective% is not far off. You ask what the hell he's still doing around then. He shrugs.%SPEECH_ON%Being old, what else?%SPEECH_OFF% | %randombrother% sniffs the air.%SPEECH_ON%I know %randombrother2%'s farting arse and that ain't him.%SPEECH_OFF%The insulted mercenary shrugs.%SPEECH_ON%Not for a lack of tryin', but yeah, I think yer right. We gotta be getting close to this %objective%.%SPEECH_OFF%You nod and tell the men to prepare for a coming battle. | You find an earthworn corpse with abyssal eye sockets flailing around a big rock. It shuffles about scraping the stone with an earnest effort to kill it. %randombrother% decapitates the wiederganger with a swipe of his blade, like a man slicing through a totem of butter. He nods toward the distance.%SPEECH_ON%%objective% is close.%SPEECH_OFF%If so, the %companyname% should prepare for battle.}"
@@ -106,7 +62,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_46.png[/img]{The evil in the place has been extinguished. You take a breath that feels like the first in years, as though the air itself had warmed to your victory. Only the so-called %objective2% remains now. | As the last of the undead are put to rest, you get a sense that the air is clearing up, like a fog of smoky air giving way to crisp, springtime aromas. The quick change in scents no doubt means you've cleaned whatever evil dwelled there. Now to cleanse %objective2% and be done with this contract. | The evil of the place has been put to rest. Your next target awaits. | With the horrid place cleansed of evil, only %objective2% remains on the contract. | As the last wiederganger is put to rest, you feel a sudden change in the air. Cleanliness punches your lungs with unexpected clarity as you stand in a world of muck and mire. %randombrother% wipes his brow.%SPEECH_ON%Must be the end of it. On our way to %objective2% then?%SPEECH_OFF% | You entered a domain of evil, but with the last wiederganger slain you see the light of the world brighten and the smell of the earth beneath your feet returns to the natural order. With this place laid to rest, it's time to go on to %objective2%. | The victory was hard fought. Wiedergangers and the oddities of more ancient undead litter the field. You hope %objective2% will be easier to sort out, but you doubt it. | You step over the corpse of an ancient deadman. It's so different from yourself that it may as well be alien to all life you know of. The skull is ill-shaped, like a shrunken precursor to your own, and the armor and weapons appear out of this world.\n\n You prepare the men for the journey to %objective2%. | The earth is strewn with the ruinous corpses of the undead. You step over their bodies to find the ground beneath you returning to health, as if the soil was turning over from hiding, and the air itself is easier to breathe. Perhaps the evil truly has left the place? Regardless, it is time to go on to %objective2% and give it the friendly %companyname% treatment. | With the last of the undead slain, you look about the field. The dead are not of one source, judging by their variety of clothes and armors, but they are not of one timeline either. Some wear the armors of ancients and carry with them disturbing uniformity in their effort to kill.\n\n %randombrother% comes by, stating that the company is ready to move onto this %objective2% whenever you are.}"
@@ -134,7 +90,7 @@ local pairs = [
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_36.png[/img]{The necromancers' trail has died. If only there was some force in this world to revive it. | You failed to catch up to the necromancers. You've no idea where they've gone, but there's little doubt they're taking they've taken their evil with them. | How? How did you let the necromancers get away? Now they're free to run amok, spreading their evils wherever they go.}"
@@ -174,7 +130,7 @@ local pairs = [
 	}
 	{
 		en = "Victory!"
-		de = ""
+		de = "Sieg!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]{You find the leader of the brigand' dead amongst the bodies. He's got a look of regret on his face, moreso than which is usual for someone who'd recently decided their own fate to a sour end. Ah well, how sad. You gather the men to ready for the march to %objective2%. | The brigands' leader is dead on the ground. Half his face is missing, soon found in the maw of a nearby wiederganger. What a shame. Well, time to get on to %objective2%. | With the undead taken care of, as well as the idiotic brigands who thought they could stand up to the %companyname%, only %objective2% remains now. | The brigands chose poorly, fighting both the undead as well as the %companyname%. Shockingly, things did not go well for them. You order the men to collect all the loot and prepare for the march to %objective2%. | As the last of the undead are put to rest, you get a sense that the air is clearing up, like a fog of smoky air giving way to crisp, springtime aromas. The quick change in scents no doubt means you've cleaned whatever evil dwelled there. Unfortunately, the group of dead brigands who decided to face you is gonna musk it up a bit. Oh well. Now to cleanse %objective2% and be done with this contract. | The evil of the place has been put to rest. The brigands, too, those poor idiots. %objective2% awaits. | As the last wiederganger is put to rest, and the last idiot thief beside it, you feel renewed. Part of it is showing those brigands what a horrible leader they had to get them all killed like that. The other part is no doubt the good feeling a vacating evil has left behind. Time to get going to %objective2%. | The victory was hard fought. Well, the undead put up a good fight. The brigands died like the idiots they were. You hope %objective2% will be easier to sort out, but unless it's actually filled with moronic thieves instead of evilness, you doubt it. | You find the leader of the brigands strewn over a wiederganger's corpse. %randombrother% walks up and laughs.%SPEECH_ON%Looks like they were meant to be.%SPEECH_OFF%Laughing, you tell him to get the men ready for a march to %objective2%.}"
@@ -186,7 +142,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes you into his room with the aplomb of raised goblets and cheering wenches. He's a lively sight for a world filled with the walking dead. You're handed %reward_completion% crowns by the very drunken nobleman and shuttled out by one of his guards. | You step into %employer%'s room to find the man and a woman standing over a table. A very pale child is on it and he is not moving. The mother grieves in silence, her face doing all the wailing it needs to. You break the somber mood by reporting to the nobleman that your task is complete. He nods.%SPEECH_ON%I know. There were rumors that, once you returned, it may be possible for the extinguished evil to breathe new life into the lands. The soils are richer than ever, but the dead still remain dead. Your pay is in the corner, sellsword.%SPEECH_OFF%You go and retrieve your %reward_completion% crowns. %employer% is still consoling the woman as you depart. | A guard takes you to one of %employer%'s hideaways, some square place that's more close than room. The nobleman is nose deep in a scroll, but jolts upright when he sees you.%SPEECH_ON%Sellsword! I was expecting you! Come in, come in.%SPEECH_OFF%He puts aside the writings and picks a satchel up off the floor.%SPEECH_ON%%reward_completion% crowns as agreed upon. There's been word of the evil having left these lands altogether. I'm not so sure, but there's little doubt that your victory ensured at least an edge in this war. Good job, mercenary.%SPEECH_OFF% | %employer% waves you into his room with one and with the other holds out a bag of crowns.%SPEECH_ON%You need not report to me, sellsword, for my birds have already told me everything. Your payment, as agreed upon.%SPEECH_OFF% | %employer% welcomes you warmly, though a hawk-faced scribe stoops angrily in the corner like you're a bigger scavenger come to chase him off a meal. You report what you've done, but the nobleman waves it off.%SPEECH_ON%Oh sellsword, I know all that happens in this land. You've earned %reward_completion% crowns well.%SPEECH_OFF%The scribe speaks, startling %employer%.%SPEECH_ON%Indeed the evils have been put to ruin and all that is good is permitted to grow! Now, mercenary, please depart. We have important things to discuss here.%SPEECH_OFF%Hmm, yeah, of course. You take your pay and go. | You find %employer% in the stables. The stalls are emptied and there are no stable boys around. Seeing you, he quickly shakes your hand.%SPEECH_ON%So glad to see you, sellsword. I've already gotten word of your success. You've cast the shackles of evil off this land and given it newfound life and vitality. For now, anyway. Walk toward that guard yonder and he will take you to the treasurer for the %reward_completion% crowns you are owed.%SPEECH_OFF% | You find %employer% standing over a freshly covered grave. A few sextons sit nearby sharing a goatskin water flask. The nobleman shrugs.%SPEECH_ON%The body's stayed in the earth. So not only have you destroyed sources of evil, sellsword, but it's quite possible you've outright driven some of it from these lands. By the gods I hope so. Your pay is with the treasurer. He'll have %reward_completion% crowns for you as promised.%SPEECH_OFF% | You find %employer% talking to an apothecary. The healer has a cart of sharp tools, some of them tilted into a basin of red water. Glancing at the nobleman, you see that he's just recently had an arm stitched up. He waves you in.%SPEECH_ON%Boar hunting gone awry, sellsword.%SPEECH_OFF%The healer cleans up and departs, telling the nobleman to stay settled for a week.%SPEECH_ON%Yeah yeah, well I got business to attend to. First of which is you, mercenary. Your pay is in the corner, %reward_completion% crowns as promised. Who knows if the evil of the undead has truly been driven from these lands, but you've done as asked.%SPEECH_OFF% | %employer% is talking to a woman when you enter. She makes the oddest statement you've heard in sometime.%SPEECH_ON%My little boy stayed in the ground! He didn't come back! I'm so happy! He stayed dead!%SPEECH_OFF%The nobleman holds her hands warmly and nods toward you.%SPEECH_ON%And there stands the man responsible for driving the evil from these lands. You've earned those %reward_completion% crowns, sellsword!%SPEECH_OFF% | You see %employer% playing with a scruffy puppy dog. It lopes around, paddling about the slick stone floor to chase a stick around. The nobleman throws the stick at your feet and the pup leaps at it, crashing into your boots.%SPEECH_ON%That dog wouldn't so much as budge the other day, but now he can't stop playing. Now, if I were a gambling man, I'd wager it may have something to do with you and those undead, sellsword. Good work. Your pay is %reward_completion% crowns, as promised, or you can take the puppy.%SPEECH_OFF%You say you'll take the puppy. The nobleman draws back with surprise.%SPEECH_ON%No, you'll take the crowns. The puppy stays with me.%SPEECH_OFF%Woof. | You step into %employer%'s room to find the man staring out his window. He remarks with sanguine sincerity.%SPEECH_ON%Alive. It's all so alive.%SPEECH_OFF%He turns, revealing a satchel in hand. He walks over and gives it to you.%SPEECH_ON%%reward_completion% should be in there. Good work with the undead, sellsword, and may your services here put us one step closer to ending this evil altogether.%SPEECH_OFF% | %employer% welcomes you with a flagon of wine. It carries a metallic taste, but you're sure to not comment on that. The nobleman carries a spry jaunt as he walks around to his desk.%SPEECH_ON%Good work, sellsword. Who knows what would have become of these lands if it weren't for men such as yourself. I pray to the old gods that, one day soon, we will be completely rid of all this evil!%SPEECH_OFF% | A guard meets you outside %employer%'s room. He glances at you, particularly eyeing the %companyname%'s badge on your shoulder.%SPEECH_ON%Here, sellsword. %employer% is most busy, but he told me to tell you thanks.%SPEECH_OFF%You're given %reward_completion% crowns. | A pale, smooth skinned treasurer greets you in the halls to %employer%'s room. He carries a satchel of crowns, quickly handing it to you.%SPEECH_ON%There's your payment in there, as agreed upon. My liege is currently most busy with his scribes to better solve this horrid undead problem.%SPEECH_OFF% | You find %employer% shaving, a tired and frowning woman holding up a mirror for him.%SPEECH_ON%Ho', sellsword. Ouch. Hey.%SPEECH_OFF%He taps a razor into a basin of water before hurrying to his desk.%SPEECH_ON%My little birds have already told me of your doings. Not only that, but everyone seems all the better for it! The children laugh again, the sun shines bright, the crops are supposedly growing strong! Everyone is happy!%SPEECH_OFF%The woman asks if she can put the mirror down. The nobleman snaps his fingers.%SPEECH_ON%Hush, you. Now here, sellsword. %reward_completion% crowns, just as we agreed.%SPEECH_OFF% | You find %employer% not in his room, but in some darkened chamber with scant candles to provide light. There's a man in this dripping, soggy room hanging from some chains. Judging by his face, he looks as if he'd rather be hanging from a rope. The nobleman stands with his arms behind his back while a black-hooded figure runs an indecisive finger along a tray of blades. You cough. %employer% spins around.%SPEECH_ON%Ah yes, sellsword! I'd been expecting you! Here, %reward_completion% crowns, as promised. Hopefully the undead stay away for good this time. But, whatever happens, you've done immense work in rooting the evil out of this world.%SPEECH_OFF%}"
@@ -194,7 +150,7 @@ local pairs = [
 	}
 	{
 		en = "Crowns well deserved."
-		de = ""
+		de = "Wohlverdiente Kronen."
 	}
 	{
 		en = "Destroyed strongholds of the undead scourge"
@@ -203,20 +159,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
-	}
-	{
-		en = "objective1"
-		de = ""
-	}
-	{
-		en = "objective2"
-		de = ""
-	}
-	{
-		en = "objective"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

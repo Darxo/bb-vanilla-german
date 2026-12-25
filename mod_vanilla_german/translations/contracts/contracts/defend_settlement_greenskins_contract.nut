@@ -4,93 +4,25 @@ local pairs = [
 	// FILE: contracts.zip/data_001/scripts/contracts/contracts/defend_settlement_greenskins_contract.nut
 	{
 		en = "Defend Settlement"
-		de = ""
-	}
-	{
-		en = "Offer"
-		de = ""
+		de = "Siedlung verteidigen"
 	}
 	{
 		en = "Defend %townname% and its outskirts from raiding parties"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Kidnapping1"
-		de = ""
-	}
-	{
-		en = "Kidnapping"
-		de = ""
-	}
-	{
-		en = "Militia1"
-		de = ""
+		de = "Verteidige %townname% und den Ortsrand gegen Plündertrupps"
 	}
 	{
 		en = "Rescue prisoners being hauled away"
-		de = ""
+		de = "Befreie die Gefangenen, die verschleppt werden"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Kidnapping2"
-		de = ""
-	}
-	{
-		en = "Kidnapping3"
-		de = ""
-	}
-	{
-		en = "Failure2"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Success4"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
-	}
-	{
-		en = "Success3"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_20.png[/img]{When you see %employer% he's got sweat pouring down his face and dabbing it with a nicely embroidered cloth that seems to achieve nothing in stemming the tide.%SPEECH_ON%Mercenary, it is oh so good  to see you! Please, please come in and listen to what I have to say.%SPEECH_OFF%You cautiously walk into the room and take a seat, glancing momentarily to make sure nobody was hiding behind the crook of the door or behind one of the bookshelves lining the walls. %employer% pushes a map across his table.%SPEECH_ON%See those green markings? Those are greenskin movements, tracked by my scouts. Sometimes they tell me by word, sometimes they don't tell me at all. Those scouts just... poof, disappear. It doesn't take a genius to know what really happened to them though, does it?%SPEECH_OFF%You ask what the man wants. He slams the map, his fist landing square on %townname%.%SPEECH_ON%Can you not see? They're coming this way and I need you to help defend us!%SPEECH_OFF% | %employer%'s nervously picking his nails when you find him. He's got them down to nubs by this point, just flecks of skin and blood shaving away at this point.%SPEECH_ON%Thank you for coming, sellsword. I'll be frank with you, the greenskins are coming.%SPEECH_OFF%Using a hand for height measurements, you ask what sort of greenskin, the ones yeigh big, or the ones about hmmm, big. %employer% shrugs.%SPEECH_ON%I've no idea. My scouts keep disappearing and the villagers that keep arriving aren't exactly the most accurate of witnesses to depend upon. All you need to know is that we need your help, because those greenskins are coming this way.%SPEECH_OFF% | %employer%'s drunk and nestled deep into his chair. He thumbs toward an opened book on his table.%SPEECH_ON%Have you heard of the Battle of Many Names? It went down about ten years ago when the orcs came streaming into man's land, and when man fielded his armies and said, No.%SPEECH_OFF%You nod, knowing the battle well, and the war it helped end. The man continues.%SPEECH_ON%Unfortunately, we have reason to believe that they're coming back. Greenskins, don't know what type, don't know how tall or what sort, but this way they do indeed come.%SPEECH_OFF%He throws back the rest of his drink, swallowing as though it were to be the last thing that'd go down his throat before an executioner removed his head.%SPEECH_ON%Will you stay here and protect us? For the right price, of course. I haven't forgotten your station yet.%SPEECH_OFF% | %employer%'s by his window when you enter.%SPEECH_ON%You hear that?%SPEECH_OFF%A throng of people are practically baying in the streets, a mix of apathetic moans and outright horrified crying.%SPEECH_ON%That's what you hear when the greenskins are coming.%SPEECH_OFF%The man shutters the windows and turns to you.%SPEECH_ON%I know it's a lot to ask, but we do have money so I'll go ahead and ask anyway. Will you help protect %townname%?%SPEECH_OFF% | %employer%'s fighting off a crowd when you find him.%SPEECH_ON%Everyone calm down! Just calm down!%SPEECH_OFF%Someone throws an onion, battering the man upside the head with a tearjerking rap of sour vegetable. Someone else quickly scurries to pick it up and take a bite. %employer% points you out in the crowd.%SPEECH_ON%Sellsword! I am so glad you came!%SPEECH_OFF%He fights through the crowd. He leans in close to your ear, yet still has to shout to be heard.%SPEECH_ON%We have money! We have what you need! Just help protect this town from the greenskins!%SPEECH_OFF% | %employer%'s employees are rummaging about his room, collecting scrolls and books alike before hurrying off to who knows where. The man himself is simply sitting in his chair, occasionally drinking from a goblet while perusing a map. He waves you in.%SPEECH_ON%Take a seat. Don't mind my workers.%SPEECH_OFF%You do as asked, but it's hard to ignore the frenzy around you. %employer% sits back, tenting his fingers atop his belly.%SPEECH_ON%I'm sure you've noticed things are rather unusual around here. That's because a large band of greenskins have been spotted and they're heading this way, murdering and destroying all that stands before them. Obviously, I'd like you to help defend %townname% before we all end up in some scribe's footnote, understand?%SPEECH_OFF% | You enter %employer%'s abode and can't help but notice there's mud all over the floor and a squelched fire in his pit. Some of his workers hurry about with scrolls stuffed in their arms. You can barely even see their heads over all the paper. You see %employer% standing in the midst of the chaos, simply directing his employees to do this or that. When you walk up to him he simply nods.%SPEECH_ON%Greenskins are coming. What kind? I don't know. What I do know is what will happen if I can't help defend this town which is why we're doing a little bit of prep work here, understand?%SPEECH_OFF%You nod in return, but then ask what else he wants.%SPEECH_ON%Help us fight these greenskins, of course. There's plenty of money in it for you, obviously.%SPEECH_OFF% | Peasants have come to %employer%'s abode. They're carrying armfuls of belongings, a litter of it trailing behind their every step, so urgent to flee they don't even bother picking up any of it. %employer% himself sees you through one of his window's and waves you to come in through a side door. When you sneak in, he simply plops down in his chair and pours you a drink.%SPEECH_ON%Greenskins are coming and I don't believe there are enough men on hand to defend %townname%. Obviously, I'm willing to call on and pay for your services to help keep %townname% safe from this green menace.%SPEECH_OFF% | A man is standing outside %employer%'s abode, two painted slabs of wood dressed over himself. On each board is written some prophetic doomsayer's tale. You ignore the man and enter the house. %employer% is standing there, laughing and shaking his head.%SPEECH_ON%That guy standing out there ain't wrong. My scouts have been reporting greenskins moving through the area for a while. I should have listened for how my scouts haven't said anything for a good week, presumably because those very same greenskins got their hands on them. Now I got the commonfolk coming to me with horror stories of what is going on out there, and how a large horde of those awful creatures are coming this way.%SPEECH_OFF%He turns to you, grinning, madness spinning in his grin.%SPEECH_ON%So what say you and I broker a deal and shut up that doomsayer's shrill crying? Will you help protect %townname%?%SPEECH_OFF%}"
@@ -101,15 +33,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{I'm afraid you're on your own. | I'm afraid this isn't worth it for the %companyname%. | I wish you luck, but we'll not be part of this.}"
-		de = ""
-	}
-	{
-		en = "Plea"
 		de = ""
 	}
 	{
@@ -118,15 +42,15 @@ local pairs = [
 	}
 	{
 		en = "{Damn, we can't leave these people to die. | Fine, fine, we won't leave %townname%. Let's talk payment, at least.}"
-		de = ""
+		de = "{Verdammt, wir können diese Leute nicht einfach sterben lassen. | Schon gut, schon gut, wir verlassen %townname% nicht. Aber lasst uns wenigstens über die Bezahlung reden.}"
 	}
 	{
 		en = "{I'm sure you'll pull through. Make way. | I won't risk the %companyname% to save some starved peasants.}"
-		de = ""
+		de = "{Ihr kommt da schon durch. Macht Platz. | Ich setze die %companyname% nicht aufs Spiel, um ein paar verhungerte Bauern zu retten.}"
 	}
 	{
 		en = "Near %townname%"
-		de = ""
+		de = "Bei %townname%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_49.png[/img]The greenskins are in sight! Prepare for battle and protect the town!"
@@ -134,7 +58,7 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_48.png[/img]The greenskins are in sight! Prepare for battle and protect the town!"
@@ -146,19 +70,19 @@ local pairs = [
 	}
 	{
 		en = "We head back to the townhall!"
-		de = ""
+		de = "Zurück zum Rathaus!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_30.png[/img]Smoke fills the air, smoke and the caustic smell of burning wood, burning livelihoods. %townname%'s folk put all their hopes into hiring the %companyname%, a fatal mistake."
-		de = ""
+		de = "[img]gfx/ui/events/event_30.png[/img]Rauch liegt in der Luft, Rauch und der beißende Geruch von brennendem Holz, von brennenden Existenzen. Die Bewohner von %townname% hatten all ihre Hoffnung auf die %companyname% gesetzt, und das war ein verhängnisvoller Fehler."
 	}
 	{
 		en = "That didn't go as planned..."
-		de = ""
+		de = "Das lief nicht wie geplant ..."
 	}
 	{
 		en = "At %townname%"
-		de = ""
+		de = "In %townname%"
 	}
 	{
 		en = "[img]gfx/ui/events/event_80.png[/img]{While preparing to defend %townname%, the local militia has come to your side. They submit to your orders, only asking that you send them where you think they are most needed. | It appears the local militia have joined the battle! A ragtag group of men, but they'll be useful nonetheless. Now the question is, where to send them? | %townname%'s militia has joined the fight! Although a shoddy band of poorly armed men, they are eager to defend home and hovel. They submit to your command, trusting that you will send them to where they are most needed. | You're not alone in this fight! %townname%'s militia have joined you. They're eager to fight and ask you where they are needed most.}"
@@ -166,49 +90,45 @@ local pairs = [
 	}
 	{
 		en = "Fall in line, you'll be under my command."
-		de = ""
-	}
-	{
-		en = "Militia2"
-		de = ""
+		de = "Reiht euch ein, ihr steht unter meinem Befehl."
 	}
 	{
 		en = "Go and defend the townhall of %townname%."
-		de = ""
+		de = "Geht und verteidigt das Rathaus von %townname%."
 	}
 	{
 		// local party = this.World.FactionManager.getFaction(this.Contract.getFaction()).spawnEntity(home.getTile(), home.getName() + " Militia", false, this.Const.World.Spawn.Militia, home.getResources() * 0.7, this.Contract.getMinibossModifier());
 		mode = "pattern"
-		en = "<home.getName()> Militia"
-		de = ""
+		en = "<town:str> Militia"
+		de = "Miliz von <town>"
 	}
 	{
 		en = "Brave men defending their homes with their lives. Farmers, craftsmen, artisans - but not one real soldier."
-		de = ""
+		de = "Tapfere Männer, die ihr Heim mit dem Leben verteidigen. Bauern, Handwerker, Krämer - aber kein einziger echter Soldat."
 	}
 	{
 		en = "Go and defend the outskirts of %townname%."
-		de = ""
+		de = "Geht und verteidigt den Ortsrand von %townname%."
 	}
 	{
 		en = "Go hide somewhere and stay out of our way."
-		de = ""
+		de = "Versteckt euch irgendwo und kommt uns nicht in die Quere."
 	}
 	{
 		en = "[img]gfx/ui/events/event_80.png[/img]Now that you've decided to take some of the locals under your command, they ask how they should arm themselves for the battle to come."
-		de = ""
+		de = "[img]gfx/ui/events/event_80.png[/img]Du hast beschlossen, einige der Einheimischen unter deinen Befehl zu nehmen. Nun fragen sie, wie sie sich für den kommenden Kampf bewaffnen sollen."
 	}
 	{
 		en = "Take bows, you'll be shooting from the back."
-		de = ""
+		de = "Nehmt Bögen, ihr schießt von hinten."
 	}
 	{
 		en = "Take sword and shield, you'll be fighting in the front."
-		de = ""
+		de = "Nehmt Schwert und Schild, ihr kämpft ganz vorne."
 	}
 	{
 		en = "Arm yourselves however you want."
-		de = ""
+		de = "Bewaffnet euch, wie ihr wollt."
 	}
 	{
 		en = "[img]gfx/ui/events/event_80.png[/img]{The fighting over, one of the militiamen that helped in the defense comes to you personally, bending low and offering his sword.%SPEECH_ON%Sir, my time with the town of %townname% is at an end. But the prowess of the %companyname% is truly an amazing sight. If you would permit it, sir, I would love to fight alongside you and your men.%SPEECH_OFF% | With the battle over, one of the militiamen from %townname% states that he will gladly come and fight for the %companyname%. Partly because he was most impressed with the mercenary band's fighting, and partly because being conscripted into the town's defense is neither financially or physically healthy.}"
@@ -216,11 +136,11 @@ local pairs = [
 	}
 	{
 		en = "Welcome to the %companyname%!"
-		de = ""
+		de = "Willkommen in den Reihen der %companyname%!"
 	}
 	{
 		en = "This is no place for you."
-		de = ""
+		de = "Das ist kein Ort für dich."
 	}
 	{
 		en = "[img]gfx/ui/events/event_30.png[/img]{While keeping watch for the greenskins, a peasant comes up telling you that a group of the beasts attacked nearby and they seem to have made off with a good lot of hostages. You shake your head in disbelief. How were the brutes able to sneak in and do this? The layman shakes his head, too.%SPEECH_ON%I thought y'all were supposed to help us. Why didn't you do anything?%SPEECH_OFF%You ask if the greenskins have gotten far. The peasant shrugs, but he thinks they're still close enough to catch. Looks like you still have a shot to get those poor people back before the gods know what happens to them. | A man wearing rags and carrying a broken pitchfork sprints up to your company. He drops and wails at your feet.%SPEECH_ON%The greenskinns attacked! Ohh, they were just like my grandfather said they was! And where were you? They killed people... burned some... and... I think they ate a few... oh by the gods. But that's not the worst of it! The greenskins took some poor folks prisoner! Please, go and save them!%SPEECH_OFF%You eye %randombrother% and nod.%SPEECH_ON%Get the men ready. We need to chase these foul beasts down before they escape entirely.%SPEECH_OFF% | You have your eyes peeled to the horizons, looking for any sight or sound of the foul greenskins. Suddenly, %randombrother% comes to you with a woman by his side. He pushes her forward and nods. Clutching her chest, she sobs and tells a story about how the greenskins already attacked, tearing through a nearby hamlet. She explains that they didn't just kill people, though, but instead grabbed a few as prisoners. The mercenary nods.%SPEECH_ON%Looks like they snuck past us, sir.%SPEECH_OFF%You've only one choice now - go and get those people back! | Stationing yourself close to %townname%, you await the greenskins' assault. You thought this would be easy, but the sudden arrival of a crazed layman says otherwise. The peasant explains that the foul marauders have already ambushed a small village in the hinterland. They slaughtered everyone they could, then, with their bloodlust satiated, made off with a few men, women, and children. The peasant, either drunk or in shock, slurs his pleas.%SPEECH_ON%Get... get them back, would ya?%SPEECH_OFF% | A few angry peasants take the roads, storming toward you in a swirl of mobly anger.%SPEECH_ON%I thought we were paying you to protect us! Where were you?%SPEECH_ON%They are covered in blood. Some are half-clothed. One man cradles an arm against his chest. The limb is missing a hand. You ask the group what it is they are talking about. A woman steps forward with children huddled around her feet. She covers their ears.%SPEECH_ON%What is it we're talking about? You damned sellswords! The greenskins came, who else? You were s'posed to protect us, but must've been too busy wanking one another off and shatting the bed to realize they'd already slipped through! We escaped, but those who couldn't got taken prisoner! Do you know what happens to those taken by the greenskins? Because, well, I mean I don't, but I suspect it ain't songs and pie!\n\n You tell the woman to shut it before her mouth starts plucking chickens her body can't eat.%SPEECH_ON%We'll get them back.%SPEECH_OFF%}"
@@ -228,11 +148,11 @@ local pairs = [
 	}
 	{
 		en = "Let's get them!"
-		de = ""
+		de = "Schnappen wir sie uns!"
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]{Sheathing your sword, you order %randombrother% to go free the prisoners. A litany of bewildered peasants are freed from leather leashes, chains, and dog cages. They thank you for your timely arrival. One scratches the wounds on his wrists where the chains used to be.%SPEECH_ON%Appreciate it, sellsord.%SPEECH_OFF%He nods to a spit where a shriveled black corpse is hanging over a spent fire.%SPEECH_ON%Shame you didn't arrive in time to rescue her. She was a real looker. Now, well, look at 'er.%SPEECH_OFF%The man smiles wryly before bursting into tears. | The damned greenskins are slaughtered. You set your men out to go rescue every peasant they can find. Each one comes together, hugging and crying, mad with happiness that they have survived this horrifying ordeal. | After killing the last greenskin, you tell the company to go around freeing the hostages. Each one comes to you in turn, some kissing your hand, others your feet. You only tell them to get back to the townhall of %townname%, as you will be heading there, too. | Having slain the last greenskin, you order the men to free the hostages. They clamber out, completely in shock as they stumble about the ruins of the battle. A few dig through the greenskins' encampment. You watch as a {man | woman} picks up a pile of smoking, charred bones. They simply stare at the remains, put them down, then get up and walk further into the wilds.}"
@@ -240,7 +160,7 @@ local pairs = [
 	}
 	{
 		en = "Looks like this is over."
-		de = ""
+		de = "Sieht aus, als wäre es vorbei."
 	}
 	{
 		en = "[img]gfx/ui/events/event_53.png[/img]{Unfortunately, the greenskins got away with the hostages. May the gods be with those sorry souls. | You couldn't do it - you couldn't save those poor peasants. Now only the gods know what will happen to them. Actually, you do too, but you'll play dumb just so you can sleep at night. | Sadly, the foul beasts got away with their human cargo in tow. Those poor folks will have to fend for themselves now. The stories you hear, however, tell you they will not fare well at all. | The greenskins got away, their prisoners alongside with them. You've no idea what will happen to those people now, but you know it isn't good. Slavery. Torture. Death. You're not sure which is the worst. | The greenskins and their unfortunate hostages got away. You wish those people the best, but as the wind curls around, blowing an empty and stiff song, you know damn well that no wish or prayer is going to save those sorry souls. | Well, the greenskins got away. The trail of gnawed human bones and piles of peeled flesh speak volumes about your failure. | You pick up a scrap of clothing to find it had been resting atop a pile of bones.%SPEECH_ON%Well, shit.%SPEECH_OFF%There's a trail of 'food' scraps leading away from the site. The greenskins got away and the poor prisoners have disappeared along with them. | %randombrother% calls you over. When you stand next to him he points at a pile of shite on the ground. You shrug.%SPEECH_ON%Yeah. It smells. What else?%SPEECH_OFF%He kicks a piece of white, lifting what appears to be a bone from the goop.%SPEECH_ON%That's a human bone. Them prisoners been ate, sir.%SPEECH_OFF%You look about the grass and see even more remains. Footprints lead away from the site, the greenskins clearly having escaped your chase. You sigh and tell the men to get ready to leave.}"
@@ -252,7 +172,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes your return with a chest of %reward% crowns.%SPEECH_ON%You've earned this one, sellsword, I'll say that much. Not a single part of this town, well nothing important anyway, was touched.%SPEECH_OFF%He pauses as you stare at the chest. It was hard fought and hard earned. You just expected more of it. Sometimes the simplicity of being a mercenary really bugs you. | You find %employer% feeding some of his dogs. He pets one over and over as it chows down.%SPEECH_ON%I really thought I'd have to give this up.%SPEECH_OFF%He gives the mutt one final pat before turning his eyes to you.%SPEECH_ON%Thank you, sellsword. You did more than just protect this town, you protected a way of life. Without you, we either would have all died or, worse, lived to see the horridness that tomorrow surely would have brought.%SPEECH_OFF%You nod and step forward to give one of the dogs a pat, but it leers up at you and growls. %employer% laughs.%SPEECH_ON%Please forgive his ignorance.%SPEECH_OFF% | %employer%'s got a gang of men and women surrounding him. When you enter the room they turn to you in almost creepy unison. They stare for a moment before breaking into celebrations and rushing to you, hugs and tears and all. Fighting them off, you find %employer% standing there with a satchel in hand.%SPEECH_ON%This is for saving %townname%, sellsword. If I'm being honest, it ain't as heavy as it should be, but it's all we got.%SPEECH_OFF% | %employer%'s looking out his window when you return to him. Outside, militiamen are running about and the towns people are hugging one another.%SPEECH_ON%Not a greenskin entered the town commons.%SPEECH_OFF%He smiles as he hands over a satchel of goods.%SPEECH_ON%You went above and beyond this day, sellsword.%SPEECH_OFF% | Finding %employer% wasn't easy: the entire town is in an uproar of celebrations. They're plucking chickens so fast the birds sometimes manage to escape, running half-cocked and half-feathered down the roads while children give chase. %employer% manages to sneak up on you in the midst of the festivities.%SPEECH_ON%There is plenty of mourning to do, but we shall save that for tomorrow. For today, we celebrate life, and your deeds, sellsword.%SPEECH_OFF%The man hands over a satchel of goods and it weighs down in your grip. | You find %employer% rearranging a bookshelf. He seems to be restocking his wares, carefully counting and numbering his goods like a shopkeep. He jumps when the door slams shut behind you.%SPEECH_ON%Ah, sellsword! You spooked me there.%SPEECH_OFF%He grabs a chest off one of the book shelves and hands it over to you.%SPEECH_ON%I'd plan to take all these books, all these scrolls, and run for it. Now, though, I shan't need to and that's all thanks to you.%SPEECH_OFF%His smiles sour for just a moment.%SPEECH_ON%Not everyone was so lucky as to see this day, and your victory. Tonight I must see to it that the fallen get a proper burial.%SPEECH_OFF%}"
@@ -260,7 +180,7 @@ local pairs = [
 	}
 	{
 		en = "{The %companyname% will make good use of this. | Payment for a hard day's work.}"
-		de = ""
+		de = "{Für die %companyname% ist das gut zu gebrauchen. | Der Lohn für harte Arbeit.}"
 	}
 	{
 		en = "Defended the town against greenskins"
@@ -269,8 +189,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Reward + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Reward>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_30.png[/img]{%employer%'s head is in his hands. You point out his window.%SPEECH_ON%Town's saved, why you having a tear, huh?%SPEECH_OFF%He lifts his eyes to you.%SPEECH_ON%Yeah, most of the people made it, I suppose that's true. But that doesn't mean the greenskins didn't tear a hole through a good lot of this damn town.%SPEECH_OFF%He pushes a chest of goods across his table before thumbing his brow.%SPEECH_ON%Apologies for being so somber, but I'm sure you understand how it is, sellsword. At least, I hope you do.%SPEECH_OFF%You do, but you pretend you don't give a good god damn. | You find %employer% behind his abode. He's got a shovel in hand and he's sending off a few peasants. There's fresh mounds of dirt here and there.%SPEECH_ON%You're a sight for sore eyes, sellsword.%SPEECH_OFF%He borrows his weight onto the shaft of the shovel.%SPEECH_ON%Just, uh, burying those who didn't make it. You did a damned good job, and I don't want you to think otherwise, but many people didn't make it. I'm not blaming you at all, the greenskins are a fierce opponent and against them it wouldn't be wise of me to expect perfection.%SPEECH_OFF%You nod and the man nods in return. He picks up a satchel that'd been laying amongst a pile of muddied shovels. It leaves a trail of mud as it flies through the air. You catch it and nod again before leaving the man to his task. You can hear the schkk, schkk of his shovel driving into the earth as you walk away. | %employer%'s studying a map when you return. He puts a finger on one spot, then practically uses his words to navigate the finger along.%SPEECH_ON%This place didn't make it. This home got burned. These people are dead. We found these folks in the woods. I think they were trying to hide, but they just had a newborn. I suspect that's what gave them away.%SPEECH_OFF%He leans forward, knuckling his hands on the table.%SPEECH_ON%You did well, mercenary, but not everyone could be saved. It is what it is, as they say, and I shan't hold it against you. Not while I and many others still breathe.%SPEECH_OFF%He throws a satchel of crowns at you. You take it and nod back. It is what it is, and what it is, is a good payday. | You find %employer% slowly crawling a long scroll through his plying fingers. He's nodding and humming to himself.%SPEECH_ON%Do you know what it's like to read the names of dead neighbors?%SPEECH_OFF%You do, but don't bother interrupting.%SPEECH_ON%It's a strange feeling. I know them, but now, I can't see their faces. I just recognize their names, like words, no more extraordinary than any other. They're just a bunch of vocabulary now. Descriptions of a memory, I suppose.%SPEECH_OFF%He looks up at you, then throws the scroll aside to fetch you a satchel of crowns.%SPEECH_ON%Hell, I don't mean to bother you like that, mercenary. Here's your reward as promised.%SPEECH_OFF% | %employer%'s directing a man with a paint brush. Their canvas is a mix of thick paper and what appears to be glass. Curious, you ask what's going on.%SPEECH_ON%I'm enshrining the battle. Memorializing it.%SPEECH_OFF%He points at a segment where a building is burning.%SPEECH_ON%See that? When you went off to fight the greenskins, they burned that place down. And that one, too. We'll remember it all lest we forget.%SPEECH_OFF%The man gives you a satchel of crowns before quickly returning to the artistry. Staring at the picture, you don't see your company anywhere in it.}"
@@ -278,7 +198,7 @@ local pairs = [
 	}
 	{
 		en = "{That's just half of what we agreed to! | It is what it is...}"
-		de = ""
+		de = "{Das ist nur die Hälfte von dem, was wir vereinbart hatten! | Es ist, wie es ist ...}"
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes your return with a chest of %reward% crowns.%SPEECH_ON%You've earned this one, sellsword, I'll say that much. Unfortunately, the greenskins managed to abduct a few of our own. I'm withholding some of your pay to help compensate those who trusted their lives with you.%SPEECH_OFF%He pauses as you stare at the chest. You nod, both understanding of the peasants' plight, but realizing that any arguments here would not suit your future prospects. | You find %employer% feeding some of his dogs. He pets one over and over as it chows down on dinner scraps.%SPEECH_ON%I really thought I'd have to give all this up.%SPEECH_OFF%He gives the mutt one final pat before turning his eyes to you.%SPEECH_ON%But not all of us made it. Your pay is in the corner, but it will be less than agreed upon. I must see to the comforts of those who were abducted, I'm sure you understand why I'm taking that pay from you.%SPEECH_OFF% | %employer%'s got a gang of men and women surrounding him. When you enter the room they turn to you in creepy unison. %employer% is handing them crowns. He speaks to you as he does this.%SPEECH_ON%Your pay is outside with one of my guards. It will be light, for I have taken some to help comfort those who were lost in the battle.%SPEECH_OFF%You glance at the poor souls lingering about the room. They must be related to those the greenskins kidnapped. | %employer%'s looking out his window when you return to him. Outside, militiamen are running about and the towns people are hugging one another.%SPEECH_ON%The town proper has been spared, but I must regret to tell you that there will be fewer people treading its roads in the coming days.%SPEECH_OFF%He smiles as he hands over a satchel of crowns that feels a little bit lighter than it should.%SPEECH_ON%You went above and beyond this day, sellsword, but not all could be saved. Those who were taken by the greenskins left behind family, and those families I will seek to comfort in these dire times.%SPEECH_OFF% | Finding %employer% wasn't easy: the entire town is in an uproar of celebrations. They're plucking chickens so fast the birds sometimes manage to escape, running half-cocked and half-feathered down the roads while children giddily give chase. %employer% manages to sneak up on you in the midst of the festivities. The man hands over a satchel of goods and it weighs down in your grip.%SPEECH_ON%Not everyone can be so jovial, sellsword. Those kidnapped souls whom you cannot save? They left behind families, and to those families goes some of your pay. I'm sure you understand.%SPEECH_OFF% | You find %employer% rearranging a bookshelf. He seems to be restocking his wares, carefully counting and numbering his goods like a shopkeep. He jumps when the door slams shut behind you.%SPEECH_ON%Ah, sellsword! You spooked me there.%SPEECH_OFF%He grabs a chest off one of the bookshelves and hands it over to you.%SPEECH_ON%I had planned to take all these books, all these scrolls, and run for it. Now, though, I shan't need to and that's all thanks to you.%SPEECH_OFF%His smile sours.%SPEECH_ON%Not everyone was so lucky to see this day. Locals have told me what happened, that the greenskins kidnapped some of our own and you could not save them. Failing them is understandable, but I'm sure you personally understand, then, that I took some of your pay to help those surviving families along.%SPEECH_OFF%}"
@@ -294,7 +214,7 @@ local pairs = [
 	}
 	{
 		en = "{Damn this peasantfolk! | We should have asked for more payment in advance... | Damnit!}"
-		de = ""
+		de = "{Verdammtes Bauernpack! | Wir hätten mehr Geld im Voraus verlangen sollen ... | Verdammt!}"
 	}
 	{
 		en = "Failed to defend the town against greenskins"
@@ -302,10 +222,6 @@ local pairs = [
 	}
 	{
 		en = "[img]gfx/ui/events/event_30.png[/img]{%employer% is nowhere to be found. One of his guards comes up to you.%SPEECH_ON%If you're looking for my boss, you best give up. Half this town is destroyed and he's out there trying to fix it.%SPEECH_OFF%You inquire about your pay. The man bursts into sad, rough laughter.%SPEECH_ON%Pay? Sorry, you sword-selling bum. He wasn't paying you to fail. And that money is going right back into the town, anyway.%SPEECH_OFF% | You search the burning wastes of %townname% in search of %employer%. He's found pulling black bodies out of a smoldering ruin that was once a house. Dropping a charred corpse at his feet, he just about stares a hole through you.%SPEECH_ON%What is it you want, sellsword? I hope it isn't pay because this shit right here is not what I was paying you to do.%SPEECH_OFF% | %employer%'s found staring out his window. The entire horizon is aflame, as though there were two suns to set on this world. He shakes his head when he sees you.%SPEECH_ON%The hell you doing here? Did we agree to pay you for letting the town go to ash? I don't think so, sellsword. Get out of here.%SPEECH_OFF%}"
-		de = ""
-	}
-	{
-		en = "reward"
 		de = ""
 	}
 ]

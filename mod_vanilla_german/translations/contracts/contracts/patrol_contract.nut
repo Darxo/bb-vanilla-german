@@ -7,10 +7,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		// "Patrol the road to " + this.Contract.m.Location1.getName(),
 		mode = "pattern"
 		en = "Patrol the road to <this.Contract.m.Location1.getName()>"
@@ -27,60 +23,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
 		en = "Get paid for every head you collect on the road (%killcount%/%maxcount%)"
 		de = ""
 	}
 	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Location2"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
-	}
-	{
-		en = "CrucifiedA"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Success3"
-		de = ""
-	}
-	{
-		en = "Success4"
-		de = ""
-	}
-	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{%employer% offers a stern hand to one of his chairs. You take a seat.%SPEECH_ON%The region is not safe. Traders are complaining about brigands and other threats along the road.%SPEECH_OFF%He looks down, massaging his temples.%SPEECH_ON%As all my men are currently tied up, I need you to patrol the area. Travel to %location1%, continue to %location2% and then return here within %days% days. If you encounter any threats, make sure to take care of them. I won't be paying you for a stroll through the woods, mercenary. Payment will be granted per head you bring me.%SPEECH_OFF% | %employer%'s crooning over a map, his eyes darting like that of a hawk over a field of scurrying mice. He seems unable to focus.%SPEECH_ON%All over the place, that's where my men are. Here. There. Over there. This part of the map? Doesn't even have a name, but they're there, too. Where they're not is here, and here. And that's where you come in, mercenary.%SPEECH_OFF%He pauses to look up at you.%SPEECH_ON%I need you to patrol the territories to %location1% and then to %location2%. Kill anything or anyone that thinks the road belongs to them. I'm sure you know that type. But I'm not paying you to take a walk, sellsword. Bring me every head you collect within %days% days and I'll pay you for each.%SPEECH_OFF% | %employer% takes a swig of wine and burps. He seems rather annoyed.%SPEECH_ON%I don't ordinarily ask mercenaries to do patrols for me, but most of my men are currently tied up elsewhere. It's a pretty simple task: just go to %location1% then to %location2%, then return here within %days% days. Along the way, slay every man or beast that'd be a danger to the people of these lands. But do be sure to collect their heads: I'll be paying you by the trophy, not by how many miles you walked.%SPEECH_OFF% | %employer% grins slyly.%SPEECH_ON%What say I give you a task where you're not paid just for doing it, but paid for how many heads you can collect? Does that prospect interest you? Because right now I need the lands to %location1% and %location2% patrolled. You take a stroll, kill things here and there, and then return to me within %days% days with whatever heads you've collected.\n\nI will pay you for those you kill. Let me know what you think.%SPEECH_OFF% | %employer% puts a finger to a map.%SPEECH_ON%I need you to go here.%SPEECH_OFF%He trails the finger to another location.%SPEECH_ON%And then to here. One long patrol. You kill anything that thinks it owns the roads that doesn't carry the %noblehousename% name. Do be sure to take their heads, though. I will not be paying you to take a vacation. I'll be paying you for each trophy you bring me on your return within %days% days.%SPEECH_OFF%}"
@@ -91,16 +39,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "That's too much walking for my taste."
 		de = ""
 	}
 	{
 		en = "Along the road..."
-		de = ""
+		de = "Auf der Straße ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_02.png[/img]%randombrother% comes back to you with a scouting report.%SPEECH_ON%Some burned hamlets. A dead man cut in half at the belly. Legs missing. His dog was just laying there. Wouldn't leave. Couldn't coax it nowhere. Found a dead donkey up in some trees. The hawing end had a spear sticking out of it.%SPEECH_OFF%He pauses, thinks, then snaps his fingers.%SPEECH_ON%Oh! Almost forgot. There's a crucified man down the other side of that hill yonder. He was alive. Doing a bunch of screaming, but I stayed clear. A stranger's pain is tricky business.%SPEECH_OFF%"
@@ -108,10 +52,6 @@ local pairs = [
 	}
 	{
 		en = "Yes. Let's go see this crucified fellow."
-		de = ""
-	}
-	{
-		en = "CrucifiedB"
 		de = ""
 	}
 	{
@@ -127,23 +67,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "CrucifiedC"
-		de = ""
-	}
-	{
-		en = "CrucifiedD"
-		de = ""
-	}
-	{
 		en = "This is clearly a trap. Let's wait."
-		de = ""
-	}
-	{
-		en = "CrucifiedE"
-		de = ""
-	}
-	{
-		en = "CrucifiedF"
 		de = ""
 	}
 	{
@@ -172,7 +96,7 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Event"
@@ -184,7 +108,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]Shockingly, the crucified man is still alive after the battle. He calls to you with a raspy voice that carries no words, but a simple tone of 'please help'. You have the brothers cut him down. He passes out the second he hits the ground, then jolts awakes and grabs you by the hand.%SPEECH_ON%Thank you, stranger. Thank you so much. The orcs... they came... and then brigands to pillage the remains... but you, you're different. Thank you! I've nothing left in this world but to fight against those who took everything from me. I am %crucifiedman%, the last of my name, and if you give me the honor, I pledge you my sword until the day I die or you see your last victory.%SPEECH_OFF%"
@@ -216,7 +140,7 @@ local pairs = [
 	}
 	{
 		en = "We move on."
-		de = ""
+		de = "Wir ziehen weiter."
 	}
 	{
 		en = "At %location2%..."
@@ -228,7 +152,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{Your return to %employer% is met with curiosity. He's counting crowns but, before giving you any, asks you how many 'heads' you collected in your journey. After reporting %killcount% kills, he purses his lips and nods.%SPEECH_ON%Good enough.%SPEECH_OFF%The man spills some crowns into a satchel and hands it over. | Returning to %employer%, you find the man sitting deeply into an enormous chair, as if he needed all that space to support his nobility, opulence, and pride.\n\nYou talk about the patrol, how you killed %killcount% while on the road. Your emphasis is on the kills, as that is what you're being paid for. %employer% nods and has one of his men throw crowns into a satchel and hand it over. | %employer% stands by a window, drinking wine and seeming to ogle a few women gardening below. Without turning to face you, he asks how many you killed on your journey.%SPEECH_ON%%killcount%.%SPEECH_OFF%The nobleman chuckles.%SPEECH_ON%You make it seem so easy.%SPEECH_OFF%Again without looking, he snaps his fingers. A man appears from the side with a satchel in hand. You take it, then take your leave. | %employer% is reading scrolls of papers as he welcomes you in. He's curious as to how many kills you racked up on patrol. You report %killcount%, to which he hums and makes a small note on one of the papers. Nodding his head, he kicks open a chest next to him and starts scooping crowns into a satchel. He hands it over and then, without even looking up, tells you to get out. | There's a party going on at %employer%'s abode. You weave through the crowd drunken opulence to get to the man. He shouts over the music and noise, asking how many you cut down on your patrol. It's odd, but shouting that you killed %killcount% seems to have no effect on the partygoers. Shrugging, %employer% turns and leaves, slipping into the crowd of attendees. You try to chase, but a man cuts you off, slamming a satchel into your chest.%SPEECH_ON%Your payment, mercenary. Now, please, see to the door. People are beginning to notice you and they did not come here to feel uncomfortable.%SPEECH_OFF%}"
@@ -245,22 +169,16 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + money + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<money>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{You return %employer% emptyhanded. He sizes you up, notably eyeing your lack of scalps.%SPEECH_ON%Really? No trouble at all?%SPEECH_OFF%You don't move. The man purses his lips and shrugs.%SPEECH_ON%Ah hell, well...%SPEECH_OFF%He looks at you and almost gags on a chuckle.%SPEECH_ON%Interesting, I guess.%SPEECH_OFF% | %employer% looks you up and down.%SPEECH_ON%Where are the heads, sellsword? Surely you didn't forget to collect those...?%SPEECH_OFF%You explain that you didn't run into anything on the patrol. The man raises an eyebrow.%SPEECH_ON%No shit? Hell... well... bye.%SPEECH_OFF% | You return to %employer% emptyhanded. He stares at your lack of... wares.%SPEECH_ON%What's this? Where the hell are the heads I was gonna pay you for?%SPEECH_OFF%Shrugging, you explain that there was no trouble on the patrol. %employer%'s taking a sip of wine and almost chokes on it at this news.%SPEECH_ON%Wait, really? I mean, I guess that's good and all, but damned... didn't expect that. I, uh, suppose you didn't either.%SPEECH_OFF%You stare at each other. A bird coos to fill the silence. The man sips his wine and glances out his window.%SPEECH_ON%So... interesting weather today, yeah?%SPEECH_OFF%You roll your eyes.}"
 		de = ""
 	}
 	{
-		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
-		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
-	}
-	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{You took far too long to complete the patrol you've been tasked with. Consider the contract failed. | A man in the employ of %employer% approaches with a notice. It states that your patrol was meant to be quick, not a merry little walk for yourself. Consider the contract failed. | What were you trying to do, collect as many heads as possible? It's doubtful that your employer, %employer%, would buy such a ruse. There's a reason he only gave you a few days to complete this task. Consider it failed.}"
@@ -268,7 +186,7 @@ local pairs = [
 	}
 	{
 		en = "Damn this contract!"
-		de = ""
+		de = "Verfluchter Auftrag!"
 	}
 	{
 		en = "Wandered off while tasked to patrol"
@@ -276,19 +194,19 @@ local pairs = [
 	}
 	{
 		en = "Brigands"
-		de = ""
+		de = "Banditen"
 	}
 	{
 		en = "Brigand Hunters"
-		de = ""
+		de = "Banditen Jagdtrupp"
 	}
 	{
 		en = "A rough and tough band of brigands preying on the weak."
-		de = ""
+		de = "Ein rauer und zäher Haufen Banditen, der die Schwachen ausraubt."
 	}
 	{
 		en = "Goblin Raiders"
-		de = ""
+		de = "Goblin Plünderer"
 	}
 	{
 		en = "Goblin Scouts"
@@ -296,27 +214,27 @@ local pairs = [
 	}
 	{
 		en = "A band of mischievous goblins, small but cunning and not to be underestimated."
-		de = ""
+		de = "Eine Bande tückischer Goblins, klein, aber verschlagen und nicht zu unterschätzen."
 	}
 	{
 		en = "Barbarians"
-		de = ""
+		de = "Barbaren"
 	}
 	{
 		en = "A warband of barbarian tribals."
-		de = ""
+		de = "Eine Kriegerschar wilder Barbaren."
 	}
 	{
 		en = "Nomads"
-		de = ""
+		de = "Nomaden"
 	}
 	{
 		en = "A band of desert raiders preying on anyone trying to cross the seas of sand."
-		de = ""
+		de = "Eine Bande von Wüstenräubern, die jedem auflauert, der das Sandmeer durchqueren will."
 	}
 	{
 		en = "Orc Marauders"
-		de = ""
+		de = "Ork Marodeure"
 	}
 	{
 		en = "Orc Scouts"
@@ -324,31 +242,7 @@ local pairs = [
 	}
 	{
 		en = "A band of menacing orcs, greenskinned and towering any man."
-		de = ""
-	}
-	{
-		en = "location1"
-		de = ""
-	}
-	{
-		en = "location2"
-		de = ""
-	}
-	{
-		en = "killcount"
-		de = ""
-	}
-	{
-		en = "noblehousename"
-		de = ""
-	}
-	{
-		en = "days"
-		de = ""
-	}
-	{
-		en = "crucifiedman"
-		de = ""
+		de = "Ein Trupp bedrohlicher Orks, grünhäutig und größer als jeder Mann."
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

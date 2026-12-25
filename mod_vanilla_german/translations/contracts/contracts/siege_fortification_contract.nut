@@ -13,36 +13,16 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Travel to %objective% in the %direction%"
-		de = ""
+		de = "Reise nach %objective%, %direction% von hier"
 	}
 	{
 		en = "Help in the siege"
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
 		en = "Took sides in the war"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
+		de = "Im Krieg Partei ergriffen"
 	}
 	{
 		en = "Maintain the siege of %objective%"
@@ -53,15 +33,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Surrender"
-		de = ""
-	}
-	{
 		en = "Partake in the assault on %objective%"
-		de = ""
-	}
-	{
-		en = "Failure"
 		de = ""
 	}
 	{
@@ -73,26 +45,14 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Return"
-		de = ""
-	}
-	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Prisoners"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_45.png[/img]{%employer% welcomes you into his room. He's got a map laid out on a desk. It is dotted with military trinkets, little wooden emblems made to represent the armies moving back and forth across a world at war. The nobleman points to one in particular.%SPEECH_ON%I need you to go here and talk to %commander%. He is besieging the fortifications there and needs your help in finalizing an assault. You'll be paid %reward% crowns which I believe should be more than sufficient, no?%SPEECH_OFF% | You enter %employer%'s war room and bring sudden silence to a throng of generals and commanders grouped around battle maps. %employer% waves you in and brings you to a side. The military men glare at you for a time before slowly returning to their strategic talks. %employer% explains his situation.%SPEECH_ON%I have commander %commander% besieging the fortifications at %objective%. He needs a few more men to start the assault which is where you come in. Go there, help him, and I will pay you a more than sufficient %reward% crowns in return. Sounds fair, no?%SPEECH_OFF% | Before you can enter %employer%'s room, he springs out and takes you by a shoulder. He walks you down a hall and comes to a window, speaking as he stares at the courtyard.%SPEECH_ON%My generals need not see you. They don't find honor in your vocation. Sometimes a bit of political tact is required in hiring mercenaries.%SPEECH_OFF%You shake your head and respond tersely.%SPEECH_ON%We kill just as they do.%SPEECH_OFF%The nobleman nods.%SPEECH_ON%Of course, sellsword, but perhaps in the future you will be killing us. This keeps my generals up at night, some concerned, others angry. I understand the reality of the world we live in and so I sleep like a baby, understand? So let us conduct business. I need you to go to %objective% and aid commander %commander% in assaulting the fortification there. You will be paid %reward% crowns for your work.%SPEECH_OFF% | %employer% meets you and takes you to his garden. Given the state of things, he seems oddly at ease. He grazes a vine of tomatoes and begins to talk.%SPEECH_ON%War is a hell of a thing. Men are dying as we speak because I spoke a few words. Just like that. I don't want to misuse my power.%SPEECH_OFF%You jack your thumbs into your beltline and respond.%SPEECH_ON%For the sake of my men, I hope you do not.%SPEECH_OFF%%employer% nods and grabs a tomato. The vine goes taut before snapping free. He takes a bite then nods again, as though the life of a gardener is the one he'd prefer.%SPEECH_ON%I have a commander by the name of %commander% currently sieging %objective%. He is finalizing plans to start an assault. I'm sure that word scares you, but he has been working on this plan for some time. He just needs the last bit of men to make sure it fires off without issue. Go to him, help him, and I will pay you %reward% crowns.%SPEECH_OFF% | %employer% greets you and brings you to one of his battle maps. He points at %objective%.%SPEECH_ON%Commander %commander% is currently sieging their fortifications. I need sturdy men to help him launch the assault. Go there, help him, and I will pay you %reward% crowns. Sounds good, no?%SPEECH_OFF% | When you enter %employer%'s room you find a bevy of commanders standing around a map. Little tokens representing nobility pepper the paper. One man uses a stick to push a wooden horse across some poorly drawn plains. %employer% welcomes you, but one of his generals takes you to a side and explains what they need: \n\n Commander %commander% is currently in %objective% conducting a siege. The defenders are about to break, but he's worried that relief is on its way. He wants to launch the final assault before aid can come to the defenders. Go there, help the commander with whatever he needs, and you will be paid %reward% crowns. | You stop outside %employer%'s door and ask yourself, Do you need this shit in your life? Suddenly, a servant bumps into you with a chest of crowns. He asks if %employer% is inside because the %reward% crowns are ready for delivery to the sellsword. You quickly butt ahead of the servant and enter the room. %employer% welcomes you warmly. He explains that commander %commander% is currently sieging %objective% and is about to have a breakthrough. He just needs a few more men to push things over the edge. %employer% pretends to think and then finally adds.%SPEECH_ON%%reward% crowns will be in it for you.%SPEECH_OFF%You feign surprise at this amount. | You're not sure if the war is going well for %employer%, or if all his generals always appear this stressed during times like these. They look like they'd rather fall on their swords than spend another second staring at a battle map. %employer% is sitting in the corner of the room next to a fire and a servant holding a pitcher of wine. The nobleman waves you over and begins to talk.%SPEECH_ON%Don't mind the grumps. The war is fine. Everything is fine. Just to show you how fine it is, I need you to go talk to commander %commander% at %objective% because his siege of that damned fortification is about to come to an end. Victory is at hand and all you have to do is help me take it! How do %reward% crowns sound?%SPEECH_OFF% | You enter %employer%'s room to find the nobleman slunk down in a comfy looking chair. There are two large dogs napping at his feet and a purring cat in his lap. He is completely clonked out, snoring loudly with a dripping goblet somehow still wrenched in an outstretched arm. A man adorned in a general's attire beckons you across the room.%SPEECH_ON%Don't mind the lord. The war has weighed heavy on his mind. Now, listen. I've got my orders, and I've got yours. We need you to go to %objective% and help commander %commander% in sieging the fortifications there. That is all.%SPEECH_OFF%You inquire about pay. The general's face sours.%SPEECH_ON%Yes. Pay. Of course. I was to promise you %reward% crowns. I hope it is sufficient for your... honorable services.%SPEECH_OFF%Those final words seem to pain the man. It is clear he's been instructed to be as diplomatic as possible. | One of %employer%'s generals meets you outside in the hall.%SPEECH_ON%The lordship is busy.%SPEECH_OFF%He plants a scroll in your chest. You unfurl it and read. Per the writing, one commander %commander% is currently sieging %objective% and needs help. No doubt this is where the %companyname% is supposed to come in. You look up at the man. He grumbles and speaks through gritted teeth.%SPEECH_ON%Your pay is to be %reward% crowns, your honorable sellsword.%SPEECH_OFF%Those last words seem coached. | You find %employer% and he takes you out to his personal kennels. He throws scraps to the dogs as he walks and talks.%SPEECH_ON%The war is going great. It is simply the greatest event I've ever undertaken and I'm in utter bliss about the whole affair.%SPEECH_OFF%He pets one of the mutts behind the ear before letting the dog lick his fingers.%SPEECH_ON%But not all is what it could be. I need you to go to %objective% to aid commander %commander% who is leading the siege there. %reward% crowns will be paid for your help.%SPEECH_OFF%A servant runs over with a live chicken. The nobleman takes it by the legs and heaves it into a cage of barking dogs. The poultry flaps madly, bouncing along a sea of jawing canines before suddenly getting snatched down. It's torn to shreds in mere moments. %employer% turns to you, brushing a feather off your shoulder.%SPEECH_ON%So, do we have a deal?%SPEECH_OFF% | %employer% welcomes you into his room which has, it appears, been flipped into an adhoc war room. Commanders stand dutifully over a battle map, pushing military tokens back and forth and arguing about the results of the simulacrums. %employer% brings you to a side. He turns the rings on his fingers as he talks.%SPEECH_ON%Commander %commander% needs help sieging %objective%. The birds tell me he is close to a breakthrough, but men such as yourself are needed to really push it through. Go and help him and you will have %reward% crowns waiting here upon your return.%SPEECH_OFF%}"
@@ -100,10 +60,6 @@ local pairs = [
 	}
 	{
 		en = "How many crowns, did you say?"
-		de = ""
-	}
-	{
-		en = "Negotiation"
 		de = ""
 	}
 	{
@@ -140,7 +96,7 @@ local pairs = [
 	}
 	{
 		en = "Charge!"
-		de = ""
+		de = "Zum Angriff!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_68.png[/img]{A line of archers poke their arrowheads into bundled cloth and dip them in pitch. As they hold the arrows out, a young boy runs across with a torch to set them all alight. The commander holds his hand up, the archers raise their fiery weapons. He lowers his hand, the bowmen let loose. Fire arrows sail into the sky, crackling and hissing before going quiet and dimly seen. They fall over the fortification and at first that's all that seems to happen. A soldier calls out and points at some smoke starting to rise. Soon, fire licking up into the sky. A few minutes later and the front gate bursts open, ashen and smoky men rushing out like golems of the hells.\n\n %commander% raises his arm again, but this time there's a sword in the hand.%SPEECH_ON%CHARGE!%SPEECH_OFF% | Catapults, ballistae, and archers launch fire over the walls of %objective%. The shots whistle and hiss as their capes of fire stretch across the sky.\n\n The fortification is soon brimming with an orange hue. Smoke bubbles in gobs of choking black. Fingers of fire slowly crawl up after them. The front gate rattles once, twice, then bursts open. Blackened and coughing men pour out, clambering over one another for fresh air. %commander% draws his sword and points it toward the enemy.%SPEECH_ON%No prisoners!%SPEECH_OFF%The defenders of %objective% seem to have heard this as they quickly rush to formation. For a moment, you wonder if perhaps they once had a white flag of surrender somewhere amongst their blackened shapes. | An order comes down to set %objective% ablaze. You watch as %commander%'s war camp sets the skies alight in a hellstorm of fiery siege shots and arrow showers. Fires soon start rising from behind the walls and you see men running around wrapped in flames. As the inferno begins to consume the insides of %objective%, the front gates open and a group of blackened, desperate men rush out. Seeing them, %commander% orders everyone to charge. | %commander% orders his men to set %objective% ablaze. This is done by loading catapults and trebuchets with stones wrapped in firewood and dipped in pitch. They're set alight and sent hurling through the air. Huge volleys of fire arrows follow suit, sailing deep into %objective%'s bowels where you start seeing smoke rise. An inferno builds within the fortifications and it isn't long at all before the front gates break open and men come running out. %commander% draws his sword.%SPEECH_ON%There they are, men. Let's put an end to this once and for all!%SPEECH_OFF% | Archers start wrapping their arrows in cloth and dipping them into pitch. Kids run around with buckets of oil and start lathering the catapult shots. When the preparations are done, %commander% gives the order to let loose. Man perhaps once worshipped fire, but here it is fashioned into a furious terror that goes whistling through the sky, barraging %objective% with fiery ruin. Siege shots pulverize towers and crash through roofs and set the entire place alight. Defenders run around with burning arrows sticking out of them. As the inferno intensifies, the front gate opens and golems of smoke and ash come hurtling out, clambering over themselves to escape the hell which was brought upon them.\n\n Seeing this, %commander% draws his weapon.%SPEECH_ON%At 'em, men, and show them no mercy!%SPEECH_OFF% | %commander% orders his men to launch hell itself upon %objective%. You watch as catapults, trebuchets, and archers fill the sky with a flurry of fiery shots. The fortifications are quickly brimming with fires that churn into an inferno. Desperate men open the front gates and rush out, coughing and desperately clawing over one another for air. %commander% draws his weapon and laughs at the sight of this.%SPEECH_ON%There they are, there they shall fall! Charge!%SPEECH_OFF% | You watch as the siege engineers fill their catapults and trebuchets with cow carcasses and other fatty morkin. Kids with buckets of pitch run the battle line, dousing each shot before setting them alight. The second after, the engineers send the corpses flying. They blubber and drip through the sky. You watch as one shot hits a tower and explodes outward, sending fire raining into the fortification's courtyard. It isn't long until this animalistic aerial assault has %objective% churning with an inferno.\n\n The front gates burst open and a mob of men come hurtling out. They clamber over one another, looking like smoke and ash come alive, a darkly bracken unfurling before the gate. %commander% draws his weapon.%SPEECH_ON%This is what we've been waiting for, men. Well, wait no more! Charge!%SPEECH_OFF%}"
@@ -148,7 +104,7 @@ local pairs = [
 	}
 	{
 		en = "At %objective%..."
-		de = ""
+		de = "Bei %objective% ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_31.png[/img]{%objective%'s gate has been taken, but there's more to do. The momentum needs to be maintained: you quickly order your men to push into the courtyard. | The gate has been taken, but %objective%'s courtyard has yet to fall. You order the %companyname% to keep pressing forward. | The %companyname% has taken the gate and %commander%'s men are currently rushing around the walls of the fort to clean out the towers. You do not want to lose momentum here so you quickly order the men to continue the assault into the courtyard. | As you rush into the courtyard, %commander%'s men fight above for control of the walls. | You and the %companyname% rush into %objective%'s courtyard. Above you is the clanging of %commander%'s men fighting for control of the walls. | The courtyard must be taken! You and the %companyname% rush into the fortifications ready to do battle. Circled all around you are %commander%'s men fighting for control of the walls. | As you rush into %objective%'s courtyard, slain men fall from above, killed by %commander%'s men in a desperate bid to control the walls. | %commander%'s men are assaulting the walls. Now you must do your part and secure the courtyard! | While %commander%'s men secure the walls, you are to secure the courtyard. Do not fail!}"
@@ -156,7 +112,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_31.png[/img]{%objective%'s fort has fallen. You watch as %commander%'s men scrounge about, pulling dead bodies out from the nooks and crannies the frantic living had crawled to in the last of their desperations. Corpses come burnt, beheaded, missing limbs, trailing viscera as they're dragged, and a select few looked as though they'd simply died in their sleep. One of the professional soldiers leans out from a tower's crenelations, tears down the fort's banner, and hoists the %noblefamily% sigil in its place to much cheering. | Dead bodies litter the courtyard and they're folded over the walls like wet clothes and some are in the corners with looks of shock on their faces and you see some blackened shapes wiry and crooked in the ruins of a burnt stable and amongst these dead men are horses and pigs and dogs and even fray feathered birds that all managed to get sucked into the violence which visited this place with unstoppable inertia.\n\n %commander% is going about his surviving men to congratulate them on a job well done. One of the soldiers hoists the %noblefamily% banner atop one of the towers. The wretched place has new owners. | The assault is over, the defenders of %objective% all cleared out. If anyone of them survived this place, they did so by departing it altogether. %commander% orders one of his men to hoist the sigil of %noblefamily% atop one of the towers and, just like that, ownership of %objective% changes hands, with all the finality of a banner wagging limply in the wind. | It was costly, but the assault has come to an end. %commander% steps over the dead bodies to order his men to start cleaning the place up immediately. One of his men raises the banner of %noblefamily% so that all may see who won the battle this day. | All around you are the bodies of %objective%'s defenders. They fought hard, but history won't remember that. Their names will be forgotten and their existence a futile one. You watch as one of %commander%'s soldiers unfurls their banner over one of the towers so at least that's nice. | A few pockets of fighting remain. You watch as %commander%'s men throw defenders off a nearby tower, sending the poor men screaming to their deaths. When they're all gone, one of the soldiers flies the sigil of %noblefamily%. The banner flaps loudly in the newfound silence. | Healers rush into the fortification to tend to %commander%'s men. A few of %objective%'s defenders are also wounded, but they are left to fend for themselves. Any cry for help is met with a sword. The survivors soon learn no wound, no cry.\n\n %noblefamily%'s banner is unfurled over the front gate. | %commander%'s men go picking through the remains of %objective%'s courtyard. A woman is found and she is taken into a tower. Young children rush after her, unfettered and howling and yet nobody pays them any mind. %commander% himself congratulates you on the job well done. He points to a soldier unfurling %noblefamily%'s banner over the front gate.%SPEECH_ON%See that sigil? It spells victory.%SPEECH_OFF%You thought mounds of dead enemies provided a powerful lexicon for victory declarations, but a flapping piece of cloth suffices too. | The courtyard is hill-fleshed with dead bodies and there's blood dripping down the surrounding walls. %commander%'s men go around collecting all the weapons they can and finishing off any wounded enemies they find. Their own wounded are tended to by frail, old healers with bags of leaves and mortar and pestle remedies. %noblefamily%'s banner is unfurled over the walls to make sure, in case the evidence wasn't already abundantly clear, that %objective% has new owners. | Citizens from %objective% are made to march through its fortifications, to see its dead defenders, and its utterly defeated defenses. %commander% is standing astride them, thumbs jacked into his belt line with a smug smile on his face. When a soldier unfurls %noblefamily%'s banner, he points to it.%SPEECH_ON%See that? That is who you bow down to now. Understand?%SPEECH_OFF% | You watch as citizens are marched through %objective%'s defenses. %commander% seems interested in making explicitly clear how absolute his victory was and there is no room for further fighting. You can't blame him: defeat fosters a rebellious urgency within a conquered man, an urgency which is often deadlier than the man who takes up a sword and makes his intentions so clear that his enemies have no other way to thank him than immediately cutting him down. | %commander% has the citizens of %objective% lined up and marched through the fortifications. They are made to see the defeat of their defenders, blood still fresh and dripping. A beautiful and lathe woman is in the line and the commander pulls her out. He asks if she knows any of the dead. She points to a man whose face has been caved in. She recognizes the shriveled rose pinned to his uniform - she had given it to her husband that morning. %commander% apologizes for her loss then carefully ushers her back in line. He addresses the crowd with almost fatherly sternness.%SPEECH_ON%You people will be taken care of. We will rebuild and you will be fed. However, make no mistake, %objective% belongs to %noblefamily%. As long as we can agree on that, then all will be well for you.%SPEECH_OFF%}"
@@ -164,7 +120,7 @@ local pairs = [
 	}
 	{
 		en = "Victory!"
-		de = ""
+		de = "Sieg!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_68.png[/img]{Flushing %objective%'s defenders out worked like a charm. You and the %commander% walk through the now undefended gate to see what's left of the place. Unfortunately, the fires burnt most of the place right to the ground. No matter, one of the professional soldiers hoists a banner of %noblefamily% atop one of the towers. You can hardly recognize the sigil through the cloud of swirling ash and smoke. | The battlefield is littered with the dead and dying. %commander%'s men pass through the mounds of corpses, occasionally stabbing their spears down into the ground and silencing what noise had been mewling there.\n\n You and the commander head through %objective%'s gate. The fires turned every wooden building to bony and charred frameworks. There are burnt farm animals all over the courtyard. %commander% shrugs and orders one of his men to raise the flag of %noblefamily% atop one of the towers so that all may know who won this day. | The battle is over. Flushing %objective%'s defenders out with fire more than likely saved many lives, but the beyond the gates everything has been cleansed by flames. It will take time to rebuild to its former glory, whatever that was. %commander% seems happy enough as he orders one of his men to raise the flag of %noblefamily% atop one of the towers. Its colorful linens snap crisply amongst shades of floating ash and smoke. | %commander% steps through the ashes of %objective%'s fortifications.%SPEECH_ON%Well, we got it. What's left of it anyway. I'm not going to complain, though. Good job, sellsword.%SPEECH_OFF% | %objective%'s citizens come out to see the remains of their defenses. The women pick through the charred bodies, looking for any sign of their loved ones. Instead, they just find their men burnt to charred and wiry skeletons, faces melted into grim visages that captured their final moments. One of %commander%'s men unfurls %noblefamily%'s banner over the front gate and the commander quickly points to it.%SPEECH_ON%Listen up! See that right there? That is who we are. Now, all you have to do is respect that and everything can go back to normal! Disrespect that, and I will bring you a new normal, got it?%SPEECH_OFF%The crowd of citizens quietly nod their heads. %commander% smiles and it is scarily genuine.%SPEECH_ON%Good! Now, does anyone here make a mean scrambled eggs?%SPEECH_OFF% | You and %commander% enter %objective%'s fortifications to find the coda of a fight for air itself. Blackened shapes, either man or beast, are found having clambered over one another. One man's hand is pulling back the charred remains of another man, his grip stretching back a rope of seared flesh. You cover your mouth to keep from vomiting. %commander% orders his men to raise %noblefamily%'s banner over the front gate. He claps you on the shoulder.%SPEECH_ON%Hey, good job out there, sellsword. You should breathe that stench in, though. It'll help you get used to it faster.%SPEECH_OFF% | You pass through %objective%'s walls holding a cloth to your nose. %commander% walks beside you, holding his head up high with a smugness that is of a stench of its own. Inside %objective%, you find bodies wired together through melted bone and flesh, reared teeth flashing out in gritty grimaces resonating the horrid finality of a burning death. %commander% slaps you on the shoulder.%SPEECH_ON%This was quite a victory, you know that? You should get on back to %employer%, unless you want to help cleanup.%SPEECH_OFF% | You and %commander% enter %objective% with swords raised, but there is nothing to fight: the inferno consumed every living thing. If they weren't burned to death, they can be found caked in the ash and smoke they choked on. %commander% kicks some rubble around, a charred body tumbling over as he does so.%SPEECH_ON%Hell, there ain't much here but the walls.%SPEECH_OFF%He looks at you sternly.%SPEECH_ON%But walls are everything.%SPEECH_OFF%You crouch down and look at the dead man.%SPEECH_ON%Do you think he thought the same?%SPEECH_OFF%The commander shrugs. He quickly turns away and orders one of his men to unfurl %noblefamily%'s banner over the front gate. | You step foot into %objective% and immediately regret it. There are bodies everywhere and not a one is remotely identifiable. The fire turned everything black, even the mud itself. %commander% uses his foot to try and turn over a corpse. Fleshen chips crunch and splinter as though he'd stepped on a thin layer of ice. The man scrunches his nose.%SPEECH_ON%Now that is unsightly, don't you think?%SPEECH_OFF%He turns and lets out a sharp whistle before pointing at one of his soldiers.%SPEECH_ON%You! Raise the %noblefamily% banner over the gates and towers!%SPEECH_OFF%The soldier salutes and rushes off to his duty. %commander% slaps you on the shoulder and says %employer% should be most happy with these results. | There isn't much to recover from %objective%'s fortifications: the fires consumed damn near everything. Those who stayed, burned. Those who rushed to the towers for safety, suffocated. The faces of the dead tell both stories in explicit terms - it was not a good way to go. But %commander% seems happy, ordering his men to start cleaning up and unfurling the %noblefamily% banners. | You pick through the remains of %objective%. The dead bodies draw your eye because you've never seen so many burnt corpses in one place. One is clutching a tiny shape that, upon a closer look, is revealed to be an infant. %commander% walks up and claps you on the shoulder.%SPEECH_ON%Ah, that's a shame. Hey, you did a good job, sellsword. Don't think twice about nothing, got it?%SPEECH_OFF%You nod. The commander smiles briefly before ordering his men to start flying %noblefamily%'s banners everywhere they can. Best to let strangers know that this burnt husk of a fort has new owners. | Inside %objective%, you find all manner of charred chaos. Dead dogs that were set aflame, their chains smoldering them long before the fires could. Horses stuck in stables with their blackened legs stiff in the air. Pigs that broke through their fences and ran wild, no doubt on fire the whole time. A faint aroma of bacon barely undercutting the otherwise horrid stench. There was no escape for any of these creatures.\n\n You open the door to a storage room and find a pile of defenders that suffocated to death. %commander% comes to stand behind you, looking in.%SPEECH_ON%Poor blokes. They look young. Probably stable hands, squires. What a shame.%SPEECH_OFF%The commander leans into the room and knocks some straw off a loaf of bread. He peels the outer layer away to reveal a fresh core.%SPEECH_ON%Hey, you hungry?%SPEECH_OFF%You politely decline the offer.}"
@@ -204,7 +160,7 @@ local pairs = [
 	}
 	{
 		en = "Damnit!"
-		de = ""
+		de = "Verdammt!"
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, "Wandered off during the siege of " + this.Flags.get("ObjectiveName"));
@@ -222,7 +178,7 @@ local pairs = [
 	}
 	{
 		en = "We did it!"
-		de = ""
+		de = "Wir haben es geschafft!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_33.png[/img]{Unfortunately, you did not get into position to assassinate the commander and had to pull back. The defenders of %objective% jeer as you and the men slip back through the tunnels. When you get back outside, you hear the passageway being sealed off. It looks a more difficult route to capturing %objective% will have to be taken. | The battle did not carry on as you hoped. You and the %companyname% are pushed back to the passageway and enact a fighting retreat. When you get back outside, you hear stones and crashing sounds as the defenders seal it all off. You tried your best, but it looks like taking %objective% will not be as easy as you'd hoped. | To their credit, the defenders did a great job. Tired and underfed, they fought like the cornered dogs that they are. When you retreat back outside %objective%'s walls, you hear the distinct sound of the passageway being sealed off.}"
@@ -326,7 +282,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{You report to %employer% that %objective% has been taken and is now under control. The man hides a smirk behind his hand, keeping some fair bit of composure as if nobility shouldn't lower themselves to the unprofessional excitement of the layman. He simply nods as though this news had been expected.%SPEECH_ON%Good. Good. Of course.%SPEECH_OFF%The man snaps his fingers and a servant hands you a satchel of %reward_completion% crowns. | Entering %employer%'s room brings silence to a throng of commanders, lieutenants, and the nobleman himself. He straightens up.%SPEECH_ON%My birds have already reported of the capture of %objective%. Your pay is outside.%SPEECH_OFF%The leaders hardly even thank you, though %reward_completion% crowns is more than enough thanks as far as you're concerned. | %employer% welcomes you to his war room. A group of commanders linger around a map on a table. You watch as they push one of their tokens over %objective%. %employer% grins.%SPEECH_ON%Those men may not let it slip, but we are might happy about the work you've done. The stories my spies have brought me ensured I did not make a poor investment with the likes of you.%SPEECH_OFF%The nobleman personally gives you a satchel of %reward_completion% crowns. | %employer%'s room is a hive of business. Commanders run to and fro, arguing with one another no matter which side of the room they're on or how far apart, while servants duck and weave to make sure they're properly fed. War is no time to waste energy on pitiful things like picking up your own cloak or cooking meals. You're surprised there are no servants forking bites into their mouths between arguments.\n\n However, %employer% is simply off to the side. He's flipping through a book like he was by himself in a chirpy garden. He looks up. Glances at his generals, then at you.%SPEECH_ON%Good job. Your pay.%SPEECH_OFF%A chest is slowly pushed your way. %reward_completion% crowns rest inside. | A servant cuts you off from entering %employer%'s room. He explains.%SPEECH_ON%I've been requested to meet you here with this satchel of %reward_completion% crowns.%SPEECH_OFF%You take the satchel and nod. | You try to enter %employer%'s room, but a guard stops you.%SPEECH_ON%Nobles only.%SPEECH_OFF%Pushing the guard's halberd out of your face, you state that you have business with %employer%. The guard lowers the halberd back down.%SPEECH_ON%Nobles only.%SPEECH_OFF%Just as you are about to start an argument, a servant steps out of the room with a large satchel. He sees the sigil of the %companyname% and hands you a satchel.%SPEECH_ON%Your %reward_completion% crowns. I'm afraid my liege and his commanders are busy.%SPEECH_OFF%And just like that the servant is gone. The guard peers down at you.%SPEECH_ON%Nobles only.%SPEECH_OFF% | The reward for helping conquer %objective% is %reward_completion% crowns and a door slammed in your face. %employer% is too busy arguing with his commanders to congratulate you any more than that. | One of %employer%'s commanders meets you in a foyer. He's got a servant with him that's carrying a large satchel. The commander speaks.%SPEECH_ON%Ah, the %companyname%. You've little honor in your vocation, sellsword. You should be a real man and fight with the nobles. There is great honor in what we do. Why not join us?%SPEECH_OFF%The large satchel of %reward_completion% crowns is placed in your hands. You smile back at the commander, a gilded reflection rimming your teeth.%SPEECH_ON%Yes, why?%SPEECH_OFF%}"
@@ -334,7 +290,7 @@ local pairs = [
 	}
 	{
 		en = "%objective% has fallen."
-		de = ""
+		de = "%objective% ist gefallen."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "Took part in the siege of " + this.Flags.get("ObjectiveName"));
@@ -345,8 +301,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_22.png[/img]What a disaster. The battle is lost and you retreat to spare what men you have left. %objective% will not fall anytime soon."
@@ -358,7 +314,7 @@ local pairs = [
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_36.png[/img]{The passage of time as a concept seems to have eluded you. Despite your absence, the siege tried to go on, but eventually collapsed without the expected help of the %companyname%. Don't bother returning to %employer%. | You were hired to help the siege, not abandon it. Without the %companyname% by their side, the soldiers will likely have to withdraw from the field. | You strayed too far from the siege! Without your help, the attackers had to retreat and %objective% was spared %employer%'s conquest. Considering that was what you were hired to help accomplish, it's probably for the best that you do not return to the nobleman.}"
@@ -376,40 +332,20 @@ local pairs = [
 	}
 	{
 		en = "Professional soldiers in service to local lords."
-		de = ""
+		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}
 	{
 		en = "Supply Caravan"
-		de = ""
+		de = "Versorgungskarawane"
 	}
 	{
 		en = "A caravan with armed escorts transporting provisions, supplies and equipment between settlements."
-		de = ""
+		de = "Eine Karawane mit bewaffneter Eskorte, die Proviant, Vorräte und Ausrüstung zwischen den Siedlungen befördert."
 	}
 	{
 		// local party = f.spawnEntity(tile, castles[this.Math.rand(0, castles.len() - 1)].getName() + " Company", true, this.Const.World.Spawn.Noble, castles[this.Math.rand(0, castles.len() - 1)].getResources(), this.getMinibossModifier());
 		mode = "pattern"
 		en = "<castles[this.Math.rand(0, castles.len()-1)].getName()> Company"
-		de = ""
-	}
-	{
-		en = "objective"
-		de = ""
-	}
-	{
-		en = "noblefamily"
-		de = ""
-	}
-	{
-		en = "rivalhouse"
-		de = ""
-	}
-	{
-		en = "commander"
-		de = ""
-	}
-	{
-		en = "direction"
 		de = ""
 	}
 ]

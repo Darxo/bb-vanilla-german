@@ -11,10 +11,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
 		en = "Tutorial1"
 		de = ""
 	}
@@ -30,10 +26,6 @@ local pairs = [
 		// "Return to " + this.Contract.m.Home.getName() + " to get paid"
 		mode = "pattern"
 		en = "Return to <this.Contract.m.Home.getName()> to get paid"
-		de = ""
-	}
-	{
-		en = "Recruit"
 		de = ""
 	}
 	{
@@ -59,14 +51,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Briefing"
-		de = ""
-	}
-	{
-		en = "Finale"
-		de = ""
-	}
-	{
 		en = "Travel to %location% %direction% of %townname%"
 		de = ""
 	}
@@ -75,15 +59,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Return"
-		de = ""
-	}
-	{
 		en = "Return to %employer% in %townname% to get paid"
-		de = ""
-	}
-	{
-		en = "Success"
 		de = ""
 	}
 	{
@@ -148,7 +124,7 @@ local pairs = [
 	}
 	{
 		en = "Along the way..."
-		de = ""
+		de = "Unterwegs ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_77.png[/img]As %bigcity%'s skyline appears on the horizon, %bro3% seeks a word with you.%SPEECH_ON%Never been to %bigcity% before, but I've been around ones that look a lot like it. Cities like these are great for selling goods as all these prissy, pompous pricks love to have their goods delivered. With so many merchants, you can find almost everything you need, too. Keep an eye out for bargains, and don't get swindled by them cutthroat merchants.%SPEECH_OFF%%bro2% sees fit to add his own opinion of what you should do.%SPEECH_ON%If there's a good tavern, I say that's where we should go first. Nothing helps a man down on his luck more than a good pint. Gods know we earned it!%SPEECH_OFF%%bro3% shakes his head.%SPEECH_ON%You say that every time we stop into town! You say that even when you're already drunk!%SPEECH_OFF%"
@@ -180,7 +156,7 @@ local pairs = [
 	}
 	{
 		en = "Time to get paid."
-		de = ""
+		de = "Zeit für unsere Bezahlung."
 	}
 	{
 		en = "[img]gfx/ui/events/event_75.png[/img]%bro3% joins your side.%SPEECH_ON%Got a moment, cap'n?%SPEECH_OFF%You nod for him to speak his mind.%SPEECH_ON%The battle has left some gear worse for wear and some men got a good nickin', too. We can patch up both man and equipment while marching, but it's a lot faster to set down and do it. Of course, if we make camp we should be wary of ambushes. A campfire in these parts can be seen from every which way.%SPEECH_OFF%"
@@ -218,42 +194,6 @@ local pairs = [
 	}
 	{
 		en = "Corpse"
-		de = ""
-	}
-	{
-		en = "location"
-		de = ""
-	}
-	{
-		en = "bigcity"
-		de = ""
-	}
-	{
-		en = "boss"
-		de = ""
-	}
-	{
-		en = "direction"
-		de = ""
-	}
-	{
-		en = "citydirection"
-		de = ""
-	}
-	{
-		en = "terrain"
-		de = ""
-	}
-	{
-		en = "bro1"
-		de = ""
-	}
-	{
-		en = "bro2"
-		de = ""
-	}
-	{
-		en = "bro3"
 		de = ""
 	}
 ]

@@ -7,37 +7,9 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		// "Secure " + this.Flags.get("DestinationName")
 		mode = "pattern"
 		en = "Secure <this.Flags.get(DestinationName)>"
-		de = ""
-	}
-	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Necromancer0"
-		de = ""
-	}
-	{
-		en = "Return"
 		de = ""
 	}
 	{
@@ -47,46 +19,14 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Necromancer3"
-		de = ""
-	}
-	{
-		en = "Necromancer2"
-		de = ""
-	}
-	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success3"
-		de = ""
-	}
-	{
-		en = "Necromancer1"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Failure2"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_20.png[/img]{%employer% restlessly walks up and down while stopping now and then to address you.%SPEECH_ON%The folks are in turmoil! Graves in the cemetery have been found opened and raided. Some simpleton claims it to be the dead rising from the graves - superstitious nonsense. It's quite obviously some graverobbers audacious enough to come to %townname% and plague us with their greedy presence!%SPEECH_OFF%He bangs his fist on the table in anger.%SPEECH_ON%Go out to the cemetery and end this nuisance once and for all!%SPEECH_OFF% | %employer% settles down into his chair, laughing to himself as he does it.%SPEECH_ON%Don't be alarmed, sellsword, but they say ghosts are afoot! Yes, yes, the local peasants are poisoning my mornings with constant talk of ghosts and goblins. They say that these supposed creatures are turning the cemetery upside down, raiding the graves to enlarge their army or some such nonsense. Obviously, it's just the work of some spade-wielding men intent on robbing graves for jewelry. I've seen it before.%SPEECH_OFF%He looks down at his hands, briefly chuckling.%SPEECH_ON%Anyway, I can't just let it rest because these peasants won't get off my back about it. So, to ease them, there's... you. I need you to go to the cemetery and clear out any troublemakers you find. How you do that is up to you, but I'll go ahead and suggest a good steel, if you know what I mean...%SPEECH_OFF% | %employer%'s got a map of a cemetery on his desk. Half the plot squares appear to have been filled in with ink.%SPEECH_ON%Every square you see there has been robbed. Every night they come, and every night I can't quite seem to catch them. I'm at my wit's end here so I've decided to end this once and for all. I want you to go to that graveyard and kill every grave robbing fool you see. Got it?%SPEECH_OFF% | %employer%'s standing by his window, peering out while nursing a mug of mead. He doesn't really seem to be focused on anything in particular and even talks as if he couldn't care less about the conversation.%SPEECH_ON%Graverobbers are plundering the cemetery. Again. I'm not really asking much of you, sellsword, other than to go there and put an end to this foolish business. Go to that cemetery and kill every graverobber you see. Got it? Good.%SPEECH_OFF%}"
@@ -97,16 +37,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "Not interested."
 		de = ""
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_69.png[/img]{Crunching. Munching. The snicker-snacker of someone - or something - enjoying a good meal. As you step through the cemetery, you stumble upon a clearing filled with Nachzehrers. They're huddled over the remains of what appear to have been the graverobbers you were looking for. The hideous monsters slowly turn to you, their red eyes widening at the sight of fresh meat. | Tombstones fall over as a group of Nachzehrers clamber over them. They appear to have been having something of a feast, a few of them still gnawing on this arm or that leg, presumably the limbs of your supposed graverobbers. | You hear a shrill scream and quickly turn the corner of a mausoleum to find a Nachzehrer driving his teeth into the nape of a man's neck. The beast, blood filling his mouth so much as to pour from his nostrils, only glances up at you. Smaller Nachzehrers surround it, stepping forward to see to it that their next meal doesn't get away...}"
@@ -114,7 +50,7 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Approaching..."
@@ -154,7 +90,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_56.png[/img]{Having slain all the undead, you find a piece of cloth that glows purple in your hand. You're not sure what it is, but for some reason are drawn to keep it. %randombrother% thinks this is stupid, but he's not the one in charge. | After the battle, %randombrother% finds a shovelhead with what appears to be a symbol burned into it. He wonders if maybe %employer%, your employer, knows something about it. You agree, taking the scrap of metal with you to see if the local man can identify it. | With the monstrosities laid low, you sheath your sword and scour the battlefield. In your search, you find an odd talisman of crow feathers and cow leather. You pocket it, figuring %employer%, your employer, might know something about it.}"
@@ -162,11 +98,11 @@ local pairs = [
 	}
 	{
 		en = "Time to collect our pay."
-		de = ""
+		de = "Zeit, unsere Bezahlung abzuholen."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_63.png[/img]{Returning to %employer%, you quickly explain that there were no graverobbers, but instead a group of undead. He seems shocked, but when you produce the artifact you found he purses his lips and solemnly nods.%SPEECH_ON%That's... that's from %necromancer_location%. We thought we could ignore that place, but it appears I was wrong. Go there, sellsword, and end that ghoulish domain's terror once and for all!%SPEECH_OFF%The man lowers the theatrics a bit.%SPEECH_ON%Oh, and I'm prepared to pay you another %reward_completion% crowns in addition to the %reward_completion% crowns for the original job, of course.%SPEECH_OFF% | You find %employer% in his study, solemnly sipping on a goblet.%SPEECH_ON%I've already heard the news. The dead are walking, oh, it's ghastly to even say it!%SPEECH_OFF%You nod and produce the artifact you found in the cemetery.%SPEECH_ON%You know anything about this?%SPEECH_OFF%The man glances at it as if he already knew you had it.%SPEECH_ON%Aye, that belongs to %necromancer_location%. We thought we could ignore the horror coming from there but... well, look. Maybe you can go there? Maybe you can destroy %necromancer_location% and set us free from its terror? Here's your original payment, as agreed upon, but if you help us with %necromancer_location% you'll get another %reward_completion% crowns. Does that sound good to you?%SPEECH_OFF% | You walk into %employer%'s room and slam the artifact down on his desk. He slaps it away with his hand.%SPEECH_ON%Where did you get that?%SPEECH_OFF%Pointing a finger at it, you press the man.%SPEECH_ON%Did you know about the undead in the cemetery?%SPEECH_OFF%He sheepishly looks away, then nods.%SPEECH_ON%Yes... I knew. They, and that artifact, come from %necromancer_location%. Some kind of dark sorcerer dwells there and he's been giving us these... problems for a while now. Please, could you go there and destroy it? Here's your payment for the original contract, but you will be compensated greatly for ridding us of that damned.. whatever he is. Let's say... another %reward_completion% crowns?%SPEECH_OFF% | You explain to %employer% that there were no graverobbers at the cemetery, nor humans of any sort for that matter. Before he can speak, you produce the artifact, holding it in the light so he can see. He quickly backs away.%SPEECH_ON%Put that down!%SPEECH_OFF%Like a voice of fire, his shout turns the artifact alight and it burns painlessly out of your very fingertips, only swirling ash all that remains. %employer% puts his head in his hands.%SPEECH_ON%It's from %necromancer_location%. A... necromancer lives there, a puppeteer that holds the strings to make the dead arise. Please, mercenary, go there and destroy it. We will be so gracious...%SPEECH_OFF%He pauses to produce a satchel of crowns.%SPEECH_ON%This is for what we originally agreed upon. But if you kill that horrid man at %necromancer_location% there will be another %reward_completion% crowns waiting for you on your return.%SPEECH_OFF% | You present the artifact you found in the cemetery. %employer% gasps at the very sight of it, but his expression quickly turns to one of somber acceptance.%SPEECH_ON%I'll be honest with you, sellsword. There is a necromancer who lives in %necromancer_location% not far from here.%SPEECH_OFF%He procures a satchel of crowns and hands it over to you.%SPEECH_ON%That is for the original job. However, I will offer another %reward_completion% crowns, everything we can muster, if you go and kill that evil man right now.%SPEECH_OFF%He leans back, looking very hopeful that you'll accept these new terms.}"
@@ -187,8 +123,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_57.png[/img]{The location is as gruesome as you imagined, an affair with the irreproachable, the acme of profligate putridity. You haven't yet spotted the necromancer so it'd be best if you make your advance most carefully... | %necromancer_location% is right where %employer% said it would be. You find a trail of bones leading the way. Some of them are still ripe with flesh, perhaps half-borne necromantic mistakes that didn't quite make it from death to undeath. Ignoring the horrors, you begin planning your attack... | A place like %necromancer_location% is so overgrown with tall grass, weeds, and blackened trees that it needn't even have a 'keep out' sign. But it does anyway. It comes in the form of a skeletonized puzzle, a horror of bones patched together from all manner of man and beast, glaring from a crucifix to ward off any would-be adventurers. Slugs crawl through its eye sockets and arteries of army ants pulsate along its limbs.\n\n %randombrother% walks up, a little perturbed at the sight, and asks how you wish to attack. | First you find a rodent, limbs splayed, each little hand or foot nailed with a pin to a wooden board. Then there's the dog, its head replaced by a cat's. You swear the monstrosity moved when you approached, but maybe you're just seeing things. And then... the people. You've no words to describe what's happened to them, but it is a towering wonder of gore, an acme of atrocity.\n\n%randombrother% steps to your side.%SPEECH_ON%Let's put an end to this madman.%SPEECH_OFF%Aye, let's. The question is, how first to attack?}"
@@ -212,7 +148,7 @@ local pairs = [
 	}
 	{
 		en = "Crowns well deserved."
-		de = ""
+		de = "Wohlverdiente Kronen."
 	}
 	{
 		en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes you into his room.%SPEECH_ON%Did you kill them all? Is it secure?%SPEECH_OFF%You shrug. %SPEECH_ON%Nobody'll be digging up graves anytime soon.%SPEECH_OFF% | You find %employer% nestled into his chair, holding a candlelight close to a well-worn scroll. He talks without looking up.%SPEECH_ON%My problem, did you take care of it?%SPEECH_OFF%You nod.%SPEECH_ON%I wouldn't be standing here if I hadn't.%SPEECH_OFF%%employer% tips a hand to the corner of his desk.%SPEECH_ON%Your payment. %reward_completion% crowns, as agreed upon.%SPEECH_OFF% | %employer%'s talking to some of his men when you return to his room. He parts them and asks you of the task. You report that it's again safe to bury %townname%'s loved ones. %employer% smiles.%SPEECH_ON%Good. Good. Your payment.%SPEECH_OFF%He snaps his fingers and one of the men steps forward, handing you a satchel. There's %reward_completion% crowns in it, as promised.}"
@@ -228,7 +164,7 @@ local pairs = [
 	}
 	{
 		en = "Damn this!"
-		de = ""
+		de = "Verdammt noch mal!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_63.png[/img]{%employer% purses his lips.%SPEECH_ON%You've put me in an odd spot, mercenary. You tell me the graverobbers are taken care of, yet... I have no proof. Usually, dead men leave a lot of proof. Especially ones hastily slain before their time.%SPEECH_OFF%He shrugs.%SPEECH_ON%I'll pay you half. And you'll take that and then leave. Next time, bring proof. If you're lying... well, I'll figure that out on my own.%SPEECH_OFF% | You return to find %employer% tending to his garden.%SPEECH_ON%Sometimes I plant for one vegetable, and yet what springs forth but another entirely? How does that happen? Did I fool myself? Are you trying to fool me? You say the graverobbers are dead, but my men have scouted the graveyard and have found no such evidence. They also haven't found the graverobbers, and please...%SPEECH_OFF%He holds up a hand.%SPEECH_ON%Don't try and tell me that you did this or that with their bodies. So this is what we're going to do, sellsword. I'm going to pay you half and then I'm going to sit here and wonder if you lied to me. Sound good? Good.%SPEECH_OFF% | %employer% smiles as you tell him his problem has been taken care of.%SPEECH_ON%That's good news. Unfortunately, my men scouted the cemetery and found no evidence of our dead graverobbers. An interesting development, I'm sure, but I'm not going to hold you here while I figure out what, exactly, happened there. So... I'll be paying you half. Next time, bring me proof. Or... don't lie. I'm not sure which applies to you here.%SPEECH_OFF%}"
@@ -236,12 +172,6 @@ local pairs = [
 	}
 	{
 		en = "Hrm."
-		de = ""
-	}
-	{
-		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() / 2 + "[/color] Crowns"
-		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()/2>[/color] Crowns"
 		de = ""
 	}
 ]

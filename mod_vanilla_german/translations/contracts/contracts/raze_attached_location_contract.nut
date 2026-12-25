@@ -7,68 +7,20 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		// "Raze " + this.Flags.get("DestinationName") + " near " + this.Flags.get("SettlementName")
 		mode = "pattern"
 		en = "Raze <this.Flags.get(DestinationName)> near <this.Flags.get(SettlementName)>"
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Betrayal2"
-		de = ""
-	}
-	{
-		en = "Done"
-		de = ""
-	}
-	{
-		en = "Betrayal1"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
 		// "Return to " + this.Contract.m.Home.getName()
 		mode = "pattern"
-		en = "Return to <this.Contract.m.Home.getName()>"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
-	}
-	{
-		en = "Failure1"
-		de = ""
+		en = "Return to <town:str>"
+		de = "Kehre nach <town> zurück"
 	}
 	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		// Text = "[img]gfx/ui/events/event_61.png[/img]{%employer% throws back his silken sleeves and cracks his knuckles.%SPEECH_ON%I hope I can entrust you with a most delicate matter as my family cannot be connected to what I am about to tell you.%SPEECH_OFF%You nod as though a sellsword is often asked to keep a secret. The man continues.%SPEECH_ON%The town of %settlementname% is too weak to protect itself and the people are clamoring for protection from brigands. We, the house of %noblehousename%, are the only ones who can truly offer the safety they seek. Unfortunately, the local council is too blind to see this. They are convinced they can guard their people themselves. Let us prove them wrong.\n\n I want you to burn the %location% close to %settlementname% to the ground and kill the peasantry there. Make it look like brigands did it. I\'m sure you are familiar with their work. Now...%SPEECH_OFF%%employer% leans in close.%SPEECH_ON%...let me be very clear and I need you to listen very closely. There must be no survivors that could tell who really attacked them. None! Understand? Good. Return to me once the deed is done.%SPEECH_OFF% | %employer% stares at a pile of scrolls before angrily swiping them off his table in a flurry of papery madness.%SPEECH_ON%The councilmen of %settlementname% think they can protect their little town from brigands, but I know they can\'t. I know they need my protection! And I offered it at such a reasonable price...%SPEECH_OFF%He calms down just long enough to glance at you.%SPEECH_ON%I got it. I know what to do. You... you\'re familiar with a brigand\'s doings, yes? Of course. So how about you... go to %location% outside of %settlementname% and... do what a brigand what do. Of course, make it actually look like a brigands doing... after that, surely the town will contract me to protect them! And then they will be safe!%SPEECH_OFF% | %employer% has his hands tented, the tips of them pressed against his forehead. He lets out a long sigh.%SPEECH_ON%I\'ve tried to deal with these people of %settlementname% for quite some years now, but I\'m beginning to think I\'ll have to take drastic measures to get what I want. The council there won\'t pay me to protect their village because they think they can do it themselves. They say that they\'ve been safe from harm for quite some time now. So what if... they weren\'t? What if you were to go in there, dressed as a brigand of course, and teach them that without the aid of %noblehousename% nobody is safe! Of course, you mustn\'t tell anyone of our little talk here... What say you, mercenary?%SPEECH_OFF% | %employer%\'s staring out the window as you settle into a seat.%SPEECH_ON%Stand up, sellsword. I don\'t like to whisper down, it gets me to raise my voice and with what I\'m about to tell you I don\'t think I want to be doing that.%SPEECH_OFF%You stand up and lend your ear.%SPEECH_ON%%settlementname% has refused my offer of protection. They\'ve decided to go it alone. Not only are they not paying %noblehousename%, but they\'re besmirching our name. If this village refuses our protection, what will others do? I need you to take the \'part\' of a brigand, go there, and teach them what it is to go in this world without %noblehousename% by your side! Of course, discretion is of the utmost importance. Nothing I\'ve said here must leave this room.%SPEECH_OFF% | %employer%\'s rubbing an apple raw, peeling back the rind with the grit of his thumb.%SPEECH_ON%My father used to tell me, if you don\'t have a name that raises respect just by its sound, then you have no name at all. Unfortunately, %settlementname% does not respect the name of %noblehousename%. They\'ve refused my offers of protection and have insulted my family. I want you to pay them back for this. I want you to go there, not as mercenaries but as brigands, and show them what happens in a world without %noblehousename%\'s protection. Of course, you must be thorough, sellsword. You mustn\'t tell anyone of what we say in this here room.%SPEECH_OFF%}",
@@ -81,16 +33,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{That's not our line of work. | That's not for the %companyname%.}"
 		de = ""
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_16.png[/img]{You reach the %location%. Peasants are out and about just as you figured. This will be like spearing fish in a barrel. Now the only question is: how do you want to approach? | %location% is a little more serene than you thought it'd be. A few peasants mosey about, chucking sickles and hoes around as they banter about this or that. You hear them barking with laughter over a joke. What a shame the rest of their day won't be nearly as funny. | You pass through some tall weeds to get a good look at %location%. There are a few peasants walking about, completely oblivious to the cat-like destruction stalking through the grass just outside their little hamlet. Scanning the area, you begin to plot your next move. | %location% is quiet, a little too quiet for a place targeted for destruction. You shake your head at the cruelty of this world, but then remind yourself that this is a job you're going to be getting well paid for. That makes it a little easier. | Killing peasants was never really your forte. Not that you couldn't do it, but the simplicity of it always rubbed you the wrong way. Like killing a legless dog, or stepping on a blind frog. But nobody ever paid you much to put a mutt to sleep. How ironic that these peasants would have been safer as mongrels than humans.}"
@@ -110,7 +58,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_02.png[/img]{The slaughter was a success. You take torches to the place and leave it in smoldering ruin. | A copper smell lingers in the air as you step over and around the bodies of peasants. You nod at your handiwork then look to %randombrother% and give the order.%SPEECH_ON%Burn it all.%SPEECH_OFF% | They put up a little more of a fight than expected, but ultimately you slayed them all. Or, at least, you hope you did. Not wanting to go half-assed on this, you proceed to set fire to every building in sight. | You've brought ruin to the %location%. Its inhabitants are slain, and its buildings set ablaze. A good day's work by any sellsword's summation. | The dead are everywhere and the fresh, sweet smell of their passing is already turning sour. Not one to linger in a stench, you quickly set the %location% ablaze and depart. | ...and so the 'resistance' is put down. A few bodies here, a few there. You hope you got them all. All that's left to do is burn everything to ashes and make your leave. | Well, this is what you came here for. You have a few men display the dead bodies in a manner that you find 'informative', and then have a few other sellswords take torches to every building in sight.}"
@@ -126,7 +74,7 @@ local pairs = [
 	}
 	{
 		en = "To arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "Defend"
@@ -142,7 +90,7 @@ local pairs = [
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_61.png[/img]{You return to %employer% and tell him the news. He sits back and nods.%SPEECH_ON%All of them?%SPEECH_OFF%You look around.%SPEECH_ON%You heard anybody come by?%SPEECH_OFF%%employer% smiles and shakes his head.%SPEECH_ON%Only news of some terrible event, of course. Damned brigands.%SPEECH_OFF%He snaps his fingers and a man seemingly steps out of the darkness to pay you your reward. | %employer% welcomes your return, giving you a drink. He smiles warmly for a man who has just ordered the slaughter of peasants.%SPEECH_ON%I hear news on the wind that %location% has been brought to ruin.%SPEECH_OFF%You nod.%SPEECH_ON%Brigands, huh?%SPEECH_OFF%%employer% grins. He hands you a satchel of crowns.%SPEECH_ON%Brigands indeed.%SPEECH_OFF% | With %location% destroyed, you return to tell %employer% of the news. There's a few locals standing alongside him, so you turn the 'news' that 'brigands' have attacked the place. He nods, concerned, but with a slick sleight of hand slips you a satchel of crowns. He then turns to the locals and says something must be done about a brigand problem... | You tell %employer% of your successes. He smiles and then calls a crowd of commoners to him. He announces that 'brigands' have destroyed %location% and that he'll have to raise taxes to take care of this newfound problem. When he's finished talking, he turns and slides a satchel of crowns into your coat. | You enter %employer%'s abode. There's a woman by his side sobbing. When you look at him, he shakes his head. Nodding, you tell him of the 'news.'%SPEECH_ON%Uh... brigands... have destroyed %location%.%SPEECH_OFF%%employer% nods solemnly.%SPEECH_ON%Yes, yes I know. The widow here has told me everything. Tragic news. Very tragic.%SPEECH_OFF%One of the man's employees hands you a satchel of crowns as you leave.}"
@@ -155,8 +103,8 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_61.png[/img]{You enter %townname% to find a number of familiar peasants standing around %employer%. Fearing they'll recognize you, you stay out of sight. They cry out that brigands have destroyed %location%. %employer% looks concerned.%SPEECH_ON%Have they? Oh, that's awful! I will look into this. Fear not, people, I will protect you!%SPEECH_OFF%Just as the man finishes, one of his guards slips you a satchel of crowns. | You enter %employer%'s abode to find a number of bloodied peasants standing around his desk. You stay hidden as they finish their talk and leave. %employer% waves you in.%SPEECH_ON%Brigands. They said brigands did it. Perfect. Your payment is in the corner.%SPEECH_OFF% | %employer% greets your return with a smile.%SPEECH_ON%There were survivors.%SPEECH_OFF%He waves off your concern.%SPEECH_ON%They think brigands were responsible. A simple raid by vagabonds. You have nothing to worry about. Your payment...%SPEECH_OFF%He slides a satchel across his desk. You take it and nod.%SPEECH_ON%Good doing business with you.%SPEECH_OFF% | %employer% slaps a scroll down on his desk as you enter.%SPEECH_ON%You left some of them alive! But... it's alright. They think brigands were responsible.%SPEECH_OFF%You put a hand to your sword's hilt and glance at one of %employer%'s guards.%SPEECH_ON%I still expect to be paid in full.%SPEECH_OFF%%employer% waves his hand to his desk where a satchel is.%SPEECH_ON%Of course. But next time I ask you to do something, I expect you to do it in full, understand?%SPEECH_OFF% | A throng of peasants have circled %employer%. You briefly wonder if they are about to lynch the man, but instead he sends them off. As he watches them turn a corner, he explains that they are survivors from %location%. Before you can say another word, the man waves off your concern.%SPEECH_ON%They still think brigands were responsible, but I'm not happy about this result. This could have gone very bad for us. For me, I mean.%SPEECH_OFF%You nod and ask if you want these few survivors killed, just to be sure. %employer% shakes his head.%SPEECH_ON%No, no need for that. Here is your payment as promised, sellsword. Next time, though, do be sure to follow my orders.%SPEECH_OFF%}"
@@ -180,18 +128,6 @@ local pairs = [
 		// this.Contract.m.Destination.getSettlement().getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationAttacked, "Raided " + this.Flags.get("DestinationName"));
 		mode = "pattern"
 		en = "Raided <this.Flags.get(DestinationName)>"
-		de = ""
-	}
-	{
-		en = "location"
-		de = ""
-	}
-	{
-		en = "settlementname"
-		de = ""
-	}
-	{
-		en = "noblehousename"
 		de = ""
 	}
 ]

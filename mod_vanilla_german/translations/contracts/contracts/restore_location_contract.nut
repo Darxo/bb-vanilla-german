@@ -7,84 +7,20 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Offer"
-		de = ""
-	}
-	{
 		en = "Secure the ruined %location% near %townname%"
 		de = ""
 	}
 	{
-		en = "Intro"
-		de = ""
-	}
-	{
-		en = "Task"
-		de = ""
-	}
-	{
-		en = "Overview"
-		de = ""
-	}
-	{
-		en = "Running"
-		de = ""
-	}
-	{
-		en = "Victory"
-		de = ""
-	}
-	{
-		en = "Failure2"
-		de = ""
-	}
-	{
-		en = "Empty"
-		de = ""
-	}
-	{
-		en = "Refugees1"
-		de = ""
-	}
-	{
-		en = "Spiders"
-		de = ""
-	}
-	{
-		en = "Bandits"
-		de = ""
-	}
-	{
 		en = "Return to %townname%"
-		de = ""
-	}
-	{
-		en = "Success1"
-		de = ""
-	}
-	{
-		en = "Escort"
-		de = ""
+		de = "Kehre nach %townname% zurück"
 	}
 	{
 		en = "Escort workers to the %location% near %townname%"
 		de = ""
 	}
 	{
-		en = "Failure1"
-		de = ""
-	}
-	{
-		en = "Return"
-		de = ""
-	}
-	{
-		en = "Success2"
-		de = ""
-	}
-	{
 		en = "Negotiations"
-		de = ""
+		de = "Verhandlungen"
 	}
 	{
 		en = "[img]gfx/ui/events/event_20.png[/img]{%employer% offers some bread and beer, and seems happy to avail himself. After some smalltalk on how you like %townname%, he gets to the point.%SPEECH_ON%This region has been prosperous before, but many of our assets have been pillaged, burned or taken over by brigands. We need you to go to the %location% outside of %townname% and clear it of any occupants so that we can safely send materials there and have our craftsmen rebuild what we once had.%SPEECH_OFF%He leans over the table and looks firmly at you.%SPEECH_ON%Are you willing to assist us in this endeavor?%SPEECH_OFF% | %employer% takes a bite of an apple then tosses the rest to you. Catching it, you look at the man, not entirely sure what to do with it. When he says nothing, you take a bite and toss it back, thanking him.%SPEECH_ON%No problem, sellsword. Today's a decent day, although, obviously, I need something from you. The %location% outside of %townname% is, I believe, host to a group of brigands. All I need you to do is go there and clear the out so that I can restore the place to its former, crimeless glory. Does that suit your... interests?%SPEECH_OFF% | %employer% sighs as he drops a scroll from his fingers as though its news weighted it so heavily.%SPEECH_ON%We're not getting enough crowns from %townname%, and I believe it's because brigands may have taken over the %location%. That's not entirely confirmed... I really should follow the news of my people better, but you know how it is.%SPEECH_OFF%You shrug.%SPEECH_ON%Anyway, I want you to go there, find the problem, and then report back to me for further instruction. Sounds simple enough, right?%SPEECH_OFF% | Leaning forward in his chair, %employer% points to a map he's got sprawled out across his desk.%SPEECH_ON%The %location% outside of %townname% has been destroyed by brigands. Now, sellsword, I need your services to take the territory back and help me restore it to its former glory or whatever it is I tell the peasants these days. Are you interested?%SPEECH_OFF% | %employer% sighs, his breath leaving him one way, and his body sinking into his chair the other.%SPEECH_ON%I used to visit the %location% when I was a kid. It was such a prosperous place, but now it lay in ruin thanks to some vagabonds. Obviously, I'm not talking to you just to reminisce. I need you to go there and take it back! Kill those brigands and then report back to me immediately. Does this simple task interest you?%SPEECH_OFF% | %employer% kicks his feet up on his desk, knocking an empty goblet over.%SPEECH_ON%The peasants are at it again. Bugging me. They say the %location% outside of %townname% has been destroyed. I don't ordinarily take the fools at their word, but a few of my councilmen seem to have confirmed the news. So now I gotta do something about it.%SPEECH_OFF%He swings a finger at you, smiling as he does it.%SPEECH_ON%That's where you come in. Go to the %location%, kill those unruly vagabonds, then report back to me. How's that sound to you?%SPEECH_OFF%}"
@@ -95,16 +31,12 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Negotiation"
-		de = ""
-	}
-	{
 		en = "{This doesn't sound like our kind of work. | I don't think so.}"
-		de = ""
+		de = "{Das klingt nicht nach unserer Art von Arbeit. | Eher nicht.}"
 	}
 	{
 		en = "As you approach..."
-		de = ""
+		de = "Beim Näherkommen ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_71.png[/img]{Arriving at the %location%, you have the men fan out and slowly creep into the area. You march in yourself, carefully weaving your way toward the buildings whose windows whistle as a spurting wind comes through. Investigating further, there doesn't appear to be anyone here. Not even evidence that they'd just left, either. You gather your men and head back to inform %employer%. | %location% is surprisingly empty. You mosey about one of the homes, picking up dusted cups and flipping over straw beds, but find neither insect nor man. The place has been wholly abandoned. You head back to tell %employer% of the news. | A deerscare nods and tips at the edge of %location%, its wooden chiming the only thing around that seems to be alive. If anyone was living here, they left a long time ago. Buildings stand empty. Hollowed out. You can tell just by looking at them that no one is inside. The old gods themselves could destroy this place and not a single person would know or care. Sad. Best let %employer% know of the 'good' news. | %location%'s abandoned, just as you figured, but there is not a bandit or vagabond in sight. You can't blame them for not wanting the place: even though there's few buildings around, everything about them make you on edge. Old, frail... haunted? As though they were home to immeasurable crimes. Maybe %employer%'s workers will tear them down and start anew. | Not a bandit is to be found at %location%. Half the buildings are destroyed while the other half stand empty and abandoned. A few of %employer%'s workers could probably get this place into shape so you'd best go inform him. | You find a weathervane stuck in the mud and a cow carcass beside it. A pig pen is layered with fresh green grass. One of the buildings has been verdantly painted by a crawl of vines. The cemetery's markings are tilted and some flat on the ground. You find a shovel and a hole beside it. Water's filled the unused grave and there blue birds are bathing. You wonder if this place would be best left as is, but it's not your place to wonder. You head back to inform %employer% on the state of things. | You enter the %location% and have the men fan out and start searching the buildings. Not one to leave an investigation entirely to a bunch of sellswords, you enter a nearby home. The door peels open and almost immediately your foot kicks through a pile of pots and pans left on the earthen floor. Trudging in, you spot a few dead mice in the corner of the place, their skeletons still in a state of scurrying, and adjacent to them is a dead cat. There's a bird nest in the rafters. Yellowed eggs wink their shelled hoods, but you have yet to see much less hear a bird.\n\n%randombrother% comes in through the door and says nothing has been found. If brigands were here, they left long ago. You tell the mercenary to gather the men as it is time to report your findings to %employer%.}"
@@ -120,7 +52,7 @@ local pairs = [
 	}
 	{
 		en = "To Arms!"
-		de = ""
+		de = "Zu den Waffen!"
 	}
 	{
 		en = "[img]gfx/ui/events/event_110.png[/img]{The white limply twisting in the wind from the abodes of %location% looks like smoke, but the buildings are untouched. As you near the dwellings, pairs upon pairs of red eyes flare in the dark of their windows. The webknechts scuttle forth, their spiny legs clattering on the slats of wood and scratching the corrugated rooftops, the mass of black bodies fluttering out the window frame like the flakes of a smoldered dandelion. | You find %location% deserted, but there's a silky white film frosting every corner of the place, tendrils of it twisting limply in the wind. %randombrother% touches a tip of one and it stretches back with his arm and he has to cut himself free. Looking back ahead, you see the webknechts rushing toward you, their spiny legs scissoring as they cross ground with frightening speed, their mandibles clattering with hunger.}"
@@ -135,15 +67,7 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Refugees2"
-		de = ""
-	}
-	{
 		en = "These people have nowhere to go. Just... leave them be."
-		de = ""
-	}
-	{
-		en = "Refugees3"
 		de = ""
 	}
 	{
@@ -170,7 +94,7 @@ local pairs = [
 	}
 	{
 		en = "After the battle..."
-		de = ""
+		de = "Nach dem Kampf ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_71.png[/img]{The battle is over and %location% has been secured. It's time to return to %employer%. | You look over the battle and nod, happy to still have a head upon your shoulders with which to nod with. Time to return to %employer%. | As rough a fight as there can be, you gather the men and ready a return to %employer%. | The fight over, you assess the scene and ready a report. %employer% will want to know everything which has happened here.}"
@@ -186,11 +110,11 @@ local pairs = [
 	}
 	{
 		en = "Time to get paid."
-		de = ""
+		de = "Zeit für unsere Bezahlung."
 	}
 	{
 		en = "On your return..."
-		de = ""
+		de = "Bei deiner Rückkehr ..."
 	}
 	{
 		en = "[img]gfx/ui/events/event_98.png[/img]{%employer% glances at you as enter.%SPEECH_ON%So is it clear?%SPEECH_OFF%You nod. %employer% gets up and gives you instructions: you're to take a troop of builders back to the %location% so that they can rebuild it. | %employer% listens to your report and nods.%SPEECH_ON%I have a group of men going back to the %location% so that they can rebuild it. I need you to escort them. Got it? Good.%SPEECH_OFF% | Rolling up some scrolls, %employer% gives you your next instruction.%SPEECH_ON%I've got a gang of men going back there to rebuild the place. A lot of crowns are involved here, so I need you to make sure those men get there in one piece. After that, come back and get your pay.%SPEECH_OFF% | %employer% sits back after listening to your report. He's sipping a goblet of cobra wine.%SPEECH_ON%News?%SPEECH_OFF%You tell him that the area has been cleared out. The man swigs the rest of the drink in one go and sets the cup down.%SPEECH_ON%Good... good. Now take a gang of my workers back there to help rebuild. Once they are finished, come back for your payday.%SPEECH_OFF% | %employer% sits back as you enter.%SPEECH_ON%I take it by your return that the %location% has been cleared, yes?%SPEECH_OFF%You confirm what the man wants to hear. He seems happy, though your job is not yet finished: %employer% wants you to take a gang of workers back to the area to help rebuild and resettle it. Once they're there safe and sound, return to him for payment.}"
@@ -206,7 +130,7 @@ local pairs = [
 	}
 	{
 		en = "Easy crowns."
-		de = ""
+		de = "Leicht verdiente Kronen."
 	}
 	{
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, "Helped rebuild a " + this.Contract.m.Location.getRealName());
@@ -217,12 +141,12 @@ local pairs = [
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() + "[/color] Crowns"
 		mode = "pattern"
-		en = "You gain [color=<this.Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()>[/color] Crowns"
-		de = ""
+		en = "You gain <n:val_tag> Crowns"
+		de = "Du erhältst <n> Kronen"
 	}
 	{
 		en = "After the battle"
-		de = ""
+		de = "Nach dem Kampf"
 	}
 	{
 		en = "[img]gfx/ui/events/event_60.png[/img]{The building trek is in ruin and any hope to salvage %location% is lost. At least for the time being.}"
@@ -230,7 +154,7 @@ local pairs = [
 	}
 	{
 		en = "Darn it!"
-		de = ""
+		de = "So ein Mist!"
 	}
 	{
 		en = "Failed to protect a building trek"
@@ -254,10 +178,6 @@ local pairs = [
 		// party.setDescription("A caravan of workers and building materials from " + this.m.Home.getName() + ".");
 		mode = "pattern"
 		en = "A caravan of workers and building materials from <this.m.Home.getName()>."
-		de = ""
-	}
-	{
-		en = "location"
 		de = ""
 	}
 ]
