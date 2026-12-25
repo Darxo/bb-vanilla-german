@@ -448,7 +448,7 @@ local pairs = [
 	}
 	{
 		en = "A heavy and extraordinarily well crafted mail hauberk with added mail mittens and a padded undercoat. Only a true master could craft an armor like this."
-		de = "Ein schwerer und außergewöhnlich gut gearbeiteter Kettenpanzer mit Kettenhandschuhen und gepolsterter Unterkleidung. Nur ein wahrer Meister kann eine solche Rüstung fertigen."
+		de = "Ein schwerer und außergewöhnlich gut verarbeiteter Kettenpanzer mit Kettenhandschuhen und gepolsterter Unterkleidung. Nur ein wahrer Meister kann eine solche Rüstung fertigen."
 	}
 	// FILE: armor.zip/data_001/scripts/items/armor/lamellar_harness.nut
 	{

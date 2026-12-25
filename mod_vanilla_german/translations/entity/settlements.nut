@@ -22,7 +22,7 @@ local pairs = [
 	}
 	{
 		en = "This armorer's workshop is the right place to look for well-made and durable protection"
-		de = "In der Werkstatt dieses Rüstungsschmieds findet man gut gearbeiteten und haltbaren Schutz"
+		de = "In der Werkstatt dieses Rüstungsschmieds findet man gut verarbeitete und haltbare Rüstungen, Helme und Schilde"
 	}
 	// FILE: entity.zip/data_001/scripts/entity/world/settlements/buildings/barber_building.nut
 	{
@@ -154,7 +154,7 @@ local pairs = [
 	}
 	{
 		en = "A weaponsmith's workshop displaying all kinds of well crafted weapons"
-		de = "Die Werkstatt eines Waffenschmieds, voller gut gearbeiteter Waffen aller Art"
+		de = "Die Werkstatt eines Waffenschmieds, voller gut verarbeiteter Waffen aller Art"
 	}
 	// FILE: entity.zip/data_001/scripts/entity/world/settlements/city_state.nut
 	{

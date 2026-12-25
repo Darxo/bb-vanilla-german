@@ -68,7 +68,7 @@ local pairs = [
 	}
 	{
 		en = "Bows can not be fired and crossbows not be reloaded while engaged in melee."
-		de = "Wer im Nahkampf verwickelt ist, kann keinen Bogen abschießen und keine Armbrust nachladen."
+		de = "Wer in einen Nahkampf verwickelt ist, kann keinen Bogen abschießen und keine Armbrust nachladen."
 	}
 	{
 		en = "Bows perform better against unarmored targets."
@@ -679,7 +679,7 @@ local pairs = [
 	}
 	{
 		en = "The Handgonne takes a whole turn to reload - unless your character has the 'Crossbows & Firearms Mastery' perk."
-		de = "Die Handbüchse nachzuladen dauert einen ganzen Zug - es sei denn, der Schütze hat das Talent 'Armbrust- & Feuerwaffen-Meister'."
+		de = "Die Handbüchse nachzuladen, dauert einen ganzen Zug - es sei denn, der Schütze hat das Talent 'Armbrust- & Feuerwaffen-Meister'."
 	}
 	{
 		en = "The Handgonne is a ranged weapon that can hit up to 6 targets with a single attack, but has less range than either bows or crossbows."
@@ -707,7 +707,7 @@ local pairs = [
 	}
 	{
 		en = "Smoke Pots can be used for a safe retreat even if your men are already locked in melee."
-		de = "Mit Rauchbomben gelingt der Rückzug auch dann, wenn deine Männer schon im Nahkampf verwickelt sind."
+		de = "Mit Rauchbomben gelingt der Rückzug auch dann, wenn deine Männer schon in einen Nahkampf verwickelt sind."
 	}
 	{
 		en = "Mortars of the city states can only fire if an engineer is next to them to operate them."

@@ -379,7 +379,7 @@ local pairs = [
 		skip_unmatched = true // joined at runtime, the extractor skips it
 		mode = "pattern"
 		en = "Assorted tools and supplies to keep your weapons, armor, helmets and shields in good condition. One point is required to repair 15 points of item condition. Running out of supplies may result in weapons breaking in combat and will leave your armor damaged and useless.\n\nRepairing all your equipment will take <hours:val_tag> hours and requires <parts:val_tag> tools and supplies.  You can carry <max:val> units at most."
-		de = "Verschiedene Ersatzteile, um deine Waffen, Rüstungen, Helme und Schilde in gutem Zustand zu halten. Mit 1 Ersatzteil lassen sich 15 Punkte Haltbarkeit reparieren. Gehen sie aus, können Waffen im Kampf zerbrechen, und deine Rüstungen bleiben beschädigt und nutzlos.\n\nDeine gesamte Ausrüstung zu reparieren dauert <hours> Stunden und kostet <parts> Ersatzteile. Du kannst höchstens <max> Einheiten tragen."
+		de = "Verschiedene Ersatzteile, um deine Waffen, Rüstungen, Helme und Schilde in gutem Zustand zu halten. Mit 1 Ersatzteil lassen sich 15 Punkte Haltbarkeit reparieren. Gehen sie aus, können Waffen im Kampf zerbrechen, und deine Rüstungen bleiben beschädigt und nutzlos.\n\nDeine gesamte Ausrüstung zu reparieren, dauert <hours> Stunden und kostet <parts> Ersatzteile. Du kannst höchstens <max> Einheiten tragen."
 	}
 	{
 		en = "Tools and Supplies"
@@ -1616,7 +1616,7 @@ local pairs = [
 	}
 	{
 		en = "This armorer's workshop is the right place to look for well-made and durable protection. Damaged equipment can also be repaired here for a price."
-		de = "In der Werkstatt dieses Rüstungsschmieds findest du gut gearbeiteten und haltbaren Schutz. Gegen Bezahlung wird hier auch beschädigte Ausrüstung repariert."
+		de = "In der Werkstatt dieses Rüstungsschmieds findest du gut verarbeitete und haltbare Rüstungen, Helme und Schilde. Gegen Bezahlung wird hier auch beschädigte Ausrüstung repariert."
 	}
 	{
 		en = "Leave this screen and return to the previous one."

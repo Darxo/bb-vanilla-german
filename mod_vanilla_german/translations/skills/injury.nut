@@ -141,7 +141,7 @@ local pairs = [
 	}
 	{
 		en = "An unlucky hit crushed a finger, making it painful to maintain a firm grip."
-		de = "Ein unglücklicher Treffer hat einen Finger zerquetscht. Fest zuzugreifen tut weh."
+		de = "Ein unglücklicher Treffer hat einen Finger zerquetscht. Fest zuzugreifen, tut weh."
 	}
 	// FILE: injury.zip/data_001/scripts/skills/injury/crushed_windpipe_injury.nut
 	{

@@ -391,7 +391,7 @@ local pairs = [
 	}
 	{
 		en = "As any veteran of the Battle of Many Names can attest, to fight an orc warrior is to fight a veritable wall of metal and flesh, seemingly impervious to even the most debilitating of blows. With this potion, now you can be that wall!"
-		de = "Jeder Veteran der Schlacht der Vielen Namen kann bezeugen: Gegen einen Ork Krieger zu kämpfen heißt, gegen eine Wand aus Metall und Fleisch zu kämpfen, der selbst die schwersten Schläge nichts auszumachen scheinen. Mit diesem Trank kannst du nun selbst diese Wand sein!"
+		de = "Jeder Veteran der Schlacht der Vielen Namen kann bezeugen: Wer gegen einen Orkkrieger kämpft, steht vor einer Wand aus Metall und Fleisch, der selbst die schwersten Schläge kaum etwas anhaben. Mit diesem Trank kannst du nun selbst diese Wand sein!"
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]33%[/color] to resist the Dazed, Staggered, Stunned, Distracted, and Withered status effects"

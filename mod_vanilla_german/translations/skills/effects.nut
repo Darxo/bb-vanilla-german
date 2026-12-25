@@ -721,13 +721,13 @@ local pairs = [
 	}
 	{
 		en = "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole."
-		de = "Dieser Charakter ist von einem riesigen Tentakel umschlungen, der ihn immer näher an einen klaffenden Schlund zieht und ihn mit Haut und Haaren zu verschlingen droht."
+		de = "Dieser Charakter ist von einem riesigen Tentakel umschlungen, das ihn immer näher an einen klaffenden Schlund zieht und ihn mit Haut und Haaren zu verschlingen droht."
 	}
 	{
 		// text = this.m.Mode == 0 ? this.getDescription() : "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of [color=" + this.Const.UI.Color.NegativeValue + "]10[/color] hitpoints."
 		mode = "pattern"
 		en = "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of <v1:val_tag> hitpoints."
-		de = "Dieser Charakter ist von einem riesigen Tentakel umschlungen, der ihn immer näher an einen klaffenden Schlund zieht und ihn mit Haut und Haaren zu verschlingen droht. Der Tentakel drückt immer fester zu und kostet ihn jeden Zug <v1> Lebenspunkte."
+		de = "Dieser Charakter ist von einem riesigen Tentakel umschlungen, das ihn immer näher an einen klaffenden Schlund zieht und ihn mit Haut und Haaren zu verschlingen droht. Das Tentakel drückt immer fester zu und kostet ihn jeden Zug <v1> Lebenspunkte."
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]Unable to move[/color]"
@@ -1160,7 +1160,7 @@ local pairs = [
 		// text = this.getDescription() + (bonus > 0 ? " For forming a sturdy shieldwall with allies nearby, the defense is increased further." : "")
 		mode = "pattern"
 		en = "<desc:str> For forming a sturdy shieldwall with allies nearby, the defense is increased further."
-		de = "<desc>Er bildet mit Verbündeten in der Nähe einen festen Schildwall, was die Abwehr weiter erhöht."
+		de = "<desc> Er bildet mit Verbündeten in der Nähe einen festen Schildwall, was die Abwehr weiter erhöht."
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/skeleton_warrior_potion_effect.nut
 	{

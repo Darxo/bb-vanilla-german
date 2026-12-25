@@ -128,7 +128,7 @@ local pairs = [
 	}
 	{
 		en = "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here."
-		de = "Irgendso ein feiner, fetter Händler aus %settlement% wollte neulich bewaffnete Wachen anheuern. Tja, für den sterbe ich nicht, nein danke. Ich hab hier mein Haus und mein Weib."
+		de = "Irgend so ein feiner, fetter Händler aus %settlement% wollte neulich bewaffnete Wachen anheuern. Tja, für den sterbe ich nicht, nein danke. Ich hab hier mein Haus und mein Weib."
 	}
 	{
 		en = "If you're looking to fetch a good price for your trading goods, my friend, you should go to one of the large cities or castles and not some run-down poor village at world's ass."
@@ -344,7 +344,7 @@ local pairs = [
 	}
 	{
 		en = "I usually stand guard on the gate tower. To be honest, spitting down on some travellers is the only fun I get all day."
-		de = "Meistens stehe ich auf dem Torturm Wache. Ehrlich gesagt, Reisenden auf den Kopf zu spucken ist der einzige Spaß, den ich den ganzen Tag habe."
+		de = "Meistens stehe ich auf dem Torturm Wache. Ehrlich gesagt, Reisenden auf den Kopf zu spucken, ist der einzige Spaß, den ich den ganzen Tag habe."
 	}
 	{
 		en = "The mood amongst the garrison is pretty bad. They say that pay's been delayed a few times already and everyone's starting to lose patience."

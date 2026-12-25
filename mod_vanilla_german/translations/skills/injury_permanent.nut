@@ -174,7 +174,7 @@ local pairs = [
 	}
 	{
 		en = "This character has been to the other side. Faced with his own mortality, the experience of dying and coming back has left him a broken man."
-		de = "Dieser Charakter war schon auf der anderen Seite. Zu sterben und zurückzukehren hat ihm seine Sterblichkeit vor Augen geführt und ihn zu einem gebrochenen Mann gemacht."
+		de = "Dieser Charakter war schon auf der anderen Seite. Zu sterben und zurückzukehren, hat ihm seine Sterblichkeit vor Augen geführt und ihn zu einem gebrochenen Mann gemacht."
 	}
 	// FILE: injury_permanent.zip/data_001/scripts/skills/injury_permanent/weakened_heart_injury.nut
 	{

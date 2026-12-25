@@ -78,7 +78,7 @@ local pairs = [
 	}
 	{
 		en = "%name% banded with you outside a tavern. The first time you saw him he had scars running up his arms and across veins that would imply he should not still be living. But each morning it appears as though his scars move, slowly creeping in one direction: toward his forehead."
-		de = "%name% schloss sich dir vor einer Taverne an. Als du ihn zum ersten Mal sahst, zogen sich Narben seine Arme hinauf und quer über Adern, dass er eigentlich nicht mehr am Leben sein dürfte. Doch jeden Morgen scheint es, als hätten sich die Narben bewegt. Langsam kriechen sie alle in eine Richtung: auf seine Stirn zu."
+		de = "%name% schloss sich dir vor einer Taverne an. Als du ihn zum ersten Mal sahst, zogen sich Narben seine Arme hinauf und quer über so viele Adern, dass er eigentlich nicht mehr am Leben sein dürfte. Doch jeden Morgen scheint es, als hätten sich die Narben bewegt. Langsam kriechen sie alle in eine Richtung: auf seine Stirn zu."
 	}
 	// FILE: scenarios.zip/data_001/scripts/scenarios/world/deserters_scenario.nut
 	{
@@ -289,7 +289,7 @@ local pairs = [
 	}
 	{
 		en = "{Found on the streets, %name% never stood much of a chance. Being a beggar, it was physically easy to slap the chains on him, and socially no one would care. The Gilder cares not for those who do not work, and every day the man squandered without putting in his sweat he accrued a debt. Now it must be paid lest he taste that desert fire for eternity. He's actually healthier looking now than when you found him, though he never seems to thank you for this.}"
-		de = "{%name% wurde auf der Straße aufgelesen und hatte nie eine echte Chance. Einem Bettler die Ketten anzulegen war leicht, und kümmern würde es niemanden. Der Vergolder hat nichts übrig für die, die nicht arbeiten, und mit jedem Tag, den der Mann ohne einen Tropfen Schweiß vergeudete, wuchs seine Schuld. Jetzt muss er sie begleichen, sonst kostet er in alle Ewigkeit das Feuer der Wüste. Er sieht inzwischen sogar gesünder aus als damals, als du ihn gefunden hast, aber dafür bedankt er sich anscheinend nie.}"
+		de = "{%name% wurde auf der Straße aufgelesen und hatte nie eine echte Chance. Einem Bettler die Ketten anzulegen, war leicht, und kümmern würde es niemanden. Der Vergolder hat nichts übrig für die, die nicht arbeiten, und mit jedem Tag, den der Mann ohne einen Tropfen Schweiß vergeudete, wuchs seine Schuld. Jetzt muss er sie begleichen, sonst kostet er in alle Ewigkeit das Feuer der Wüste. Er sieht inzwischen sogar gesünder aus als damals, als du ihn gefunden hast, aber dafür bedankt er sich anscheinend nie.}"
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]-25%[/color] Experience Gain"

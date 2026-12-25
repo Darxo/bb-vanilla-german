@@ -193,7 +193,7 @@ local pairs = [
 	}
 	{
 		en = "A set of heavy, rugged-looking javelins. Harder to throw and hit with, but more impactful."
-		de = "Ein Satz schwerer, robuster Wurfspeere. Damit zu werfen und zu treffen ist schwieriger, dafür schlagen sie umso härter ein."
+		de = "Ein Satz schwerer, robuster Wurfspeere. Damit zu werfen und zu treffen, ist schwieriger, dafür schlagen sie umso härter ein."
 	}
 	{
 		en = "Throwing Weapon, One-Handed"
@@ -1060,7 +1060,7 @@ local pairs = [
 	}
 	{
 		en = "This well-crafted exotic blade from the south has a curved edge that allows it to cut deep wounds with ease, but makes it less suited for thrusting and penetrating armor. A rare find in these lands."
-		de = "Diese gut gearbeitete, exotische Klinge aus dem Süden schlägt mit ihrer gebogenen Schneide mühelos tiefe Wunden, eignet sich aber weniger zum Stechen und zum Durchdringen von Rüstung. In diesen Landen ein seltener Fund."
+		de = "Diese gut verarbeitete, exotische Klinge aus dem Süden schlägt mit ihrer gebogenen Schneide mühelos tiefe Wunden, eignet sich aber weniger zum Stechen und zum Durchdringen von Rüstung. In diesen Landen ein seltener Fund."
 	}
 	// FILE: weapons.zip/data_001/scripts/items/weapons/short_bow.nut
 	{

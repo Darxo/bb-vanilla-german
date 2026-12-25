@@ -58,7 +58,7 @@ local pairs = [
 	}
 	{
 		en = "A well-crafted but partly decayed helmet of ancient design."
-		de = "Ein gut gearbeiteter, aber teilweise verfallener Helm von antiker Machart."
+		de = "Ein gut verarbeiteter, aber teilweise verfallener Helm von antiker Machart."
 	}
 	// FILE: helmets.zip/data_001/scripts/items/helmets/ancient/ancient_lich_headpiece.nut
 	{
@@ -1026,7 +1026,7 @@ local pairs = [
 	}
 	{
 		en = "A metal sallet helmet with an extended neckguard, a design uncommon in these lands. It is well crafted to offer maximum protection with minimum weight, and without impairing vision."
-		de = "Eine Schaller aus Metall mit verlängertem Nackenschutz, eine in diesen Landen seltene Bauart. Sie ist gut gearbeitet und bietet größtmöglichen Schutz bei geringstem Gewicht, ohne die Sicht einzuschränken."
+		de = "Eine Schaller aus Metall mit verlängertem Nackenschutz, eine in diesen Landen seltene Bauart. Sie ist gut verarbeitet und bietet größtmöglichen Schutz bei geringstem Gewicht, ohne die Sicht einzuschränken."
 	}
 	// FILE: helmets.zip/data_001/scripts/items/helmets/steppe_helmet_with_mail.nut
 	{

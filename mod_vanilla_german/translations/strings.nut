@@ -2228,7 +2228,7 @@ local pairs = [
 	}
 	{
 		en = "Sometimes it's better to do a tactical retreat in order to live and fight another day. The men will attempt to reach the edges of the map by themselves and then safely retreat. However, the enemy may catch up, and anyone currently engaged may not be able to get away unscathed or even alive."
-		de = "Manchmal ist ein taktischer Rückzug besser, um zu überleben und an einem anderen Tag zu kämpfen. Die Männer versuchen dann selbstständig, den Rand der Karte zu erreichen und sich in Sicherheit zu bringen. Der Feind kann sie jedoch einholen, und wer gerade im Nahkampf verwickelt ist, kommt vielleicht nicht unverletzt oder nicht einmal lebend davon."
+		de = "Manchmal ist ein taktischer Rückzug besser, um zu überleben und an einem anderen Tag zu kämpfen. Die Männer versuchen dann selbstständig, den Rand der Karte zu erreichen und sich in Sicherheit zu bringen. Der Feind kann sie jedoch einholen, und wer gerade in einen Nahkampf verwickelt ist, kommt vielleicht nicht unverletzt oder nicht einmal lebend davon."
 	}
 	{
 		en = "The enemy is battered and beaten. Those few still alive scatter away in all directions. Will you hunt them down to claim their heads and possessions, or declare the battle won?"
