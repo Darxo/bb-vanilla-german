@@ -701,13 +701,7 @@ local pairs = [
 		// text = "Hired by " + f.getName()
 		mode = "pattern"
 		en = "Hired by <name:str>"
-		de = "Auftraggeber: <name:t>"
-	}
-	{
-		// text = "Hired by " + f.getName()
-		mode = "pattern"
-		en = "Hired by <settlement:str>"
-		de = "Auftraggeber: <settlement>"
+		de = "Auftraggeber: <name:t?>"
 	}
 	{
 		// text = "From " + f.getName()
