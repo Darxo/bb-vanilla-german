@@ -7,52 +7,492 @@ local pairs = [
 		de = "Im Haus %noblehousename% dreht sich alles um einen religiösen Kult, der Mitgefühl mit den eigenen Leuten lehrt, die Familie gegenüber ihren Feinden aber fanatisch und unversöhnlich gemacht hat. Vor Generationen plünderten und zerstörten einfallende Orks das meiste, was der Familie gehörte, und davon hat sie sich nie ganz erholt. Seitdem hat das Haus so manchen Kreuzzug und so manche Strafexpedition tief ins Land der Orks geführt, konnte die Grünhäute aber nie endgültig vertreiben."
 	}
 	{
+		en = "Virtue is the only nobility"
+		de = "Tugend ist der einzige Adel"
+	}
+	{
+		en = "In defence of the distressed"
+		de = "Zum Schutz der Bedrängten"
+	}
+	{
+		en = "Zeal and honour"
+		de = "Eifer und Ehre"
+	}
+	{
+		en = "Noble in anger"
+		de = "Edel im Zorn"
+	}
+	{
+		en = "Cleansed by the flame"
+		de = "Durch die Flamme geläutert"
+	}
+	{
+		en = "Peace is obtained by war"
+		de = "Frieden wird durch Krieg errungen"
+	}
+	{
+		en = "While we have breath we hope"
+		de = "Solange wir atmen, hoffen wir"
+	}
+	{
+		en = "Boldly and honourably"
+		de = "Kühn und ehrenhaft"
+	}
+	{
+		en = "We scorn to change or to fear"
+		de = "Wir verschmähen Wandel und Furcht"
+	}
+	{
+		en = "Victory is in truth"
+		de = "In der Wahrheit liegt der Sieg"
+	}
+	{
+		en = "Light in Darkness"
+		de = "Licht in der Finsternis"
+	}
+	{
+		en = "One heart, one way"
+		de = "Ein Herz, ein Weg"
+	}
+	{
 		en = "The house of %noblehousename% holds high the principles of justice and honor, and without irrational rulings their region has prospered. Their reputation may be peaceful, but %noblehousename% knights are battle-hardened and their troops will ferociously fight anyone threatening their realm, subordinates or principles. Many nobles envy their wealth and ridicule their principles; house %othernoblehouse% especially holds a more or less overt grudge against those of %noblehousename%."
 		de = "Das Haus %noblehousename% hält Gerechtigkeit und Ehre hoch, und weil es mit Vernunft regiert, ist sein Land aufgeblüht. Es mag als friedlich gelten, aber die Ritter des Hauses %noblehousename% sind kampferprobt, und seine Truppen bekämpfen erbittert jeden, der ihr Reich, ihre Untertanen oder ihre Grundsätze bedroht. Viele Adlige beneiden die Familie um ihren Reichtum und verspotten ihre Grundsätze. Vor allem das Haus %othernoblehouse% hegt einen mehr oder weniger offenen Groll gegen das Haus %noblehousename%."
+	}
+	{
+		en = "Live that you may live"
+		de = "Lebe, um zu leben"
+	}
+	{
+		en = "Friendship without deceit"
+		de = "Freundschaft ohne Falsch"
+	}
+	{
+		en = "Dare to be wise"
+		de = "Wage es, weise zu sein"
+	}
+	{
+		en = "The brave always show mercy"
+		de = "Die Tapferen üben stets Gnade"
+	}
+	{
+		en = "A friend to a friend"
+		de = "Dem Freunde ein Freund"
+	}
+	{
+		en = "This hand is hostile to tyrants"
+		de = "Diese Hand ist der Tyrannen Feind"
+	}
+	{
+		en = "Irritate not the lion"
+		de = "Reize nicht den Löwen"
+	}
+	{
+		en = "An oak in aged strength"
+		de = "Eine Eiche von alter Kraft"
+	}
+	{
+		en = "With heart and hand"
+		de = "Mit Herz und Hand"
+	}
+	{
+		en = "Always watchful"
+		de = "Stets wachsam"
+	}
+	{
+		en = "Glory to the father"
+		de = "Ruhm dem Vater"
+	}
+	{
+		en = "Virtue under strength"
+		de = "Tugend im Schutz der Stärke"
+	}
+	{
+		en = "Prepared in either case"
+		de = "Auf beides gefasst"
+	}
+	{
+		en = "Not for ourselves alone"
+		de = "Nicht für uns allein"
 	}
 	{
 		en = "Wealth is sought by many, but the highly reputable traders of house %noblehousename% are the best when it comes to striking profitable bargains. Bound by ancestral ties to the renown of their forefathers they uphold honesty and integrity as their family values."
 		de = "Nach Reichtum streben viele, aber wenn es um einträgliche Geschäfte geht, sind die hoch angesehenen Händler des Hauses %noblehousename% die besten. Sie fühlen sich dem Ruhm ihrer Vorväter verpflichtet und halten Ehrlichkeit und Anstand als Werte der Familie hoch."
 	}
 	{
+		en = "Reason is the guide of life"
+		de = "Die Vernunft lenkt das Leben"
+	}
+	{
+		en = "Firmly in act and gently in manner"
+		de = "Fest in der Sache, sanft in der Art"
+	}
+	{
+		en = "Let us be viewed by our actions"
+		de = "An unseren Taten soll man uns messen"
+	}
+	{
+		en = "Strive without reproach"
+		de = "Strebe ohne Tadel"
+	}
+	{
+		en = "The sun rises after clouds"
+		de = "Nach den Wolken kommt die Sonne"
+	}
+	{
+		en = "Courage in difficulties"
+		de = "Mut in der Not"
+	}
+	{
+		en = "Plenty is caused by dilligence"
+		de = "Fleiß bringt Überfluss"
+	}
+	{
 		en = "The noble house of %noblehousename% is a proud and unrelenting family with a long and bloodstained history of conquest. Seated in their fortress of %factionfortressname%, they take with arms what they consider theirs by right. An ancestral feud with house %othernoblehouse% provides never ending reasons to keep both hate in the hearts and ore smelters burning."
 		de = "Das Adelshaus %noblehousename% ist eine stolze und unnachgiebige Familie mit einer langen und blutigen Geschichte der Eroberung. Von ihrer Festung %factionfortressname% aus nimmt sie sich mit Waffengewalt, was ihr nach eigener Ansicht zusteht. Eine uralte Fehde mit dem Haus %othernoblehouse% liefert immer neue Gründe, den Hass in den Herzen und das Feuer in den Erzschmelzen brennen zu lassen."
+	}
+	{
+		en = "He stands by his own powers"
+		de = "Er steht aus eigener Kraft"
+	}
+	{
+		en = "He conquers who endures"
+		de = "Wer ausharrt, siegt"
+	}
+	{
+		en = "Boldly and rightly"
+		de = "Kühn und gerecht"
+	}
+	{
+		en = "Under this sign thou shalt conquer"
+		de = "In diesem Zeichen wirst du siegen"
+	}
+	{
+		en = "He dies not whose fame survives"
+		de = "Wessen Ruhm fortlebt, der stirbt nicht"
+	}
+	{
+		en = "No steps backwards"
+		de = "Keinen Schritt zurück"
+	}
+	{
+		en = "Through arrows and enemies"
+		de = "Durch Pfeile und Feinde"
+	}
+	{
+		en = "Nothing resists valour and arms"
+		de = "Nichts widersteht Tapferkeit und Waffen"
+	}
+	{
+		en = "Such is the way to immortality"
+		de = "Dies ist der Weg zur Unsterblichkeit"
+	}
+	{
+		en = "And we also have hurled our javelins"
+		de = "Auch wir haben unsere Wurfspeere geschleudert"
+	}
+	{
+		en = "The heron seeks high places"
+		de = "Der Reiher sucht die Höhe"
 	}
 	{
 		en = "Disdained for their ruthlessness, brutality and greed, house %noblehousename% has little interaction with other noble families. Their captains and soldiers are known for raiding trade caravans, outlying farms and small settlements from their fortress of %factionfortressname%. A life is not worth much in the realm of house %noblehousename% and many a mercenary on the look for a quick coin only found a quick end here."
 		de = "Das Haus %noblehousename% wird für seine Rücksichtslosigkeit, Grausamkeit und Gier verachtet und hat mit anderen Adelsfamilien wenig zu tun. Seine Hauptmänner und Soldaten sind dafür bekannt, von der Festung %factionfortressname% aus Handelskarawanen, abgelegene Höfe und kleine Siedlungen zu überfallen. Im Reich des Hauses %noblehousename% ist ein Leben nicht viel wert, und so mancher Söldner, der hier schnelles Geld suchte, fand nur ein schnelles Ende."
 	}
 	{
+		en = "Whatever grows perishes in ashes"
+		de = "Was wächst, vergeht zu Asche"
+	}
+	{
+		en = "We trample it under our feet"
+		de = "Wir treten es mit Füßen"
+	}
+	{
+		en = "For me and for mine"
+		de = "Für mich und die Meinen"
+	}
+	{
+		en = "The eagle catches not flies"
+		de = "Der Adler fängt keine Fliegen"
+	}
+	{
+		en = "Deeds not words"
+		de = "Taten statt Worte"
+	}
+	{
+		en = "The gods feed the ravens"
+		de = "Die Götter nähren die Raben"
+	}
+	{
+		en = "Always thirsty"
+		de = "Immer durstig"
+	}
+	{
+		en = "Sons of hounds come here and get flesh"
+		de = "Kommt her, ihr Hundesöhne, und holt euch Fleisch"
+	}
+	{
+		en = "Not without booty"
+		de = "Nicht ohne Beute"
+	}
+	{
 		en = "House %noblehousename% is hated by many but feared by even more. A number of small and big uprisings have been put down with fire and sword and the %noblehousename% henchmen are known to have eyes in every shady corner and ears in every wall. The family's ancestral home of %factionfortressname% is swarming with armed guards, sniffing wardogs and bulky mercenaries to protect their paranoid leaders."
 		de = "Das Haus %noblehousename% wird von vielen gehasst, aber von noch mehr gefürchtet. Etliche kleine und große Aufstände hat es mit Feuer und Schwert niedergeschlagen, und seine Handlanger haben bekanntlich Augen in jeder dunklen Ecke und Ohren in jeder Wand. Auf %factionfortressname%, dem Stammsitz der Familie, wimmelt es von bewaffneten Wachen, schnüffelnden Kriegshunden und bulligen Söldnern, die ihre misstrauischen Herren beschützen."
+	}
+	{
+		en = "A knife in the dark"
+		de = "Ein Messer im Dunkeln"
+	}
+	{
+		en = "Cutting causes growth"
+		de = "Was man stutzt, das wächst"
+	}
+	{
+		en = "Always ready"
+		de = "Stets bereit"
+	}
+	{
+		en = "The sentinel sleeps not"
+		de = "Der Wächter schläft nicht"
+	}
+	{
+		en = "Arms maintain peace"
+		de = "Waffen wahren den Frieden"
+	}
+	{
+		en = "Innocent as doves"
+		de = "Unschuldig wie die Tauben"
+	}
+	{
+		en = "Firm of purpose"
+		de = "Fest entschlossen"
+	}
+	{
+		en = "Obey"
+		de = "Gehorche"
+	}
+	{
+		en = "By laws and arms"
+		de = "Mit Gesetz und Waffen"
+	}
+	{
+		en = "Learn to endure what must be borne"
+		de = "Lerne zu ertragen, was ertragen werden muss"
+	}
+	{
+		en = "The wrath of the lion is noble"
+		de = "Der Zorn des Löwen ist edel"
 	}
 	{
 		en = "The house of %noblehousename% is well known for its lavish lifestyle and bacchanal festivities. The price has to be paid by someone, so half-starved cattle, empty granaries and desperate townsfolk are a common sight where house %noblehousename% rules. Although other noble houses may look down on such brutality and depletion they are at the same time desperately awaiting their invitation to the next feast."
 		de = "Das Haus %noblehousename% ist für sein verschwenderisches Leben und seine ausschweifenden Feste bekannt. Irgendwer muss dafür bezahlen, und so sieht man überall, wo das Haus %noblehousename% herrscht, halb verhungertes Vieh, leere Kornspeicher und verzweifelte Bürger. Andere Adelshäuser mögen auf solche Grausamkeit und Ausbeutung herabsehen, warten aber zugleich sehnsüchtig auf ihre Einladung zum nächsten Fest."
 	}
 	{
+		en = "Unconquered"
+		de = "Unbezwungen"
+	}
+	{
+		en = "Cruel rumor, be still"
+		de = "Schweig, grausames Gerücht"
+	}
+	{
+		en = "I soar"
+		de = "Ich schwinge mich empor"
+	}
+	{
+		en = "With good right"
+		de = "Mit gutem Recht"
+	}
+	{
+		en = "I despise"
+		de = "Ich verachte"
+	}
+	{
+		en = "Sheep, ye bear the wool"
+		de = "Ihr Schafe tragt die Wolle"
+	}
+	{
+		en = "Spare not"
+		de = "Schone niemanden"
+	}
+	{
+		en = "Profit is gained by danger"
+		de = "Ohne Gefahr kein Gewinn"
+	}
+	{
+		en = "Remember that thou must die"
+		de = "Bedenke, dass du sterben musst"
+	}
+	{
 		en = "Trading and haggling can be just as fierce as fighting a war, and the house of %noblehousename% is a true master of cunning bargains. Rumor has it that many a profitable deal made by house %noblehousename% is not only based on honest trading but also bribery, extortion and deception. The family resides in the pompous region capitol of %factionfortressname%, but despite their unmeasurable riches they are known to be notoriously close-fisted."
 		de = "Handeln und Feilschen kann so erbittert sein wie ein Krieg, und das Haus %noblehousename% ist ein wahrer Meister gerissener Geschäfte. Gerüchten zufolge verdankt das Haus %noblehousename% so manchen einträglichen Handel nicht nur ehrlicher Arbeit, sondern auch Bestechung, Erpressung und Betrug. Die Familie residiert prunkvoll in %factionfortressname%, ist aber trotz ihrer unermesslichen Reichtümer als geizig verschrien."
+	}
+	{
+		en = "To live without a wish concealed"
+		de = "Leben, ohne einen Wunsch zu verbergen"
+	}
+	{
+		en = "Fortune favours the bold"
+		de = "Das Glück ist mit den Kühnen"
+	}
+	{
+		en = "The world does not suffice"
+		de = "Die Welt ist nicht genug"
+	}
+	{
+		en = "Separate the honest from the useful"
+		de = "Trenne das Ehrliche vom Nützlichen"
+	}
+	{
+		en = "Our harvest will also arrive"
+		de = "Auch unsere Ernte wird kommen"
+	}
+	{
+		en = "I gain by hazard"
+		de = "Durch Wagnis gewinne ich"
 	}
 	{
 		en = "House %noblehousename% claims to have roots in the time when man first claimed this land, and the first king ruled all men. They are but one of many noble houses now, but proud of their long history and with ambitions to continue writing history. As their renown and their resources dwindle in the now, they are said to finance expeditions in an attempt to unearth long lost treasures from the past, in sunken cities and places long forgotten."
 		de = "Das Haus %noblehousename% führt seine Wurzeln auf die Zeit zurück, als die Menschen dieses Land in Besitz nahmen und der erste König über alle herrschte. Heute ist es nur eines von vielen Adelshäusern, aber stolz auf seine lange Geschichte und entschlossen, sie fortzuschreiben. Weil sein Ruhm und seine Mittel schwinden, soll es Expeditionen bezahlen, die in versunkenen Städten und längst vergessenen Orten nach verlorenen Schätzen der Vergangenheit suchen."
 	}
 	{
+		en = "He lives twice who lives well"
+		de = "Zweimal lebt, wer gut lebt"
+	}
+	{
+		en = "Wealth to him who knows how to use it"
+		de = "Reichtum dem, der ihn zu nutzen weiß"
+	}
+	{
+		en = "Things locked up are safe"
+		de = "Was verschlossen ist, ist sicher"
+	}
+	{
+		en = "Once and always"
+		de = "Einmal und für immer"
+	}
+	{
+		en = "Gauge and measure"
+		de = "Wägen und messen"
+	}
+	{
+		en = "Safe on the waves"
+		de = "Sicher auf den Wellen"
+	}
+	{
+		en = "Each his share"
+		de = "Jedem seinen Anteil"
+	}
+	{
+		en = "With sail and oars"
+		de = "Mit Segel und Ruder"
+	}
+	{
+		en = "Among the first"
+		de = "Unter den Ersten"
+	}
+	{
 		en = "Most members of the house of %noblehousename% live secluded behind thick doors and barred windows and some of them have not been seen for years. Rumor has it that their noble blood is plagued with madness and insanity but no ordinary man dares to utter such claims in fear of their vengeance. Other noble houses mainly avoid contact to house %noblehousename% as guests may be greeted with open arms as well as crossbow bolts."
 		de = "Die meisten Mitglieder des Hauses %noblehousename% leben zurückgezogen hinter dicken Türen und vergitterten Fenstern, und manche wurden seit Jahren nicht mehr gesehen. Gerüchten zufolge liegt der Wahnsinn in ihrem adligen Blut, aber aus Angst vor Rache wagt kein einfacher Mann, das laut zu sagen. Andere Adelshäuser meiden das Haus %noblehousename% meist, denn Gäste werden dort mal mit offenen Armen und mal mit Armbrustbolzen empfangen."
+	}
+	{
+		en = "Nothing in life is permanent"
+		de = "Nichts im Leben ist von Dauer"
+	}
+	{
+		en = "Consider the end"
+		de = "Bedenke das Ende"
+	}
+	{
+		en = "We neither despise nor fear"
+		de = "Wir verachten nicht, wir fürchten nicht"
+	}
+	{
+		en = "Judge not"
+		de = "Richtet nicht"
+	}
+	{
+		en = "All things change"
+		de = "Alles wandelt sich"
+	}
+	{
+		en = "Every man for himself"
+		de = "Jeder für sich"
+	}
+	{
+		en = "All things are thus unstable"
+		de = "So unbeständig sind alle Dinge"
+	}
+	{
+		en = "Beware the wolf"
+		de = "Hüte dich vor dem Wolf"
 	}
 	{
 		en = "A wealthy and independent city state focused mostly on trade and acquiring further wealth."
 		de = "Ein wohlhabender und unabhängiger Stadtstaat, dem es vor allem um den Handel und die Mehrung seines Reichtums geht."
 	}
 	{
+		en = "He lives well who lives peacefully"
+		de = "Gut lebt, wer in Frieden lebt"
+	}
+	{
+		en = "Wealth is my arrow"
+		de = "Reichtum ist mein Pfeil"
+	}
+	{
+		en = "Wealth is our sword"
+		de = "Reichtum ist unser Schwert"
+	}
+	{
+		en = "Golden towers in the distance"
+		de = "Goldene Türme in der Ferne"
+	}
+	{
+		en = "A gift returned"
+		de = "Gabe um Gabe"
+	}
+	{
+		en = "One giveth, one taketh"
+		de = "Einer gibt, einer nimmt"
+	}
+	{
 		en = "A city state dedicated to acquiring knowledge above all - even if it comes at the cost of doing autopsies, reading forbidden tomes or engaging with sinister powers not of this world."
 		de = "Ein Stadtstaat, dem Wissen über alles geht - selbst wenn man dafür Leichen öffnen, verbotene Bücher lesen oder sich mit finsteren Mächten einlassen muss, die nicht von dieser Welt sind."
 	}
 	{
+		en = "Wisdom the conqueror of fortune"
+		de = "Weisheit bezwingt das Schicksal"
+	}
+	{
+		en = "Read and learn"
+		de = "Lies und lerne"
+	}
+	{
+		en = "The castle of wisdom"
+		de = "Die Burg der Weisheit"
+	}
+	{
+		en = "Knowledge at last"
+		de = "Endlich Wissen"
+	}
+	{
 		en = "A city state ruled by a ruthless council that is out to achieve power by all means. Many an untimely death is rumored to have been an assassination ordered by the viziers of %citystatename%."
 		de = "Ein Stadtstaat, regiert von einem skrupellosen Rat, der mit allen Mitteln nach Macht strebt. Gerüchten zufolge war so mancher verfrühte Tod in Wahrheit ein Mord im Auftrag der Wesire von %citystatename%."
+	}
+	{
+		en = "A snake in the grass"
+		de = "Eine Schlange im Gras"
+	}
+	{
+		en = "From the shadows"
+		de = "Aus dem Schatten"
+	}
+	{
+		en = "By all means"
+		de = "Mit allen Mitteln"
+	}
+	{
+		en = "The hawk catcheth not flies"
+		de = "Der Falke fängt keine Fliegen"
 	}
 	// FILE: config.zip/data_001/scripts/config/spawnlist_master.nut
 	{
