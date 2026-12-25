@@ -661,7 +661,7 @@ local pairs = [
 	}
 	{
 		en = "Forged in the arenas of the south, this character has fought many a battle, and every blow will only strengthen his indomitable will and endurance. His fabulous lifestyle demands high pay, but he'll never desert you and can't be dismissed. If all three original members should die, your campaign ends."
-		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet und hat so manche Schlacht geschlagen. Jeder Treffer stärkt nur seinen unbeugsamen Willen und seine Widerstandskraft. Sein prunkvoller Lebensstil verlangt hohen Lohn, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
+		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet und hat so manche Schlacht geschlagen. Jeder Treffer stärkt nur seinen unbeugsamen Willen und seine Widerstandskraft. Sein prunkvoller Lebensstil verlangt hohen Sold, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
 	}
 	{
 		// text = "Receives only [color=" + this.Const.UI.Color.PositiveValue + "]" + (1.0 - this.m.DamageReduction) * 100 + "%[/color] of any damage"
@@ -680,7 +680,7 @@ local pairs = [
 	}
 	{
 		en = "Forged in the arenas of the south, this character has fought many a battle, and is an expert in dispatching multiple opponents in a row. His fabulous lifestyle demands high pay, but he'll never desert you  and can't be dismissed. If all three original members should die, your campaign ends."
-		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet, hat so manche Schlacht geschlagen und versteht sich darauf, mehrere Gegner hintereinander zu erledigen. Sein prunkvoller Lebensstil verlangt hohen Lohn, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
+		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet, hat so manche Schlacht geschlagen und versteht sich darauf, mehrere Gegner hintereinander zu erledigen. Sein prunkvoller Lebensstil verlangt hohen Sold, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
 	}
 	{
 		// text = "Upon killing an enemy on their turn, this character immediately regains [color=" + this.Const.UI.Color.PositiveValue + "]1[/color] Action Point"
@@ -695,7 +695,7 @@ local pairs = [
 	}
 	{
 		en = "Forged in the arenas of the south, this character has fought man and beast alike, and it takes a lot to break his resolve. His fabulous lifestyle demands high pay, but he'll never desert you  and can't be dismissed. If all three original members should die, your campaign ends."
-		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet, hat gegen Mensch und Bestie gekämpft, und es braucht viel, um seinen Willen zu brechen. Sein prunkvoller Lebensstil verlangt hohen Lohn, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
+		de = "Dieser Charakter wurde in den Arenen des Südens geschmiedet, hat gegen Mensch und Bestie gekämpft, und es braucht viel, um seinen Willen zu brechen. Sein prunkvoller Lebensstil verlangt hohen Sold, aber er wird niemals desertieren und kann nicht entlassen werden. Sterben alle drei ursprünglichen Mitglieder, endet deine Kampagne."
 	}
 	{
 		en = "Re-roll every failed morale check for a second chance"
@@ -717,7 +717,7 @@ local pairs = [
 	}
 	{
 		en = "I want more! This character is greedy and will demand a higher daily payment than others with a similar background, as well as being fast to leave you if you ever run out of crowns."
-		de = "Ich will mehr! Dieser Charakter ist gierig, verlangt einen höheren Tageslohn als andere mit ähnlichem Hintergrund und ist schnell weg, wenn dir einmal die Kronen ausgehen."
+		de = "Ich will mehr! Dieser Charakter ist gierig, verlangt einen höheren Tagessold als andere mit ähnlichem Hintergrund und ist schnell weg, wenn dir einmal die Kronen ausgehen."
 	}
 	// FILE: traits.zip/data_001/scripts/skills/traits/hate_beasts_trait.nut
 	{
@@ -1195,7 +1195,7 @@ local pairs = [
 	}
 	{
 		en = "Is not paid any wage"
-		de = "Bekommt keinen Lohn"
+		de = "Bekommt keinen Sold"
 	}
 	{
 		en = "Injuries do not heal"

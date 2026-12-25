@@ -1079,7 +1079,7 @@ local pairs = [
 	}
 	{
 		en = "[img]gfx/ui/events/event_64.png[/img]You don't necessarily agree with him, but at the same time you can see that denying this request may cause some heretofore unseen problems. With a few dashes of your quill pen across the roster scroll, you assign %noble% a higher salary and tell him to expect a heavier purse come next payday. The man finally looks at you and bows from the waist.%SPEECH_ON%You've made the good and proper decision.%SPEECH_OFF%He turns on his heels and marches back out with as much gusto as he did coming in."
-		de = "[img]gfx/ui/events/event_64.png[/img]Du bist nicht unbedingt seiner Meinung, aber dir ist auch klar, dass eine Absage ungeahnte Probleme mit sich bringen könnte. Mit ein paar Strichen deiner Schreibfeder auf der Soldliste setzt du %noble% einen höheren Lohn fest und sagst ihm, dass sein Beutel am nächsten Zahltag schwerer sein wird. Endlich sieht er dich an und verbeugt sich.%SPEECH_ON%Du hast die gute und richtige Entscheidung getroffen.%SPEECH_OFF%Er macht auf dem Absatz kehrt und marschiert mit genauso viel Schwung hinaus, wie er hereingekommen ist."
+		de = "[img]gfx/ui/events/event_64.png[/img]Du bist nicht unbedingt seiner Meinung, aber dir ist auch klar, dass eine Absage ungeahnte Probleme mit sich bringen könnte. Mit ein paar Strichen deiner Schreibfeder auf der Soldliste setzt du %noble% einen höheren Sold fest und sagst ihm, dass sein Beutel am nächsten Zahltag schwerer sein wird. Endlich sieht er dich an und verbeugt sich.%SPEECH_ON%Du hast die gute und richtige Entscheidung getroffen.%SPEECH_OFF%Er macht auf dem Absatz kehrt und marschiert mit genauso viel Schwung hinaus, wie er hereingekommen ist."
 	}
 	{
 		en = "Equal pay will keep the peace."

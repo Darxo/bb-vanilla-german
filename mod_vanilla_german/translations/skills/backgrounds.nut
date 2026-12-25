@@ -2158,7 +2158,7 @@ local pairs = [
 	}
 	{
 		en = "The indebted are a caste of de-facto slaves in the city states, and as such are not hired, but bought, and receive no daily wage."
-		de = "Schuldsklaven sind in den Stadtstaaten faktisch eine Kaste von Sklaven. Sie werden deshalb nicht angeheuert, sondern gekauft, und erhalten keinen Tageslohn."
+		de = "Schuldsklaven sind in den Stadtstaaten faktisch eine Kaste von Sklaven. Sie werden deshalb nicht angeheuert, sondern gekauft, und erhalten keinen Tagessold."
 	}
 	{
 		en = "%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found him as a slave in the south, far from family and home. You 'hired' him essentially for free and worked him as an enslaved sellsword. After you left the %companyname%, his name was removed from the ledger of indebted and he was for all intents and purposes a free man. He stayed with the company and has been rising through its ranks ever since. You stand at an odd relation to the man. He's never thanked you, nor has he expressed ill."
