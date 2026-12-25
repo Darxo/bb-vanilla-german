@@ -78,3 +78,8 @@
 
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/hooks"));
 });
+
+// Runs once all mods are loaded, so that their texts and German translations are included
+::VanillaGerman.HooksMod.queue(function() {
+	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/after_hooks"));
+}, ::Hooks.QueueBucket.AfterHooks);
