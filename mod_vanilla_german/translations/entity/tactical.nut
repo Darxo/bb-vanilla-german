@@ -937,5 +937,12 @@ local pairs = [
 		en = "Wolf"
 		de = "Wolf"
 	}
+	// FILE: ai.zip/data_001/scripts/ai/tactical/behaviors/ai_switchto_melee.nut
+	{
+		// this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + " equips their weapon again");
+		mode = "pattern"
+		en = "<n1:str_tag> equips their weapon again"
+		de = "<n1> nimmt wieder die Waffe zur Hand"
+	}
 ]
 ::Rosetta.add(rosetta, pairs);

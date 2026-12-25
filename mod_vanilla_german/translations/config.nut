@@ -1329,6 +1329,10 @@ local pairs = [
 		de = "Ruinen der Feste Treuwacht"
 	}
 	{
+		en = "%randomname%'s Watch"
+		de = "Wacht von %randomname%"
+	}
+	{
 		en = "Stonefist Keep Ruins"
 		de = "Ruinen der Feste Steinfaust"
 	}
@@ -1339,6 +1343,10 @@ local pairs = [
 	{
 		en = "Heimwart Castle Ruins"
 		de = "Ruinen der Burg Heimwart"
+	}
+	{
+		en = "Ancient Outlook"
+		de = "Uralter Ausguck"
 	}
 	{
 		en = "Ruins of Orcbane Keep"
