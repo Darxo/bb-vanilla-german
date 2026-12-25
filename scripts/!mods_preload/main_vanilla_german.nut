@@ -30,20 +30,6 @@ local loadOrder = [
 	::VanillaGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::VanillaGerman.GitHubURL);
 	::VanillaGerman.Mod.Registry.setUpdateSource(::MSU.System.Registry.ModSourceDomain.GitHub);
 
-	// Rosetta 0.6.0 does not ship with German, so we register it ourselves. Newer versions or other mods may have done that already
-	if (!("de" in ::Rosetta.langs))
-	{
-		::Rosetta.addLang("de", {
-			name = "Deutsch",
-			function detect() { return false; }		// Vanilla is English, so there is nothing to detect. We activate German manually below
-			plural = {
-				forms = [1, 2],
-				fallback = 2,
-				function choose( _n ) { return _n == 1 ? 1 : 2; }
-			},
-		});
-	}
-
 	// Development only: Report English texts that have more than one German translation, because only one of them would be used
 	local originalAdd = ::Rosetta.add;
 	if (::VanillaGerman.CheckDuplicates)
