@@ -60,7 +60,7 @@ local pairs = [
 		skip_unmatched = true // from privateering_contract.nut, has to load before the general "Destroy <place>"
 		mode = "pattern"
 		en = "Destroy <place:str> near <town:str>"
-		de = "Zerstöre '<place>' bei <town>"
+		de = "Zerstöre '<place:t?>' bei <town>"
 	}
 	{
 		skip_unmatched = true // from tutorial_contract.nut, has to load before the general "Return to <town>"

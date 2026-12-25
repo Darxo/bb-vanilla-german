@@ -10,13 +10,13 @@ local pairs = [
 		// "Secure " + this.Flags.get("DestinationName")
 		mode = "pattern"
 		en = "Secure <place:str>"
-		de = "Sichere '<place>'"
+		de = "Sichere '<place:t?>'"
 	}
 	{
 		// "Destroy " + this.Flags.get("DestinationName")
 		mode = "pattern"
 		en = "Destroy <place:str>"
-		de = "Zerstöre '<place>'"
+		de = "Zerstöre '<place:t?>'"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()

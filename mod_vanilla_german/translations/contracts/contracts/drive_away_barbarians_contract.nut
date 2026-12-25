@@ -10,7 +10,7 @@ local pairs = [
 		// "Drive off barbarians at " + this.Flags.get("DestinationName") + " %direction% of %origin%"
 		mode = "pattern"
 		en = "Drive off barbarians at <place:str> %direction% of %origin%"
-		de = "Vertreibe die Barbaren aus '<place>' %direction% von %origin%"
+		de = "Vertreibe die Barbaren aus '<place:t?>' %direction% von %origin%"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
