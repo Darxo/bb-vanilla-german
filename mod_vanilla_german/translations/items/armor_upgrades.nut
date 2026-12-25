@@ -15,6 +15,12 @@ local pairs = [
 		de = "Eine zusätzliche Fellpolsterung dämpft die Wucht jedes Schlages noch weiter."
 	}
 	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Additional fur padding helps to further dampen the impact of any blow."
+		de = "<armor> Eine zusätzliche Fellpolsterung dämpft die Wucht jedes Schlages noch weiter."
+	}
+	{
 		// text = "Reduces damage ignoring armor by [color=" + this.Const.UI.Color.NegativeValue + "]33%[/color]"
 		mode = "pattern"
 		en = "Reduces damage ignoring armor by <v1:val_tag>"
@@ -55,6 +61,12 @@ local pairs = [
 		de = "Diese Rüstung wurde von Handwerkern der Barbaren mit zeremoniellen Hörnern geschmückt."
 	}
 	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor has been adorned with ceremonial horns by barbarian craftsmen."
+		de = "<armor> Diese Rüstung wurde von Handwerkern der Barbaren mit zeremoniellen Hörnern geschmückt."
+	}
+	{
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+40[/color] Durability"
 		mode = "pattern"
 		en = "<v1:val_tag> Durability"
@@ -74,6 +86,12 @@ local pairs = [
 		de = "An dieser Rüstung ist eine Schicht aus kunstvollen Knochenplatten befestigt."
 	}
 	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A layer of ornate bone plates is attached to this armor."
+		de = "<armor> An dieser Rüstung ist eine Schicht aus kunstvollen Knochenplatten befestigt."
+	}
+	{
 		en = "Completely absorbs the first hit of every combat encounter which doesn't ignore armor"
 		de = "Fängt den ersten Treffer jedes Kampfes vollständig ab, sofern er die Rüstung nicht ignoriert"
 	}
@@ -89,6 +107,12 @@ local pairs = [
 	{
 		en = "A mantle of direwolf pelts has been attached to this armor, which transforms the wearer into an imposing figure."
 		de = "An dieser Rüstung ist ein Überwurf aus Düsterwolfpelzen befestigt, der den Träger in eine furchteinflößende Gestalt verwandelt."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A mantle of direwolf pelts has been attached to this armor, which transforms the wearer into an imposing figure."
+		de = "<armor> An dieser Rüstung ist ein Überwurf aus Düsterwolfpelzen befestigt, der den Träger in eine furchteinflößende Gestalt verwandelt."
 	}
 	{
 		// text = "Reduces the Resolve of any opponent engaged in melee by [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
@@ -109,6 +133,12 @@ local pairs = [
 		en = "A thick double mail has been added to this armor for further protection."
 		de = "Diese Rüstung wurde zum weiteren Schutz mit dickem, doppeltem Kettengeflecht versehen."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A thick double mail has been added to this armor for further protection."
+		de = "<armor> Diese Rüstung wurde zum weiteren Schutz mit dickem, doppeltem Kettengeflecht versehen."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/heavy_gladiator_upgrade.nut
 	{
 		en = "Metal Armor Pieces"
@@ -121,6 +151,12 @@ local pairs = [
 	{
 		en = "This harness has metal armor pieces attached that provide additional protection."
 		de = "An diesem Harnisch sind Rüstungsteile aus Metall befestigt, die zusätzlichen Schutz bieten."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This harness has metal armor pieces attached that provide additional protection."
+		de = "<armor> An diesem Harnisch sind Rüstungsteile aus Metall befestigt, die zusätzlichen Schutz bieten."
 	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/heraldic_plates_upgrade.nut
 	{
@@ -135,6 +171,12 @@ local pairs = [
 		en = "Large protective plates have been fixed at the shoulders of this armor."
 		de = "An den Schultern dieser Rüstung sind große Schutzplatten befestigt."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Large protective plates have been fixed at the shoulders of this armor."
+		de = "<armor> An den Schultern dieser Rüstung sind große Schutzplatten befestigt."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/horn_plate_upgrade.nut
 	{
 		en = "Horn Plate"
@@ -147,6 +189,12 @@ local pairs = [
 	{
 		en = "Segments of horn plate provide additional protection."
 		de = "Hornplatten bieten zusätzlichen Schutz."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Segments of horn plate provide additional protection."
+		de = "<armor> Hornplatten bieten zusätzlichen Schutz."
 	}
 	{
 		// text = "Reduces any melee damage to the body by [color=" + this.Const.UI.Color.NegativeValue + "]-10%[/color]"
@@ -168,6 +216,12 @@ local pairs = [
 		de = "An dieser Rüstung ist ein Überwurf aus Hyänenfellen befestigt, der den Tatendrang des Trägers steigert."
 	}
 	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A mantle of hyena furs has been attached to this armor, which bolsters the wearer's drive to action."
+		de = "<armor> An dieser Rüstung ist ein Überwurf aus Hyänenfellen befestigt, der den Tatendrang des Trägers steigert."
+	}
+	{
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+15[/color] Initiative"
 		mode = "pattern"
 		en = "<v1:val_tag> Initiative"
@@ -186,6 +240,12 @@ local pairs = [
 		en = "Large metal plates have been added to protect the vulnerable shoulder joints."
 		de = "Große Metallplatten schützen die verwundbaren Schultergelenke."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Large metal plates have been added to protect the vulnerable shoulder joints."
+		de = "<armor> Große Metallplatten schützen die verwundbaren Schultergelenke."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/leather_neckguard_upgrade.nut
 	{
 		en = "Leather Neckguard"
@@ -198,6 +258,12 @@ local pairs = [
 	{
 		en = "A neckguard of cured leather has been attached to this armor for additional protection."
 		de = "An dieser Rüstung ist ein Halsschutz aus gegerbtem Leder befestigt, der zusätzlichen Schutz bietet."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A neckguard of cured leather has been attached to this armor for additional protection."
+		de = "<armor> An dieser Rüstung ist ein Halsschutz aus gegerbtem Leder befestigt, der zusätzlichen Schutz bietet."
 	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/leather_shoulderguards_upgrade.nut
 	{
@@ -212,6 +278,12 @@ local pairs = [
 		en = "Shoulderguards made of studded leather have been added to this armor for additional protection."
 		de = "Diese Rüstung wurde zum zusätzlichen Schutz mit einem Schulterschutz aus beschlagenem Leder versehen."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Shoulderguards made of studded leather have been added to this armor for additional protection."
+		de = "<armor> Diese Rüstung wurde zum zusätzlichen Schutz mit einem Schulterschutz aus beschlagenem Leder versehen."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/light_gladiator_upgrade.nut
 	{
 		en = "Padded Armor Pieces"
@@ -225,6 +297,12 @@ local pairs = [
 		en = "This harness has padded armpieces attached that provide additional protection."
 		de = "An diesem Harnisch sind gepolsterte Armteile befestigt, die zusätzlichen Schutz bieten."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This harness has padded armpieces attached that provide additional protection."
+		de = "<armor> An diesem Harnisch sind gepolsterte Armteile befestigt, die zusätzlichen Schutz bieten."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/light_padding_replacement_upgrade.nut
 	{
 		en = "Light Padding Replacement"
@@ -237,6 +315,12 @@ local pairs = [
 	{
 		en = "This armor has its padding replaced by a lighter but no less durable one."
 		de = "Die Polsterung dieser Rüstung wurde durch eine leichtere, aber nicht weniger haltbare ersetzt."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor has its padding replaced by a lighter but no less durable one."
+		de = "<armor> Die Polsterung dieser Rüstung wurde durch eine leichtere, aber nicht weniger haltbare ersetzt."
 	}
 	{
 		// text = "Reduces an armor\'s penalty to Maximum Fatigue by [color=" + this.Const.UI.Color.NegativeValue + "]20%[/color]"
@@ -258,6 +342,12 @@ local pairs = [
 		de = "Über dieser Rüstung wird ein Umhang aus Lindwurmschuppen getragen. Er bietet zusätzlichen Schutz, auch gegen das ätzende Blut eines Lindwurms."
 	}
 	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A cloak made out of Lindwurm scales is worn over this armor for additional protection, including from the corrosive effects of Lindwurm blood."
+		de = "<armor> Über dieser Rüstung wird ein Umhang aus Lindwurmschuppen getragen. Er bietet zusätzlichen Schutz, auch gegen das ätzende Blut eines Lindwurms."
+	}
+	{
 		en = "Unaffected by acidic Lindwurm blood"
 		de = "Immun gegen das ätzende Blut von Lindwürmern"
 	}
@@ -274,6 +364,12 @@ local pairs = [
 		en = "A large patch of mail has been added to this armor to further protect the most vulnerable areas."
 		de = "An dieser Rüstung ist ein großes Stück Kettengeflecht angebracht, um die verwundbarsten Stellen besser zu schützen."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A large patch of mail has been added to this armor to further protect the most vulnerable areas."
+		de = "<armor> An dieser Rüstung ist ein großes Stück Kettengeflecht angebracht, um die verwundbarsten Stellen besser zu schützen."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/metal_pauldrons_upgrade.nut
 	{
 		en = "Metal Pauldrons"
@@ -286,6 +382,12 @@ local pairs = [
 	{
 		en = "Sturdy metal pauldrons have been added to this armor for increased protection of the shoulders and upper body, but at the expense of additional weight."
 		de = "An dieser Rüstung sind robuste Schulterstücke aus Metall angebracht. Sie schützen Schultern und Oberkörper besser, bringen aber auch zusätzliches Gewicht mit sich."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Sturdy metal pauldrons have been added to this armor for increased protection of the shoulders and upper body, but at the expense of additional weight."
+		de = "<armor> An dieser Rüstung sind robuste Schulterstücke aus Metall angebracht. Sie schützen Schultern und Oberkörper besser, bringen aber auch zusätzliches Gewicht mit sich."
 	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/metal_plating_upgrade.nut
 	{
@@ -300,6 +402,12 @@ local pairs = [
 		en = "This armor has a layer of crudely riveted metal plates for additional protection."
 		de = "Diese Rüstung trägt zum zusätzlichen Schutz eine Schicht grob aufgenieteter Metallplatten."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor has a layer of crudely riveted metal plates for additional protection."
+		de = "<armor> Diese Rüstung trägt zum zusätzlichen Schutz eine Schicht grob aufgenieteter Metallplatten."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/negative_falling_apart_upgrade.nut
 	{
 		en = "Falling Apart"
@@ -308,6 +416,12 @@ local pairs = [
 	{
 		en = "This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability."
 		de = "Diese Rüstung fällt fast auseinander. Vernachlässigung und langer Gebrauch haben sie in einen so traurigen Zustand versetzt, dass sie nicht mehr zu retten ist."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability."
+		de = "<armor> Diese Rüstung fällt fast auseinander. Vernachlässigung und langer Gebrauch haben sie in einen so traurigen Zustand versetzt, dass sie nicht mehr zu retten ist."
 	}
 	{
 		en = "No armor attachment slot"
@@ -322,6 +436,12 @@ local pairs = [
 		en = "This armor has been exposed to the elements for a long time. Leather is falling apart, cloth is rotten, metal is rusty and perforated."
 		de = "Diese Rüstung war lange Zeit Wind und Wetter ausgesetzt. Das Leder zerfällt, der Stoff ist verfault, das Metall rostig und durchlöchert."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor has been exposed to the elements for a long time. Leather is falling apart, cloth is rotten, metal is rusty and perforated."
+		de = "<armor> Diese Rüstung war lange Zeit Wind und Wetter ausgesetzt. Das Leder zerfällt, der Stoff ist verfault, das Metall rostig und durchlöchert."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/negative_shabby_upgrade.nut
 	{
 		en = "Shabby"
@@ -331,6 +451,12 @@ local pairs = [
 		en = "It appears that the previous owner did not take care of it at all; parts are missing or have been replaced with improvised patchings."
 		de = "Der Vorbesitzer hat sich offenbar überhaupt nicht darum gekümmert. Teile fehlen oder wurden durch behelfsmäßige Flicken ersetzt."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> It appears that the previous owner did not take care of it at all; parts are missing or have been replaced with improvised patchings."
+		de = "<armor> Der Vorbesitzer hat sich offenbar überhaupt nicht darum gekümmert. Teile fehlen oder wurden durch behelfsmäßige Flicken ersetzt."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/negative_weathered_upgrade.nut
 	{
 		en = "Weathered"
@@ -339,6 +465,12 @@ local pairs = [
 	{
 		en = "This armor is slightly weathered from dust and rain, which has made the metal dull and leather brittle."
 		de = "Staub und Regen haben dieser Rüstung etwas zugesetzt. Das Metall ist stumpf und das Leder spröde geworden."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> This armor is slightly weathered from dust and rain, which has made the metal dull and leather brittle."
+		de = "<armor> Staub und Regen haben dieser Rüstung etwas zugesetzt. Das Metall ist stumpf und das Leder spröde geworden."
 	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/protective_runes_upgrade.nut
 	{
@@ -352,6 +484,12 @@ local pairs = [
 	{
 		en = "Protective runes and sigils written on parched skin are hefted to this armor."
 		de = "An dieser Rüstung sind schützende Runen und Siegel befestigt, auf verdorrte Haut geschrieben."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> Protective runes and sigils written on parched skin are hefted to this armor."
+		de = "<armor> An dieser Rüstung sind schützende Runen und Siegel befestigt, auf verdorrte Haut geschrieben."
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+20[/color] Resolve at morale checks against fear, panic or mind control effects"
@@ -372,6 +510,12 @@ local pairs = [
 		en = "A large, rusted patch of mail has been added to this armor to further protect the most vulnerable areas."
 		de = "An dieser Rüstung ist ein großes, rostiges Stück Kettengeflecht angebracht, um die verwundbarsten Stellen besser zu schützen."
 	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A large, rusted patch of mail has been added to this armor to further protect the most vulnerable areas."
+		de = "<armor> An dieser Rüstung ist ein großes, rostiges Stück Kettengeflecht angebracht, um die verwundbarsten Stellen besser zu schützen."
+	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/serpent_skin_upgrade.nut
 	{
 		en = "Serpent Skin Mantle"
@@ -384,6 +528,12 @@ local pairs = [
 	{
 		en = "A mantle of serpent skin has been attached to this armor, which makes it more resistant to heat and flames."
 		de = "An dieser Rüstung ist ein Überwurf aus Schlangenhaut befestigt, der sie widerstandsfähiger gegen Hitze und Flammen macht."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A mantle of serpent skin has been attached to this armor, which makes it more resistant to heat and flames."
+		de = "<armor> An dieser Rüstung ist ein Überwurf aus Schlangenhaut befestigt, der sie widerstandsfähiger gegen Hitze und Flammen macht."
 	}
 	{
 		// text = "Reduces damage from fire and firearms by [color=" + this.Const.UI.Color.NegativeValue + "]33%[/color]"
@@ -403,6 +553,12 @@ local pairs = [
 	{
 		en = "A cloak of thick white fur has been attached to this armor to make it more resilient against ranged weapons."
 		de = "An dieser Rüstung ist ein Umhang aus dickem, weißem Fell befestigt, der sie widerstandsfähiger gegen Fernkampfwaffen macht."
+	}
+	{
+		skip_unmatched = true // tooltip of an armor with this attachment, the description of the armor is already German
+		mode = "pattern"
+		en = "<armor:str> A cloak of thick white fur has been attached to this armor to make it more resilient against ranged weapons."
+		de = "<armor> An dieser Rüstung ist ein Umhang aus dickem, weißem Fell befestigt, der sie widerstandsfähiger gegen Fernkampfwaffen macht."
 	}
 	{
 		// text = "Reduces any ranged damage to the body by [color=" + this.Const.UI.Color.NegativeValue + "]-20%[/color]"
