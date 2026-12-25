@@ -225,31 +225,6 @@ local pairs = [
 		de = "Dein Späher berichtet"
 	}
 	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Goblins recently passed through here"
-		de = "Frische Spuren: Goblins"
-	}
-	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Alps recently passed through here"
-		de = "Frische Spuren: Alps"
-	}
-	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Hexen recently passed through here"
-		de = "Frische Spuren: Hexen"
-	}
-	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Schrats recently passed through here"
-		de = "Frische Spuren: Schrats"
-	}
-	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Ifrits recently passed through here"
-		de = "Frische Spuren: Ifrits"
-	}
-	{
 		// text = this.Const.Strings.FootprintsType[i] + " recently passed through here"
 		mode = "pattern"
 		en = "<who:str> recently passed through here"
@@ -418,11 +393,6 @@ local pairs = [
 	{
 		en = "Your renown is your repute as a professional mercenary company and reflects how reliable and competent people judge you to be. The higher your renown, the higher-paid and more difficult contracts people will entrust you with. Renown increases on successfully completing ambitions and contracts, and winning battles, and decreases on failing to do so."
 		de = "Dein Ruhm zeigt, wie zuverlässig und fähig deine Söldnerkompanie den Leuten erscheint. Je höher er ist, desto besser bezahlt und schwieriger sind die Aufträge, die man dir anvertraut. Ruhm steigt durch erfüllte Vorhaben und Aufträge und durch gewonnene Schlachten. Er sinkt, wenn du daran scheiterst."
-	}
-	{
-		skip_unmatched = true // same word in German, so the pattern below can't translate it
-		en = "Reputation: Neutral"
-		de = "Ruf: Neutral"
 	}
 	{
 		// text = "Reputation: " + this.World.Assets.getMoralReputationAsText()
