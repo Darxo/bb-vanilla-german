@@ -10,7 +10,7 @@ local pairs = [
 		// "Destroy " + this.Flags.get("DestinationName") + " %direction% of %origin%"
 		mode = "pattern"
 		en = "Destroy <place:str> %direction% of %origin%"
-		de = "Zerstöre '<place>' %direction% von %origin%"
+		de = "Zerstöre '<place:t?>' %direction% von %origin%"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()

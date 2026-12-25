@@ -34,7 +34,7 @@ local pairs = [
 		// this.Contract.m.BulletpointsObjectives.push("Destroy " + obj.getName() + " near " + obj.getSettlement().getName());
 		mode = "pattern"
 		en = "Destroy <place:str> near <town:str>"
-		de = "Zerstöre '<place>' bei <town>"
+		de = "Zerstöre '<place:t?>' bei <town>"
 	}
 	{
 		en = "Destroy any caravans or patrols of %feudfamily%"

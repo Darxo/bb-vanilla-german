@@ -10,7 +10,7 @@ local pairs = [
 		// "Raze " + this.Flags.get("DestinationName") + " near " + this.Flags.get("SettlementName")
 		mode = "pattern"
 		en = "Raze <place:str> near <town:str>"
-		de = "Brenne '<place>' bei <town> nieder"
+		de = "Brenne '<place:t?>' bei <town> nieder"
 	}
 	{
 		// "Return to " + this.Contract.m.Home.getName()
@@ -120,7 +120,7 @@ local pairs = [
 		// this.Contract.m.Destination.getSettlement().getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationAttacked, "Raided " + this.Flags.get("DestinationName"));
 		mode = "pattern"
 		en = "Raided <place:str>"
-		de = "'<place>' überfallen"
+		de = "'<place:t?>' überfallen"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

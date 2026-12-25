@@ -146,7 +146,7 @@ local pairs = [
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, "Sold the location of " + this.Flags.get("Location") + " to another party");
 		mode = "pattern"
 		en = "Sold the location of <place:str> to another party"
-		de = "Die Lage von '<place>' an jemand anderen verkauft"
+		de = "Die Lage von '<place:t?>' an jemand anderen verkauft"
 	}
 	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Flags.get("Bribe") + "[/color] Crowns"
@@ -178,7 +178,7 @@ local pairs = [
 		// this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, "Hired to find the " + this.Flags.get("Location"));
 		mode = "pattern"
 		en = "Hired to find the <place:str>"
-		de = "'<place>' im Auftrag gefunden"
+		de = "'<place:t?>' im Auftrag gefunden"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
