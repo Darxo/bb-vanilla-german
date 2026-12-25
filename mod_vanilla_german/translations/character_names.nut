@@ -4,1595 +4,1595 @@ local pairs = [
 	// FILE: config.zip/data_001/scripts/config/character_names.nut
 	{
 		en = "the Slayer"
-		de = ""
+		de = "der Bezwinger"
 	}
 	{
 		en = "the Destroyer"
-		de = ""
+		de = "der Zerstörer"
 	}
 	{
 		en = "the Ravager"
-		de = ""
+		de = "der Verwüster"
 	}
 	{
 		en = "the Pillager"
-		de = ""
+		de = "der Brandschatzer"
 	}
 	{
 		en = "the Conquerer"
-		de = ""
+		de = "der Eroberer"
 	}
 	{
 		en = "the Defiler"
-		de = ""
+		de = "der Schänder"
 	}
 	{
 		en = "the Despoiler"
-		de = ""
+		de = "der Verheerer"
 	}
 	{
 		en = "the Menace"
-		de = ""
+		de = "der Schrecken"
 	}
 	{
 		en = "the Headhunter"
-		de = ""
+		de = "der Kopfjäger"
 	}
 	{
 		en = "Skullcrusher"
-		de = ""
+		de = "Schädelbrecher"
 	}
 	{
 		en = "Bonebreaker"
-		de = ""
+		de = "Knochenbrecher"
 	}
 	{
 		en = "Slaughterborne"
-		de = ""
+		de = "Blutgeboren"
 	}
 	{
 		en = "the Chosen"
-		de = ""
+		de = "der Auserwählte"
 	}
 	{
 		en = "Battleborn"
-		de = ""
+		de = "Schlachtgeboren"
 	}
 	{
 		en = "Ironside"
-		de = ""
+		de = "Eisenseite"
 	}
 	{
 		en = "the Bloodied"
-		de = ""
+		de = "der Blutverschmierte"
 	}
 	{
 		en = "the Beast"
-		de = ""
+		de = "die Bestie"
 	}
 	{
 		en = "Beastblood"
-		de = ""
+		de = "Bestienblut"
 	}
 	{
 		en = "the Wolfclaw"
-		de = ""
+		de = "die Wolfsklaue"
 	}
 	{
 		en = "the Savage"
-		de = ""
+		de = "der Ungezähmte"
 	}
 	{
 		en = "the Bloodletter"
-		de = ""
+		de = "der Aderlasser"
 	}
 	{
 		en = "the Crusher"
-		de = ""
+		de = "der Zermalmer"
 	}
 	{
 		en = "the Everlasting"
-		de = ""
+		de = "der Immerwährende"
 	}
 	{
 		en = "the Pit Fighter"
-		de = ""
+		de = "der Grubenkämpfer"
 	}
 	{
 		en = "the Arena King"
-		de = ""
+		de = "der Arenakönig"
 	}
 	{
 		en = "the Merciless"
-		de = ""
+		de = "der Gnadenlose"
 	}
 	{
 		en = "the Head-Taker"
-		de = ""
+		de = "der Köpfer"
 	}
 	{
 		en = "the Unmatched"
-		de = ""
+		de = "der Unerreichte"
 	}
 	{
 		en = "the Undefeated"
-		de = ""
+		de = "der Unbesiegte"
 	}
 	{
 		en = "the Brutalizer"
-		de = ""
+		de = "der Schinder"
 	}
 	{
 		en = "the Underdog"
-		de = ""
+		de = "der Außenseiter"
 	}
 	{
 		en = "the Slave"
-		de = ""
+		de = "der Sklave"
 	}
 	{
 		en = "the Lion"
-		de = ""
+		de = "der Löwe"
 	}
 	{
 		en = "the Hyena"
-		de = ""
+		de = "die Hyäne"
 	}
 	{
 		en = "the Victorious"
-		de = ""
+		de = "der Siegreiche"
 	}
 	{
 		en = "the Volunteer"
-		de = ""
+		de = "der Freiwillige"
 	}
 	{
 		en = "the Butcher"
-		de = ""
+		de = "der Schlächter"
 	}
 	{
 		en = "the Champion"
-		de = ""
+		de = "der Champion"
 	}
 	{
 		en = "the Gladiator"
-		de = ""
+		de = "der Gladiator"
 	}
 	{
 		en = "the Stallion"
-		de = ""
+		de = "der Hengst"
 	}
 	{
 		en = "the Marvelous"
-		de = ""
+		de = "der Prachtvolle"
 	}
 	{
 		en = "the Raging Bull"
-		de = ""
+		de = "der Rasende Stier"
 	}
 	{
 		en = "the Thunder"
-		de = ""
+		de = "der Donner"
 	}
 	{
 		en = "Steelhammer"
-		de = ""
+		de = "Stahlhammer"
 	}
 	{
 		en = "the Impaler"
-		de = ""
+		de = "der Pfähler"
 	}
 	{
 		en = "the Scorpion"
-		de = ""
+		de = "der Skorpion"
 	}
 	{
 		en = "the Ghost of the Sands"
-		de = ""
+		de = "der Geist der Dünen"
 	}
 	{
 		en = "the Serpent"
-		de = ""
+		de = "die Schlange"
 	}
 	{
 		en = "the Blight"
-		de = ""
+		de = "der Pesthauch"
 	}
 	{
 		en = "the Silver Mace"
-		de = ""
+		de = "der Silberkolben"
 	}
 	{
 		en = "the Desert Prince"
-		de = ""
+		de = "der Wüstenprinz"
 	}
 	{
 		en = "the Elusive"
-		de = ""
+		de = "das Phantom"
 	}
 	{
 		en = "the Shadow"
-		de = ""
+		de = "der Schatten"
 	}
 	{
 		en = "the Plunderer"
-		de = ""
+		de = "der Plünderer"
 	}
 	{
 		en = "the Robber"
-		de = ""
+		de = "der Räuber"
 	}
 	{
 		en = "the Nomad King"
-		de = ""
+		de = "der Nomadenkönig"
 	}
 	{
 		en = "the Thief of the Sands"
-		de = ""
+		de = "der Dieb der Dünen"
 	}
 	{
 		en = "the Traders' Bane"
-		de = ""
+		de = "der Händlerschreck"
 	}
 	{
 		en = "the Desert Rat"
-		de = ""
+		de = "die Wüstenratte"
 	}
 	{
 		en = "the Black Fang"
-		de = ""
+		de = "der Schwarze Fangzahn"
 	}
 	{
 		en = "the Snake"
-		de = ""
+		de = "die Natter"
 	}
 	{
 		en = "the Desert Raider"
-		de = ""
+		de = "der Wüstenräuber"
 	}
 	{
 		en = "the Scourge"
-		de = ""
+		de = "die Geißel"
 	}
 	{
 		en = "the Cursed"
-		de = ""
+		de = "der Verfluchte"
 	}
 	{
 		en = "the Raven"
-		de = ""
+		de = "der Rabe"
 	}
 	{
 		en = "the Nomad"
-		de = ""
+		de = "der Nomade"
 	}
 	{
 		en = "the Red"
-		de = ""
+		de = "der Rote"
 	}
 	{
 		en = "the Gilder's Chosen"
-		de = ""
+		de = "der Auserwählte des Vergolders"
 	}
 	{
 		en = "the Sandviper"
-		de = ""
+		de = "die Sandviper"
 	}
 	{
 		en = "the Pilgrim"
-		de = ""
+		de = "der Pilger"
 	}
 	{
 		en = "the Exiled"
-		de = ""
+		de = "der Verbannte"
 	}
 	{
 		en = "the Vulture"
-		de = ""
+		de = "der Geier"
 	}
 	{
 		en = "the Living Mirage"
-		de = ""
+		de = "die Lebende Fata Morgana"
 	}
 	{
 		en = "the Free Prince"
-		de = ""
+		de = "der Freie Prinz"
 	}
 	{
 		en = "the Prince of the Sands"
-		de = ""
+		de = "der Prinz der Dünen"
 	}
 	{
 		en = "the Dust Dancer"
-		de = ""
+		de = "der Staubtänzer"
 	}
 	{
 		en = "the Golden Vulture"
-		de = ""
+		de = "der Goldene Geier"
 	}
 	{
 		en = "The Scorpion"
-		de = ""
+		de = "Der Skorpion"
 	}
 	{
 		en = "The Ghost of the Sands"
-		de = ""
+		de = "Der Geist der Dünen"
 	}
 	{
 		en = "The Serpent"
-		de = ""
+		de = "Die Schlange"
 	}
 	{
 		en = "The Blight"
-		de = ""
+		de = "Der Pesthauch"
 	}
 	{
 		en = "The Silver Mace"
-		de = ""
+		de = "Der Silberkolben"
 	}
 	{
 		en = "The Desert Prince"
-		de = ""
+		de = "Der Wüstenprinz"
 	}
 	{
 		en = "The Elusive"
-		de = ""
+		de = "Das Phantom"
 	}
 	{
 		en = "The Shadow"
-		de = ""
+		de = "Der Schatten"
 	}
 	{
 		en = "The Plunderer"
-		de = ""
+		de = "Der Plünderer"
 	}
 	{
 		en = "The Robber"
-		de = ""
+		de = "Der Räuber"
 	}
 	{
 		en = "The Nomad King"
-		de = ""
+		de = "Der Nomadenkönig"
 	}
 	{
 		en = "The Thief of the Sands"
-		de = ""
+		de = "Der Dieb der Dünen"
 	}
 	{
 		en = "The Traders' Bane"
-		de = ""
+		de = "Der Händlerschreck"
 	}
 	{
 		en = "The Desert Rat"
-		de = ""
+		de = "Die Wüstenratte"
 	}
 	{
 		en = "The Black Fang"
-		de = ""
+		de = "Der Schwarze Fangzahn"
 	}
 	{
 		en = "The Snake"
-		de = ""
+		de = "Die Natter"
 	}
 	{
 		en = "The Desert Raider"
-		de = ""
+		de = "Der Wüstenräuber"
 	}
 	{
 		en = "The Scourge"
-		de = ""
+		de = "Die Geißel"
 	}
 	{
 		en = "The Cursed"
-		de = ""
+		de = "Der Verfluchte"
 	}
 	{
 		en = "The Raven"
-		de = ""
+		de = "Der Rabe"
 	}
 	{
 		en = "The Nomad"
-		de = ""
+		de = "Der Nomade"
 	}
 	{
 		en = "The Red"
-		de = ""
+		de = "Der Rote"
 	}
 	{
 		en = "The Exiled"
-		de = ""
+		de = "Der Verbannte"
 	}
 	{
 		en = "The Vulture"
-		de = ""
+		de = "Der Geier"
 	}
 	{
 		en = "The Living Mirage"
-		de = ""
+		de = "Die Lebende Fata Morgana"
 	}
 	{
 		en = "The Free Prince"
-		de = ""
+		de = "Der Freie Prinz"
 	}
 	{
 		en = "The Prince of the Sands"
-		de = ""
+		de = "Der Prinz der Dünen"
 	}
 	{
 		en = "The Dust Dancer"
-		de = ""
+		de = "Der Staubtänzer"
 	}
 	{
 		en = "The Golden Vulture"
-		de = ""
+		de = "Der Goldene Geier"
 	}
 	{
 		en = "%randomsouthernname% the Viper"
-		de = ""
+		de = "%randomsouthernname% die Viper"
 	}
 	{
 		en = "%randomsouthernname% the Blademaster"
-		de = ""
+		de = "%randomsouthernname% der Klingenmeister"
 	}
 	{
 		en = "%randomsouthernname% the Desert Devil"
-		de = ""
+		de = "%randomsouthernname% der Wüstenteufel"
 	}
 	{
 		en = "%randomsouthernname% the Elusive"
-		de = ""
+		de = "%randomsouthernname% das Phantom"
 	}
 	{
 		en = "%randomsouthernname% the Shadow"
-		de = ""
+		de = "%randomsouthernname% der Schatten"
 	}
 	{
 		en = "%randomsouthernname% the Snake"
-		de = ""
+		de = "%randomsouthernname% die Natter"
 	}
 	{
 		en = "The Whirlwind"
-		de = ""
+		de = "Der Wirbelwind"
 	}
 	{
 		en = "The Sand Devil"
-		de = ""
+		de = "Der Sandteufel"
 	}
 	{
 		en = "%randomsouthernname% the Sandviper"
-		de = ""
+		de = "%randomsouthernname% die Sandviper"
 	}
 	{
 		en = "%randomsouthernname% the Exiled"
-		de = ""
+		de = "%randomsouthernname% der Verbannte"
 	}
 	{
 		en = "%randomsouthernname% the Blade Dancer"
-		de = ""
+		de = "%randomsouthernname% der Klingentänzer"
 	}
 	{
 		en = "%randomsouthernname% the Swift"
-		de = ""
+		de = "%randomsouthernname% der Flinke"
 	}
 	{
 		en = "%randomsouthernname% the Undefeated"
-		de = ""
+		de = "%randomsouthernname% der Unbesiegte"
 	}
 	{
 		en = "%randomsouthernname% the Dust Dancer"
-		de = ""
+		de = "%randomsouthernname% der Staubtänzer"
 	}
 	{
 		en = "%randomsouthernname% the Glistening Edge"
-		de = ""
+		de = "%randomsouthernname% die Gleißende Schneide"
 	}
 	{
 		en = "%randomsouthernname% the Crimson Edge"
-		de = ""
+		de = "%randomsouthernname% die Blutrote Schneide"
 	}
 	{
 		en = "%randomsouthernname% the Flying Blade"
-		de = ""
+		de = "%randomsouthernname% die Fliegende Klinge"
 	}
 	{
 		en = "%randomsouthernname% the Dust Devil"
-		de = ""
+		de = "%randomsouthernname% der Staubteufel"
 	}
 	{
 		en = "The Striking Wind"
-		de = ""
+		de = "Der Peitschende Wind"
 	}
 	{
 		en = "The Black Hawk"
-		de = ""
+		de = "Der Schwarze Falke"
 	}
 	{
 		en = "The Executioner"
-		de = ""
+		de = "Der Henker"
 	}
 	{
 		en = "The Sand Giant"
-		de = ""
+		de = "Der Sandriese"
 	}
 	{
 		en = "The Gilder's Chosen"
-		de = ""
+		de = "Der Auserwählte des Vergolders"
 	}
 	{
 		en = "The Mountain"
-		de = ""
+		de = "Der Berg"
 	}
 	{
 		en = "The Scimitar"
-		de = ""
+		de = "Der Krummsäbel"
 	}
 	{
 		en = "%randomsouthernname% the Gilded"
-		de = ""
+		de = "%randomsouthernname% der Vergoldete"
 	}
 	{
 		en = "The Raging Nomad"
-		de = ""
+		de = "Der Rasende Nomade"
 	}
 	{
 		en = "%randomsouthernname% the Immortal"
-		de = ""
+		de = "%randomsouthernname% der Unsterbliche"
 	}
 	{
 		en = "The Headcollector"
-		de = ""
+		de = "Der Kopfsammler"
 	}
 	{
 		en = "The Giant"
-		de = ""
+		de = "Der Riese"
 	}
 	{
 		en = "The Rock"
-		de = ""
+		de = "Der Fels"
 	}
 	{
 		en = "The Sandstorm"
-		de = ""
+		de = "Der Sandsturm"
 	}
 	{
 		en = "The Headcrusher"
-		de = ""
+		de = "Der Kopfzermalmer"
 	}
 	{
 		en = "The Ifrit"
-		de = ""
+		de = "Der Ifrit"
 	}
 	{
 		en = "%randomsouthernname% the Lion"
-		de = ""
+		de = "%randomsouthernname% der Löwe"
 	}
 	{
 		en = "the Sand Stalker"
-		de = ""
+		de = "der Sandpirscher"
 	}
 	{
 		en = "the Desert Stalker"
-		de = ""
+		de = "der Wüstenjäger"
 	}
 	{
 		en = "the Eagle"
-		de = ""
+		de = "der Adler"
 	}
 	{
 		en = "the Hawk"
-		de = ""
+		de = "der Falke"
 	}
 	{
 		en = "the Deathstalker"
-		de = ""
+		de = "der Todesjäger"
 	}
 	{
 		en = "the Master Archer"
-		de = ""
+		de = "der Meisterschütze"
 	}
 	{
 		en = "the Hunter"
-		de = ""
+		de = "der Jäger"
 	}
 	{
 		en = "the Ray of Light"
-		de = ""
+		de = "der Lichtstrahl"
 	}
 	{
 		en = "the Gilders' Hand"
-		de = ""
+		de = "die Hand des Vergolders"
 	}
 	{
 		en = "Eye of the Hawk"
-		de = ""
+		de = "Falkenauge"
 	}
 	{
 		en = "the Stinger"
-		de = ""
+		de = "der Stachel"
 	}
 	{
 		en = "the Heartseeker"
-		de = ""
+		de = "der Herzsucher"
 	}
 	{
 		en = "Count"
-		de = ""
+		de = "Graf"
 	}
 	{
 		en = "Baron"
-		de = ""
+		de = "Baron"
 	}
 	{
 		en = "Duke"
-		de = ""
+		de = "Herzog"
 	}
 	{
 		en = "the Vizier of War"
-		de = ""
+		de = "der Kriegswesir"
 	}
 	{
 		en = "the Vizier of Treasury"
-		de = ""
+		de = "der Schatzwesir"
 	}
 	{
 		en = "the Vizier of Trade"
-		de = ""
+		de = "der Handelswesir"
 	}
 	{
 		en = "the Grand Vizier"
-		de = ""
+		de = "der Großwesir"
 	}
 	{
 		en = "the Master Astrologer"
-		de = ""
+		de = "der Oberste Astrologe"
 	}
 	{
 		en = "the High Priest"
-		de = ""
+		de = "der Hohepriester"
 	}
 	{
 		en = "the Berserker"
-		de = ""
+		de = "der Berserker"
 	}
 	{
 		en = "the Dog"
-		de = ""
+		de = "der Hund"
 	}
 	{
 		en = "the Hound"
-		de = ""
+		de = "der Bluthund"
 	}
 	{
 		en = "the Bloody"
-		de = ""
+		de = "der Blutige"
 	}
 	{
 		en = "the Wolf"
-		de = ""
+		de = "der Wolf"
 	}
 	{
 		en = "the Blade"
-		de = ""
+		de = "die Klinge"
 	}
 	{
 		en = "the Younger"
-		de = ""
+		de = "der Jüngere"
 	}
 	{
 		en = "the Older"
-		de = ""
+		de = "der Ältere"
 	}
 	{
 		en = "the Black"
-		de = ""
+		de = "der Schwarze"
 	}
 	{
 		en = "Orcbane"
-		de = ""
+		de = "Orkschreck"
 	}
 	{
 		en = "the Knightslayer"
-		de = ""
+		de = "der Rittertöter"
 	}
 	{
 		en = "the Falcon"
-		de = ""
+		de = "der Falke"
 	}
 	{
 		en = "the Legend"
-		de = ""
+		de = "die Legende"
 	}
 	{
 		en = "the Master"
-		de = ""
+		de = "der Meister"
 	}
 	{
 		en = "the Fencer"
-		de = ""
+		de = "der Fechter"
 	}
 	{
 		en = "the Fast"
-		de = ""
+		de = "der Schnelle"
 	}
 	{
 		en = "Quickblade"
-		de = ""
+		de = "Flinkklinge"
 	}
 	{
 		en = "the Swift"
-		de = ""
+		de = "der Flinke"
 	}
 	{
 		en = "Bladedancer"
-		de = ""
+		de = "Klingentänzer"
 	}
 	{
 		en = "the Unbeaten"
-		de = ""
+		de = "der Ungeschlagene"
 	}
 	{
 		en = "the Master of the Realm"
-		de = ""
+		de = "der Meister des Reiches"
 	}
 	{
 		en = "the Elder"
-		de = ""
+		de = "der Ältere"
 	}
 	{
 		en = "the Skillful"
-		de = ""
+		de = "der Geschickte"
 	}
 	{
 		en = "the Flying Blade"
-		de = ""
+		de = "die Fliegende Klinge"
 	}
 	{
 		en = "the Dancing Blade"
-		de = ""
+		de = "die Tanzende Klinge"
 	}
 	{
 		en = "The Lone Wolf"
-		de = ""
+		de = "Der Einsame Wolf"
 	}
 	{
 		en = "The Wolf"
-		de = ""
+		de = "Der Wolf"
 	}
 	{
 		en = "The Hound"
-		de = ""
+		de = "Der Bluthund"
 	}
 	{
 		en = "Steelwielder"
-		de = ""
+		de = "Stahlschwinger"
 	}
 	{
 		en = "The Slayer"
-		de = ""
+		de = "Der Bezwinger"
 	}
 	{
 		en = "The Defiler"
-		de = ""
+		de = "Der Schänder"
 	}
 	{
 		en = "The Knightslayer"
-		de = ""
+		de = "Der Rittertöter"
 	}
 	{
 		en = "The Hedge Knight"
-		de = ""
+		de = "Der Heckenritter"
 	}
 	{
 		en = "The Fallen Knight"
-		de = ""
+		de = "Der Gefallene Ritter"
 	}
 	{
 		en = "Mancrusher"
-		de = ""
+		de = "Männerbrecher"
 	}
 	{
 		en = "Warshout"
-		de = ""
+		de = "Kriegsschrei"
 	}
 	{
 		en = "The Skulltaker"
-		de = ""
+		de = "Der Schädelsammler"
 	}
 	{
 		en = "The Cleaver"
-		de = ""
+		de = "Das Hackmesser"
 	}
 	{
 		en = "%randomname% the Marksman"
-		de = ""
+		de = "%randomname% der Schütze"
 	}
 	{
 		en = "Sureshot"
-		de = ""
+		de = "Blattschuss"
 	}
 	{
 		en = "%randomname% the Master Archer"
-		de = ""
+		de = "%randomname% der Meisterschütze"
 	}
 	{
 		en = "%randomname% the Hunter"
-		de = ""
+		de = "%randomname% der Jäger"
 	}
 	{
 		en = "%randomname% the Sniper"
-		de = ""
+		de = "%randomname% der Heckenschütze"
 	}
 	{
 		en = "Hundred Paces"
-		de = ""
+		de = "Hundert Schritt"
 	}
 	{
 		en = "%randomname% Quick Shot"
-		de = ""
+		de = "%randomname% Schnellschuss"
 	}
 	{
 		en = "%randomname% the Headhunter"
-		de = ""
+		de = "%randomname% der Kopfjäger"
 	}
 	{
 		en = "Deadeye"
-		de = ""
+		de = "Scharfauge"
 	}
 	{
 		en = "%randomname% the Sharpshooter"
-		de = ""
+		de = "%randomname% der Scharfschütze"
 	}
 	{
 		en = "%randomname% the Shooter"
-		de = ""
+		de = "%randomname% der Bogenschütze"
 	}
 	{
 		en = "%randomname% Featherdraw"
-		de = ""
+		de = "%randomname% Federzug"
 	}
 	{
 		en = "%randomname% the Whistling Death"
-		de = ""
+		de = "%randomname% der Pfeifende Tod"
 	}
 	{
 		en = "%randomname% the Poker"
-		de = ""
+		de = "%randomname% der Piekser"
 	}
 	{
 		en = "The Eagle"
-		de = ""
+		de = "Der Adler"
 	}
 	{
 		en = "%randomname% Truestrike"
-		de = ""
+		de = "%randomname% Volltreffer"
 	}
 	{
 		en = "%randomname% the True Shot"
-		de = ""
+		de = "%randomname% der Treffsichere"
 	}
 	{
 		en = "The Oathkeeper"
-		de = ""
+		de = "Der Eidwahrer"
 	}
 	{
 		en = "%randomname% the Oathbringer"
-		de = ""
+		de = "%randomname% der Eidbringer"
 	}
 	{
 		en = "Anselm's Hammer"
-		de = ""
+		de = "Anselms Hammer"
 	}
 	{
 		en = "Anselm's Shield"
-		de = ""
+		de = "Anselms Schild"
 	}
 	{
 		en = "Anselm's Sword"
-		de = ""
+		de = "Anselms Schwert"
 	}
 	{
 		en = "%randomname% the Oathsworn"
-		de = ""
+		de = "%randomname% der Eidgeschworene"
 	}
 	{
 		en = "%randomname% the Crusader"
-		de = ""
+		de = "%randomname% der Kreuzfahrer"
 	}
 	{
 		en = "%randomname% the Zealot"
-		de = ""
+		de = "%randomname% der Eiferer"
 	}
 	{
 		en = "%randomname% the Pious"
-		de = ""
+		de = "%randomname% der Fromme"
 	}
 	{
 		en = "%randomname% the Devoted"
-		de = ""
+		de = "%randomname% der Ergebene"
 	}
 	{
 		en = "%randomname% the Paladin"
-		de = ""
+		de = "%randomname% der Paladin"
 	}
 	{
 		en = "%randomname% the Righteous"
-		de = ""
+		de = "%randomname% der Rechtschaffene"
 	}
 	{
 		en = "the Builder"
-		de = ""
+		de = "der Baumeister"
 	}
 	{
 		en = "Bricklayer"
-		de = ""
+		de = "Steinsetzer"
 	}
 	{
 		en = "the Architect"
-		de = ""
+		de = "der Architekt"
 	}
 	{
 		en = "the Artisan"
-		de = ""
+		de = "der Kunsthandwerker"
 	}
 	{
 		en = "the Conscript"
-		de = ""
+		de = "der Zwangsrekrut"
 	}
 	{
 		en = "the Militiaman"
-		de = ""
+		de = "der Milizionär"
 	}
 	{
 		en = "the Footman"
-		de = ""
+		de = "der Fußsoldat"
 	}
 	{
 		en = "Hamfisted"
-		de = ""
+		de = "Schinkenfaust"
 	}
 	{
 		en = "the Mauler"
-		de = ""
+		de = "der Zerfleischer"
 	}
 	{
 		en = "the Rock"
-		de = ""
+		de = "der Fels"
 	}
 	{
 		en = "Ironjaw"
-		de = ""
+		de = "Eisenkinn"
 	}
 	{
 		en = "the Brawler"
-		de = ""
+		de = "der Raufbold"
 	}
 	{
 		en = "the Weasel"
-		de = ""
+		de = "das Wiesel"
 	}
 	{
 		en = "Silver-Tongue"
-		de = ""
+		de = "Silberzunge"
 	}
 	{
 		en = "the Sutler"
-		de = ""
+		de = "der Marketender"
 	}
 	{
 		en = "the Peddler"
-		de = ""
+		de = "der Hausierer"
 	}
 	{
 		en = "the Merchant"
-		de = ""
+		de = "der Händler"
 	}
 	{
 		en = "the Nighthunter"
-		de = ""
+		de = "der Nachtjäger"
 	}
 	{
 		en = "the Witchhunter"
-		de = ""
+		de = "der Hexenjäger"
 	}
 	{
 		en = "the Exorciser"
-		de = ""
+		de = "der Exorzist"
 	}
 	{
 		en = "the Torturer"
-		de = ""
+		de = "der Folterer"
 	}
 	{
 		en = "the Gravedigger"
-		de = ""
+		de = "der Totengräber"
 	}
 	{
 		en = "the Shoveler"
-		de = ""
+		de = "der Schaufler"
 	}
 	{
 		en = "Gravespotter"
-		de = ""
+		de = "Grabspäher"
 	}
 	{
 		en = "the Odd"
-		de = ""
+		de = "der Sonderling"
 	}
 	{
 		en = "Longnose"
-		de = ""
+		de = "Langnase"
 	}
 	{
 		en = "the Rat"
-		de = ""
+		de = "die Ratte"
 	}
 	{
 		en = "the Ratcatcher"
-		de = ""
+		de = "der Rattenfänger"
 	}
 	{
 		en = "the Tepid"
-		de = ""
+		de = "der Laue"
 	}
 	{
 		en = "the Bastard"
-		de = ""
+		de = "der Bastard"
 	}
 	{
 		en = "the Mistake"
-		de = ""
+		de = "der Fehltritt"
 	}
 	{
 		en = "Cuckchild"
-		de = ""
+		de = "Kuckuckskind"
 	}
 	{
 		en = "the Secret Son"
-		de = ""
+		de = "der Heimliche Sohn"
 	}
 	{
 		en = "Whoreson"
-		de = ""
+		de = "Hurensohn"
 	}
 	{
 		en = "the Tarnish"
-		de = ""
+		de = "der Schandfleck"
 	}
 	{
 		en = "the Believer"
-		de = ""
+		de = "der Gläubige"
 	}
 	{
 		en = "the Seeker"
-		de = ""
+		de = "der Suchende"
 	}
 	{
 		en = "the Thaumaturge"
-		de = ""
+		de = "der Wundertäter"
 	}
 	{
 		en = "the Pure"
-		de = ""
+		de = "der Reine"
 	}
 	{
 		en = "the Flagellant"
-		de = ""
+		de = "der Geißler"
 	}
 	{
 		en = "The Butcher"
-		de = ""
+		de = "Der Schlächter"
 	}
 	{
 		en = "%randomname% the Knife"
-		de = ""
+		de = "%randomname% das Messer"
 	}
 	{
 		en = "%randomname% the Slaughterer"
-		de = ""
+		de = "%randomname% der Metzler"
 	}
 	{
 		en = "King %randomname%"
-		de = ""
+		de = "König %randomname%"
 	}
 	{
 		en = "%randomname% the Ox"
-		de = ""
+		de = "%randomname% der Ochse"
 	}
 	{
 		en = "%randomname% the Marauder"
-		de = ""
+		de = "%randomname% der Marodeur"
 	}
 	{
 		en = "%randomname% the Snake"
-		de = ""
+		de = "%randomname% die Natter"
 	}
 	{
 		en = "%randomname% Four Fingers"
-		de = ""
+		de = "%randomname% Vierfinger"
 	}
 	{
 		en = "Barabas Brimstone"
-		de = ""
+		de = "Barabas Schwefel"
 	}
 	{
 		en = "Rotor Ravensblack"
-		de = ""
+		de = "Rotor Rabenschwarz"
 	}
 	{
 		en = "Black Crow Balthasar"
-		de = ""
+		de = "Schwarzkrähe Balthasar"
 	}
 	{
 		en = "The Bull of %randomtown%"
-		de = ""
+		de = "Der Stier von %randomtown%"
 	}
 	{
 		en = "%randomname% Bloodbeard"
-		de = ""
+		de = "%randomname% Blutbart"
 	}
 	{
 		en = "Mead Jar %randomname%"
-		de = ""
+		de = "Metkrug %randomname%"
 	}
 	{
 		en = "Bloody %randomname%"
-		de = ""
+		de = "%randomname% der Blutige"
 	}
 	{
 		en = "Dreaded %randomname%"
-		de = ""
+		de = "%randomname% der Gefürchtete"
 	}
 	{
 		en = "The Swine"
-		de = ""
+		de = "Die Sau"
 	}
 	{
 		en = "%randomname% the Cruel"
-		de = ""
+		de = "%randomname% der Grausame"
 	}
 	{
 		en = "%randomname% the Outcast"
-		de = ""
+		de = "%randomname% der Ausgestoßene"
 	}
 	{
 		en = "The Robber Baron"
-		de = ""
+		de = "Der Raubritter"
 	}
 	{
 		en = "Red Viper"
-		de = ""
+		de = "Rote Viper"
 	}
 	{
 		en = "%randomname% the Brigand"
-		de = ""
+		de = "%randomname% der Bandit"
 	}
 	{
 		en = "%randomname% the Scourge"
-		de = ""
+		de = "%randomname% die Geißel"
 	}
 	{
 		en = "The Raiding Lord"
-		de = ""
+		de = "Der Plünderfürst"
 	}
 	{
 		en = "The Manhunter"
-		de = ""
+		de = "Der Menschenjäger"
 	}
 	{
 		en = "Big %randomname%"
-		de = ""
+		de = "%randomname% der Große"
 	}
 	{
 		en = "%randomname% the Savage"
-		de = ""
+		de = "%randomname% der Ungezähmte"
 	}
 	{
 		en = "Infamous %randomname%"
-		de = ""
+		de = "%randomname% der Berüchtigte"
 	}
 	{
 		en = "The Menace of %randomtown%"
-		de = ""
+		de = "Der Schrecken von %randomtown%"
 	}
 	{
 		en = "%randomname% the Red"
-		de = ""
+		de = "%randomname% der Rote"
 	}
 	{
 		en = "Gunther the Grinning"
-		de = ""
+		de = "Gunther der Grinsende"
 	}
 	{
 		en = "%randomname% the Hyena"
-		de = ""
+		de = "%randomname% die Hyäne"
 	}
 	{
 		en = "%randomname% the Hawk"
-		de = ""
+		de = "%randomname% der Falke"
 	}
 	{
 		en = "%randomname% the Mad"
-		de = ""
+		de = "%randomname% der Wahnsinnige"
 	}
 	{
 		en = "%randomname% the Brute"
-		de = ""
+		de = "%randomname% der Rohling"
 	}
 	{
 		en = "%randomname% the Pillager"
-		de = ""
+		de = "%randomname% der Brandschatzer"
 	}
 	{
 		en = "Lars the Lunatic"
-		de = ""
+		de = "Lars der Irre"
 	}
 	{
 		en = "%randomname% the Free"
-		de = ""
+		de = "%randomname% der Freie"
 	}
 	{
 		en = "Black Eyes Einhart"
-		de = ""
+		de = "Schwarzauge Einhart"
 	}
 	{
 		en = "Oswall the Odd"
-		de = ""
+		de = "Oswall der Sonderling"
 	}
 	{
 		en = "Brokk Mad Eyes"
-		de = ""
+		de = "Brokk Irrblick"
 	}
 	{
 		en = "%randomname% the Ashen Prince"
-		de = ""
+		de = "%randomname% der Aschfahle Prinz"
 	}
 	{
 		en = "The Scourge of %randomtown%"
-		de = ""
+		de = "Die Geißel von %randomtown%"
 	}
 	{
 		en = "%randomname% the Bleak"
-		de = ""
+		de = "%randomname% der Düstere"
 	}
 	{
 		en = "Bleak Blade Ingram"
-		de = ""
+		de = "Düsterklinge Ingram"
 	}
 	{
 		en = "%randomname% the Pickpocket"
-		de = ""
+		de = "%randomname% der Taschendieb"
 	}
 	{
 		en = "Mickel Copperheart"
-		de = ""
+		de = "Mickel Kupferherz"
 	}
 	{
 		en = "Casper the Cutpurse"
-		de = ""
+		de = "Casper der Beutelschneider"
 	}
 	{
 		en = "Ottel Bleakheart"
-		de = ""
+		de = "Ottel Düsterherz"
 	}
 	{
 		en = "Joost Crowntaker"
-		de = ""
+		de = "Joost Kronenräuber"
 	}
 	{
 		en = "Baltasar the Toothless"
-		de = ""
+		de = "Baltasar der Zahnlose"
 	}
 	{
 		en = "Walter the Spider"
-		de = ""
+		de = "Walter die Spinne"
 	}
 	{
 		en = "August the Gravedigger"
-		de = ""
+		de = "August der Totengräber"
 	}
 	{
 		en = "Ogg-Sattoth the Grand Devourer"
-		de = ""
+		de = "Ogg-Sattoth der Große Verschlinger"
 	}
 	{
 		en = "Kha-Athlu the All-Ender"
-		de = ""
+		de = "Kha-Athlu das Ende aller Dinge"
 	}
 	{
 		en = "Shaggaruth the Unending"
-		de = ""
+		de = "Shaggaruth der Unendliche"
 	}
 	{
 		en = "Gla-Oth the Endless Maw"
-		de = ""
+		de = "Gla-Oth der Endlose Schlund"
 	}
 	{
 		en = "Gu-Shogg the Thousand-Armed Thresher"
-		de = ""
+		de = "Gu-Shogg der Tausendarmige Drescher"
 	}
 	{
 		en = "Chtan-Nahitil the Gorger of All"
-		de = ""
+		de = "Chtan-Nahitil der Allesfresser"
 	}
 	{
 		en = "Xa-Shutar the Eater of Worlds"
-		de = ""
+		de = "Xa-Shutar der Weltenfresser"
 	}
 	{
 		en = "Thohochoth the All-Ender"
-		de = ""
+		de = "Thohochoth das Ende aller Dinge"
 	}
 	{
 		en = "Naccorath the Eternal"
-		de = ""
+		de = "Naccorath der Ewige"
 	}
 	{
 		en = "Xapocathlu the All-Reaching"
-		de = ""
+		de = "Xapocathlu der Allumspannende"
 	}
 	{
 		en = "the Returned"
-		de = ""
+		de = "der Zurückgekehrte"
 	}
 	{
 		en = "the Restorator"
-		de = ""
+		de = "der Erneuerer"
 	}
 	{
 		en = "the Ancient"
-		de = ""
+		de = "der Uralte"
 	}
 	{
 		en = "the Guardian"
-		de = ""
+		de = "der Wächter"
 	}
 	{
 		en = "the Second"
-		de = ""
+		de = "der Zweite"
 	}
 	{
 		en = "the Herald"
-		de = ""
+		de = "der Herold"
 	}
 	{
 		en = "the Unearthed"
-		de = ""
+		de = "der Ausgegrabene"
 	}
 	{
 		en = "the Forgotten"
-		de = ""
+		de = "der Vergessene"
 	}
 	{
 		en = "the Protector"
-		de = ""
+		de = "der Beschützer"
 	}
 	{
 		en = "the Honored"
-		de = ""
+		de = "der Geehrte"
 	}
 	{
 		en = "the Defender"
-		de = ""
+		de = "der Verteidiger"
 	}
 	{
 		en = "of the North"
-		de = ""
+		de = "aus dem Norden"
 	}
 	{
 		en = "the Glorious"
-		de = ""
+		de = "der Glorreiche"
 	}
 	{
 		en = "the Favored"
-		de = ""
+		de = "der Begünstigte"
 	}
 	{
 		en = "the Stabber"
-		de = ""
+		de = "der Messerstecher"
 	}
 	{
 		en = "the Insidious"
-		de = ""
+		de = "der Heimtückische"
 	}
 	{
 		en = "Throatcutter"
-		de = ""
+		de = "Gurgelschneider"
 	}
 	{
 		en = "Knifelicker"
-		de = ""
+		de = "Messerlecker"
 	}
 	{
 		en = "the Skinner"
-		de = ""
+		de = "der Häuter"
 	}
 	{
 		en = "Eyegouger"
-		de = ""
+		de = "Augenstecher"
 	}
 	{
 		en = "Rotgut"
-		de = ""
+		de = "Faulbauch"
 	}
 	{
 		en = "the Cutter"
-		de = ""
+		de = "der Schlitzer"
 	}
 	{
 		en = "Nosebiter"
-		de = ""
+		de = "Nasenbeißer"
 	}
 	{
 		en = "the Sticker"
-		de = ""
+		de = "der Aufspießer"
 	}
 	{
 		en = "the Stalker"
-		de = ""
+		de = "der Pirscher"
 	}
 	{
 		en = "the Shadowwalker"
-		de = ""
+		de = "der Schattenwandler"
 	}
 	{
 		en = "the Fogwalker"
-		de = ""
+		de = "der Nebelwandler"
 	}
 	{
 		en = "the Cunning"
-		de = ""
+		de = "der Listige"
 	}
 	{
 		en = "the Backstabber"
-		de = ""
+		de = "der Hinterhältige"
 	}
 	{
 		en = "Hooked Blade"
-		de = ""
+		de = "Hakenklinge"
 	}
 	{
 		en = "Gutstabber"
-		de = ""
+		de = "Bauchstecher"
 	}
 	{
 		en = "Earripper"
-		de = ""
+		de = "Ohrenreißer"
 	}
 	{
 		en = "Necksnapper"
-		de = ""
+		de = "Halsumdreher"
 	}
 	{
 		en = "the Knifejuggler"
-		de = ""
+		de = "der Messerjongleur"
 	}
 	{
 		en = "the Decayed"
-		de = ""
+		de = "der Verweste"
 	}
 	{
 		en = "the Unburied"
-		de = ""
+		de = "der Unbestattete"
 	}
 	{
 		en = "the Rotten"
-		de = ""
+		de = "der Verfaulte"
 	}
 	{
 		en = "the Defiled"
-		de = ""
+		de = "der Geschändete"
 	}
 	{
 		en = "the Undying"
-		de = ""
+		de = "der Unvergängliche"
 	}
 	{
 		en = "the Corrupted"
-		de = ""
+		de = "der Verderbte"
 	}
 	{
 		en = "the Unbreakable"
-		de = ""
+		de = "der Unzerbrechliche"
 	}
 	{
 		en = "the Oathbreaker"
-		de = ""
+		de = "der Eidbrecher"
 	}
 	{
 		en = "the Lost"
-		de = ""
+		de = "der Verlorene"
 	}
 	{
 		en = "the Fallen Hero"
-		de = ""
+		de = "der Gefallene Held"
 	}
 	{
 		en = "the Cruel"
-		de = ""
+		de = "der Grausame"
 	}
 	{
 		en = "the Prince of Rot"
-		de = ""
+		de = "der Prinz der Fäulnis"
 	}
 	{
 		en = "the Hollow"
-		de = ""
+		de = "der Hohle"
 	}
 	{
 		en = "the Ghost"
-		de = ""
+		de = "der Geist"
 	}
 	{
 		en = "the Soulless"
-		de = ""
+		de = "der Seelenlose"
 	}
 	{
 		en = "the Vessel"
-		de = ""
+		de = "das Gefäß"
 	}
 	{
 		en = "King of Worms"
-		de = ""
+		de = "König der Würmer"
 	}
 	{
 		en = "%randomname% the Undying"
-		de = ""
+		de = "%randomname% der Unvergängliche"
 	}
 	{
 		en = "%randomname% the Black"
-		de = ""
+		de = "%randomname% der Schwarze"
 	}
 	{
 		en = "%randomname% the Necromancer"
-		de = ""
+		de = "%randomname% der Nekromant"
 	}
 	{
 		en = "The Puppeteer"
-		de = ""
+		de = "Der Puppenspieler"
 	}
 	{
 		en = "The Plaguebringer"
-		de = ""
+		de = "Der Seuchenbringer"
 	}
 	{
 		en = "The Dark Master"
-		de = ""
+		de = "Der Dunkle Meister"
 	}
 	{
 		en = "The Reanimator"
-		de = ""
+		de = "Der Wiedererwecker"
 	}
 	{
 		en = "%randomname% the Obsessed"
-		de = ""
+		de = "%randomname% der Besessene"
 	}
 	{
 		en = "The Pale Duke"
-		de = ""
+		de = "Der Bleiche Herzog"
 	}
 	{
 		en = "The Master of Undeath"
-		de = ""
+		de = "Der Meister des Untodes"
 	}
 	{
 		en = "%randomname% the Apostate"
-		de = ""
+		de = "%randomname% der Abtrünnige"
 	}
 	{
 		en = "%randomname% the Knowledgeable"
-		de = ""
+		de = "%randomname% der Wissende"
 	}
 	{
 		en = "%randomname% the Wormbitten"
-		de = ""
+		de = "%randomname% der Wurmzerfressene"
 	}
 	{
 		en = "%randomname% the Unholy"
-		de = ""
+		de = "%randomname% der Unheilige"
 	}
 	{
 		en = "%randomname% the Enlightened"
-		de = ""
+		de = "%randomname% der Erleuchtete"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
