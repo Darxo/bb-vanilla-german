@@ -109,10 +109,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "NeverTrustAMercenary"
-		de = ""
-	}
-	{
 		// text = "You gain [color=" + this.Const.UI.Color.PositiveEventValue + "]" + this.Flags.get("Bribe") + "[/color] Crowns"
 		mode = "pattern"
 		en = "You gain <n:val_tag> Crowns"
@@ -125,10 +121,6 @@ local pairs = [
 	{
 		en = "To arms!"
 		de = "Zu den Waffen!"
-	}
-	{
-		en = "Mercs"
-		de = ""
 	}
 	{
 		en = "On your return..."

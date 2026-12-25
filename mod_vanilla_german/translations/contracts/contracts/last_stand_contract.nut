@@ -176,9 +176,5 @@ local pairs = [
 		en = "A flock of scavenging nachzehrers."
 		de = "Ein Rudel aasfressender Nachzehrer."
 	}
-	{
-		en = "selection"
-		de = ""
-	}
 ]
 ::Rosetta.add(rosetta, pairs);

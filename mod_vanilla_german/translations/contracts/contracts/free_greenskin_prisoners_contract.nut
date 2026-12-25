@@ -19,10 +19,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Ambush"
-		de = ""
-	}
-	{
 		// "Return with the freed prisoners to " + this.Contract.m.Home.getName()
 		mode = "pattern"
 		en = "Return with the freed prisoners to <this.Contract.m.Home.getName()>"

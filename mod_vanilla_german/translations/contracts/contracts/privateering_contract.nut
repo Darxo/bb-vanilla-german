@@ -27,12 +27,6 @@ local pairs = [
 		de = "Im Krieg Partei ergriffen"
 	}
 	{
-		// local party = f.spawnEntity(origin.getTile(), origin.getName() + " Company", true, this.Const.World.Spawn.Noble, 190 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult(), this.Contract.getMinibossModifier());
-		mode = "pattern"
-		en = "<origin.getName()> Company"
-		de = ""
-	}
-	{
 		en = "Professional soldiers in service to local lords."
 		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}
@@ -115,10 +109,6 @@ local pairs = [
 	{
 		en = "Changed sides in the war"
 		de = "Seitenwechsel im Krieg"
-	}
-	{
-		en = "NeverTrustAMercenary"
-		de = ""
 	}
 	{
 		// text = "You gain " + this.Contract.m.Item.getName()

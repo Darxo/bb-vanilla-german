@@ -51,10 +51,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Mercs"
-		de = ""
-	}
-	{
 		en = "It's not worth dying over. Take that damn cargo and be gone."
 		de = ""
 	}

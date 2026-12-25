@@ -15,12 +15,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		// local party = faction.spawnEntity(this.Contract.getHome().getTile(), this.Contract.getHome().getName() + " Company", true, this.Const.World.Spawn.Noble, 110 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult(), this.Contract.getMinibossModifier());
-		mode = "pattern"
-		en = "<this.Contract.getHome().getName()> Company"
-		de = ""
-	}
-	{
 		en = "Professional soldiers in service to local lords."
 		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}

@@ -15,12 +15,6 @@ local pairs = [
 		de = "Im Krieg Partei ergriffen"
 	}
 	{
-		// local party = f.spawnEntity(this.Contract.m.Destination.getTile(), candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.Noble, this.Math.rand(100, 150) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult(), this.Contract.getMinibossModifier());
-		mode = "pattern"
-		en = "<candidates[this.Math.rand(0, candidates.len()-1)].getNameOnly()> Company"
-		de = ""
-	}
-	{
 		en = "Professional soldiers in service to local lords."
 		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}

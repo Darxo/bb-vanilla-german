@@ -105,10 +105,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "NeverTrustAMercenary"
-		de = ""
-	}
-	{
 		en = "[img]gfx/ui/events/event_78.png[/img]{You tell the men that you are good friends with their %noblehouse% and have no intention of souring those relations. One of the attackers is given pause.%SPEECH_ON%Dammit, he could be lying, but if he ain't... this isn't worth the trouble. Let's get out of here.%SPEECH_OFF% | With a few terse words, you tell the men that you're quite familiar with the %noblehouse% family, naming a few of the lineage by name. The men settle their swords, not wishing to muddy the situation any further. Better safe than sorry in this world. | You let the men know that you're in good with the %noblehouse% family. They ask you to prove it, and you do by telling them every noble name you can, and a little about the particular proclivities of some of them. The proof is sufficient - the attackers put down their weapons and leave you alone.}"
 		de = ""
 	}
@@ -212,10 +208,6 @@ local pairs = [
 	}
 	{
 		en = "Defend the caravan!"
-		de = ""
-	}
-	{
-		en = "Vampires"
 		de = ""
 	}
 	{

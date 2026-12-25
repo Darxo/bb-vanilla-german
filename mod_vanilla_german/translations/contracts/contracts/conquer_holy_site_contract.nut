@@ -181,12 +181,6 @@ local pairs = [
 		de = "Du erhältst <n> Kronen"
 	}
 	{
-		// local party = f.spawnEntity(tiles[0].Tile, candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.Noble, 170 * this.getDifficultyMult() * this.getScaledDifficultyMult(), this.getMinibossModifier());
-		mode = "pattern"
-		en = "<candidates[this.Math.rand(0, candidates.len()-1)].getNameOnly()> Company"
-		de = ""
-	}
-	{
 		en = "Professional soldiers in service to local lords."
 		de = "Berufssoldaten im Dienst der örtlichen Fürsten."
 	}

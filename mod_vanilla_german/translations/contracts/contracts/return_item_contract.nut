@@ -103,10 +103,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "NeverTrustAMercenary"
-		de = ""
-	}
-	{
 		en = "We're paid to return it, and that's what we'll do."
 		de = ""
 	}

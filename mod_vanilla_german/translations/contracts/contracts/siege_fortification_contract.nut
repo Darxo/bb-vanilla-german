@@ -342,11 +342,5 @@ local pairs = [
 		en = "A caravan with armed escorts transporting provisions, supplies and equipment between settlements."
 		de = "Eine Karawane mit bewaffneter Eskorte, die Proviant, Vorräte und Ausrüstung zwischen den Siedlungen befördert."
 	}
-	{
-		// local party = f.spawnEntity(tile, castles[this.Math.rand(0, castles.len() - 1)].getName() + " Company", true, this.Const.World.Spawn.Noble, castles[this.Math.rand(0, castles.len() - 1)].getResources(), this.getMinibossModifier());
-		mode = "pattern"
-		en = "<castles[this.Math.rand(0, castles.len()-1)].getName()> Company"
-		de = ""
-	}
 ]
 ::Rosetta.add(rosetta, pairs);

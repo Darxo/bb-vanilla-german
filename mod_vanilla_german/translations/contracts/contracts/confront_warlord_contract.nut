@@ -105,10 +105,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Berserkers"
-		de = ""
-	}
-	{
 		en = "This isn't our fight."
 		de = ""
 	}

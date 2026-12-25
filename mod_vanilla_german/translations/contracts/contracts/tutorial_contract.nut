@@ -11,10 +11,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "Tutorial1"
-		de = ""
-	}
-	{
 		en = "One-Eye"
 		de = ""
 	}
@@ -190,10 +186,6 @@ local pairs = [
 	}
 	{
 		en = "Someone"
-		de = ""
-	}
-	{
-		en = "Corpse"
 		de = ""
 	}
 ]

@@ -77,10 +77,6 @@ local pairs = [
 		de = ""
 	}
 	{
-		en = "NeverTrustAMercenary"
-		de = ""
-	}
-	{
 		en = "[img]gfx/ui/events/event_57.png[/img]{Maybe %employer% was just trying to kill people after some treasure? That... that makes sense, right? You decide to let the men go in exchange for a map that shows you the way to %treasure_location% %treasure_direction% from here. | %employer% didn't say anything about these men having a map... maybe he was trying to erase that knowledge? Who knows. But the temptation of treasure is too much for you and you decide to let the men go in exchange for the information. Their map reveals %treasure_location%. It lies %treasure_direction% from where you stand. | When you were a kid, you used to go on treasure hunts all the time. It's... oddly thrilling. You don't know why, but the allure of revisiting that old adventure has you letting the men go. In return, they show you the map which reveals %treasure_location%, the location of a hidden cache of... who knows? All you really know is that it is due %treasure_direction% from where you stand.}"
 		de = ""
 	}

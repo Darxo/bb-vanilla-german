@@ -99,10 +99,6 @@ local pairs = [
 		de = "Zu den Waffen!"
 	}
 	{
-		en = "Event"
-		de = ""
-	}
-	{
 		en = "[img]gfx/ui/events/event_07.png[/img]You decide to wait it out. As you sit and listen the dying man's wails slowly quiet down into silence, %randombrother% grabs you by the shoulder and points a little ways off. There are some brigands coming toward the crucified fella. They get there and talk for a time. One man takes out a dagger and starts stabbing it into the dying man's toes. His wails aren't quiet any longer. One of the brigands turns around laughing. He stops. He says something. He points. You've been seen! Before those arseholes can get into formation, you order the %companyname% to charge!"
 		de = ""
 	}
