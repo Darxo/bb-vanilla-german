@@ -50,5 +50,11 @@ local pairs = [
 		en = "Something seems wrong."
 		de = "Hier stimmt etwas nicht."
 	}
+	{
+		skip_unmatched = true // from decisive_battle_contract.nut, has to load before the general "Return to <town>"
+		mode = "pattern"
+		en = "Return to <town:str> to claim your payment"
+		de = "Kehre nach <town> zurück und hole dir deinen Lohn ab"
+	}
 ]
 ::Rosetta.add(rosetta, pairs);
