@@ -781,10 +781,6 @@ local pairs = [
 		en = "Relations: <relation:str>"
 		de = "Beziehungen: <relation:t>"
 	}
-	{
-		en = "Relations: Neutral"
-		de = "Beziehungen: Neutral"
-	}
 	// FILE: entity.zip/data_001/scripts/entity/world/world_entity.nut
 	{
 		// text = start + this.removeFromBeginningOfText("The ", this.Const.Strings.EntityName[i])
@@ -829,26 +825,6 @@ local pairs = [
 	{
 		en = "Unknown"
 		de = "Unbekannt"
-	}
-	{
-		en = "A Rachegeist"
-		de = "Ein Rachegeist"
-	}
-	{
-		en = "A Geist"
-		de = "Ein Geist"
-	}
-	{
-		en = "An Irrlicht"
-		de = "Ein Irrlicht"
-	}
-	{
-		en = "An Ifrit"
-		de = "Ein Ifrit"
-	}
-	{
-		en = "A Gladiator"
-		de = "Ein Gladiator"
 	}
 	{
 		en = "A Caravan Guard"
@@ -1006,106 +982,6 @@ local pairs = [
 	{
 		en = "A plethora of Irrlicht"
 		de = "Unzählige Irrlichter"
-	}
-	{
-		en = "A few Kraken"
-		de = "Ein paar Kraken"
-	}
-	{
-		en = "Some Kraken"
-		de = "Einige Kraken"
-	}
-	{
-		en = "Many Kraken"
-		de = "Viele Kraken"
-	}
-	{
-		en = "Lots of Kraken"
-		de = "Sehr viele Kraken"
-	}
-	{
-		en = "A plethora of Kraken"
-		de = "Unzählige Kraken"
-	}
-	{
-		en = "A few Hexen"
-		de = "Ein paar Hexen"
-	}
-	{
-		en = "Some Hexen"
-		de = "Einige Hexen"
-	}
-	{
-		en = "Many Hexen"
-		de = "Viele Hexen"
-	}
-	{
-		en = "Lots of Hexen"
-		de = "Sehr viele Hexen"
-	}
-	{
-		en = "A plethora of Hexen"
-		de = "Unzählige Hexen"
-	}
-	{
-		en = "A few Ifrits"
-		de = "Ein paar Ifrits"
-	}
-	{
-		en = "Some Ifrits"
-		de = "Einige Ifrits"
-	}
-	{
-		en = "Many Ifrits"
-		de = "Viele Ifrits"
-	}
-	{
-		en = "Lots of Ifrits"
-		de = "Sehr viele Ifrits"
-	}
-	{
-		en = "A plethora of Ifrits"
-		de = "Unzählige Ifrits"
-	}
-	{
-		en = "A few Alps"
-		de = "Ein paar Alps"
-	}
-	{
-		en = "Some Alps"
-		de = "Einige Alps"
-	}
-	{
-		en = "Many Alps"
-		de = "Viele Alps"
-	}
-	{
-		en = "Lots of Alps"
-		de = "Sehr viele Alps"
-	}
-	{
-		en = "A plethora of Alps"
-		de = "Unzählige Alps"
-	}
-	{
-		en = "A few Schrats"
-		de = "Ein paar Schrats"
-	}
-	{
-		en = "Some Schrats"
-		de = "Einige Schrats"
-	}
-	{
-		en = "Many Schrats"
-		de = "Viele Schrats"
-	}
-	{
-		en = "Lots of Schrats"
-		de = "Sehr viele Schrats"
-	}
-	{
-		en = "A plethora of Schrats"
-		de = "Unzählige Schrats"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

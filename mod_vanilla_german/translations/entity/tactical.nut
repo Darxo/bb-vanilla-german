@@ -146,62 +146,6 @@ local pairs = [
 		en = "an <name:str>"
 		de = "<name:t>"
 	}
-	{
-		en = "a Rachegeist"
-		de = "Rachegeist"
-	}
-	{
-		en = "a Geist"
-		de = "Geist"
-	}
-	{
-		en = "a Nachzehrer"
-		de = "Nachzehrer"
-	}
-	{
-		en = "a Lindwurm"
-		de = "Lindwurm"
-	}
-	{
-		en = "an Unhold"
-		de = "Unhold"
-	}
-	{
-		en = "a Webknecht"
-		de = "Webknecht"
-	}
-	{
-		en = "an Alp"
-		de = "Alp"
-	}
-	{
-		en = "a Hexe"
-		de = "Hexe"
-	}
-	{
-		en = "a Schrat"
-		de = "Schrat"
-	}
-	{
-		en = "a Kraken"
-		de = "Kraken"
-	}
-	{
-		en = "an Irrlicht"
-		de = "Irrlicht"
-	}
-	{
-		en = "an Ifrit"
-		de = "Ifrit"
-	}
-	{
-		en = "a Gladiator"
-		de = "Gladiator"
-	}
-	{
-		en = "a Wolf"
-		de = "Wolf"
-	}
 	// FILE: entity.zip/data_001/scripts/entity/tactical/enemies/alp.nut
 	{
 		en = "Corpse"
