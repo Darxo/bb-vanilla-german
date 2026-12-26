@@ -2,13 +2,13 @@
 	ID = "mod_vanilla_german",
 	Name = "German Vanilla Translation",
 	Version = "0.1.0",
-	// GitHubURL = "https://github.com/Darxo/REPONAME",
+	GitHubURL = "https://github.com/Darxo/bb-vanilla-german",
 	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
 		mod = {id = "vanilla", version = "1.5.2-3"},
 		author = "Darxo",
 		lang = "de",
 	},
-	CheckDuplicates = true, // Set to false for releases
+	CheckDuplicates = false, // Set to false for releases
 }
 
 ::VanillaGerman.HooksMod <- ::Hooks.register(::VanillaGerman.ID, ::VanillaGerman.Version, ::VanillaGerman.Name);
@@ -20,8 +20,8 @@
 ::VanillaGerman.HooksMod.queue([">mod_msu", ">mod_rosetta"], function() {
 	::VanillaGerman.Mod <- ::MSU.Class.Mod(::VanillaGerman.ID, ::VanillaGerman.Version, ::VanillaGerman.Name);
 
-	// ::VanillaGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::VanillaGerman.GitHubURL);
-	// ::VanillaGerman.Mod.Registry.setUpdateSource(::MSU.System.Registry.ModSourceDomain.GitHub);
+	::VanillaGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::VanillaGerman.GitHubURL);
+	::VanillaGerman.Mod.Registry.setUpdateSource(::MSU.System.Registry.ModSourceDomain.GitHub);
 
 	// Rosetta does not ship with German, so we register it ourselves
 	::Rosetta.addLang("de", {
