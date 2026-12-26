@@ -1,0 +1,92 @@
+*Deutsche Version: [README.md](README.md)*
+
+# Vanilla Deutsch
+
+A German translation of Battle Brothers and all its DLCs.
+
+The mod is built on the [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) framework, which swaps the English text for German while the game is running. No game files are replaced, so the translation is more compatible with other mods than [translations that replace game files](#comparison-with-other-translations) and keeps working after game updates. In return, it only covers about 99% of the text in the game's scripts for now and requires [a few other mods](#installation).
+
+The text was translated by AI, while the difficult cases were decided by me, a native German speaker. I have only skimmed the events and contracts, so please report anything that sounds off.
+
+# Installation
+
+1. Install the required mods:
+	- [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
+	- [MSU](https://www.nexusmods.com/battlebrothers/mods/479) >= 1.6.0
+	- [stdlib](https://www.nexusmods.com/battlebrothers/mods/676) >= 2.5
+	- [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) >= 0.6.0
+2. Download `mod_vanilla_german.zip` from the [latest release](https://github.com/Darxo/bb-vanilla-german/releases/latest), not "Source code"
+3. Put the file into the game's `data` folder without unpacking it. To update, replace the old file
+
+The DLCs are not required.
+
+# What is not translated?
+
+- **Many buttons and some headings**, such as the main menu and the options. They are in the interface files, which Rosetta can't translate yet
+- **A few texts that Rosetta doesn't reach yet**, such as the morale and relation labels, the tavern and the harbor. Most of them are already translated and will show up in German once Rosetta supports them
+- **Names of people and towns.** They stay as they are on purpose
+
+## How much is translated?
+
+The scripts of Battle Brothers 1.5.2.3 contain roughly 550,000 words.
+
+| Part | Words | Translated |
+|---|---|---|
+| Events | ~220,000 | complete |
+| Contracts | ~200,000 | complete |
+| Everything else in the scripts | ~125,000 | almost complete, [see above](#what-is-not-translated) |
+| Labels in the interface files | ~700 | not yet, Rosetta can't reach them so far |
+
+These are estimates, based on comparing the game's scripts with our translation files.
+
+# Features
+
+- **Clear terms instead of literal ones:** game terms are chosen to be short and easy to tell apart. "Maximum Fatigue" is "Ausdauer" (stamina), and "Melee Skill" and "Melee Defense" are "Nahkampf" and "Nahabwehr"
+- **Consistent wording:** the same game term has the same German name everywhere. The rules and the glossary are public, see [TRANSLATING.md](TRANSLATING.md)
+- **Fitting forms of address:** peasants address you with "Ihr", nobles talk down to you with "du"
+- **Umlauts on the world map:** the game can't display them there by itself, so this mod fixes that. Region names are the exception
+
+# Comparison with other translations
+
+Before Rosetta, the usual way to translate the game was to ship edited copies of its files. The [German translation for the base game and Legends](https://www.nexusmods.com/battlebrothers/mods/1085) works this way, for example. Its base game part (version 1.2.13) replaces more than 2,000 script files.
+
+| | Replaced game files | Vanilla Deutsch (Rosetta) |
+|---|---|---|
+| **Game files replaced** | Every file with translated text | None |
+| **After a game update** | Still contains the old game code, so it can undo fixes until it is rebuilt | Keeps working. Only new or changed text is in English until we translate it |
+| **Mods that replace the same file** | Only one of the two versions is loaded | No conflict |
+| **Mods that look for English words** | Can break without an error message, see below | Mostly keep working, because the text in the game files stays English |
+| **Text from other mods** | Needs edited copies of that mod's files, made for one specific version | Text that is identical to the base game is translated automatically. The rest can be added by a separate Rosetta translation |
+| **Buttons and menus** | Can be translated | Mostly in English for now |
+| **Other mods required** | Few or none | Rosetta and the mods it needs |
+
+### Why English words matter to other mods
+
+Some mods read the game's text to decide what to do. The best known case is MSU, which many other mods build on. It works out a weapon's type by looking for words like "Sword" or "Two-Handed" in the weapon's category text. If a translation has replaced that text with "Schwert", MSU no longer recognizes the weapon as a sword, and perks and skills that depend on the weapon type stop working for it. Other mods, such as Reforged and Legends, search tooltips for English phrases in order to change them.
+
+With Rosetta, the category text stays English inside the game, and tooltips are translated just before they are shown. Some names and descriptions are translated earlier, so a mod that compares those can still run into trouble, but this is much rarer.
+
+### Which one to choose
+
+Replacing files has one real advantage: it reaches every button and menu. In return, it ties you to one version of the game and of each translated mod. We think that is the worse deal, especially if you play with other mods.
+
+# Compatibility
+
+- **Game version:** made for 1.5.2.3. On other versions, text that differs stays in English
+- **Savegames:** you can add the mod to existing savegames and remove it again at any time. Most text switches language immediately. Some of it is stored in the savegame, though, and keeps the language it was created in:
+	- **Permanently:** backstories of existing characters, titles, regions, the mottos of noble houses and obituary entries
+	- **Temporarily:** objectives and payment of contracts you have already accepted
+	- To see as much as possible in German, start a new campaign
+- **Other mods:** no game files are replaced, so conflicts are unlikely. New text from other mods stays in English, unless there is a Rosetta translation for it
+
+## Not compatible with
+
+- Other German translations of the base game. Only use one at a time
+
+# Credits
+
+- **Original texts:** [Overhype Studios](https://battlebrothersgame.com). The stories, characters and humor of Battle Brothers are theirs, this mod only brings them into German
+- **Translation:** Claude (AI by Anthropic), with rules, decisions and corrections by Darxo
+- **Rosetta:** [Suor](https://github.com/Suor/battle-brothers-rosetta). Without this framework, the mod wouldn't exist in this form
+
+This is an unofficial fan project and is not affiliated with Overhype Studios.
