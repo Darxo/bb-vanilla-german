@@ -17,7 +17,14 @@
 	"mod_rosetta >= 0.6.0",
 ]);
 
-::VanillaGerman.HooksMod.queue([">mod_msu", ">mod_rosetta"], function() {
+local loadOrder = [
+	">mod_msu",
+	">mod_rosetta",
+	"<mod_reforged", // Overhaul mod
+	"<mod_hardened", // Overhaul mod
+];
+
+::VanillaGerman.HooksMod.queue(loadOrder, function() {
 	::VanillaGerman.Mod <- ::MSU.Class.Mod(::VanillaGerman.ID, ::VanillaGerman.Version, ::VanillaGerman.Name);
 
 	::VanillaGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::VanillaGerman.GitHubURL);
