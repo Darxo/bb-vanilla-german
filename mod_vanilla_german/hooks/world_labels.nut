@@ -53,4 +53,11 @@ local convertLabel = function( _entity )
 		__original();
 		convertLabel(this);
 	}
+
+	// Vanilla does not write the text here, but other mods do, e.g. Hardened
+	q.setShowName = @(__original) function( _b )
+	{
+		__original(_b);
+		convertLabel(this);
+	}
 });
