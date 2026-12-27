@@ -8,6 +8,7 @@ foreach (key, list in ::Const.Strings)
 
 	foreach (i, title in list)
 	{
-		list[i] = ::Rosetta.translate(title);
+		// The id allows a different translation in a single list, e.g. "RF_BansheeTitles:the Hollow" for a female title
+		list[i] = ::Rosetta.translate(title, key + ":" + title);
 	}
 }
