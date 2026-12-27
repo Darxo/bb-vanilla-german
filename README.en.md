@@ -11,9 +11,7 @@ The text was translated by AI, while the difficult cases were decided by me, a n
 # Installation
 
 1. Install the required mods:
-	- [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
 	- [MSU](https://www.nexusmods.com/battlebrothers/mods/479) >= 1.6.0
-	- [stdlib](https://www.nexusmods.com/battlebrothers/mods/676) >= 2.5
 	- [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) >= 0.6.0
 2. Download `mod_vanilla_german.zip` from the [latest release](https://github.com/Darxo/bb-vanilla-german/releases/latest), not "Source code"
 3. Put the file into the game's `data` folder without unpacking it. To update, replace the old file
@@ -48,17 +46,18 @@ These are estimates, based on comparing the game's scripts with our translation 
 
 # Comparison with other translations
 
-Before Rosetta, the usual way to translate the game was to ship edited copies of its files. The [German translation for the base game and Legends](https://www.nexusmods.com/battlebrothers/mods/1085) works this way, for example. Its base game part (version 1.2.13) replaces more than 2,000 script files.
+Vanilla Deutsch is not the first German translation of Battle Brothers. We know of three others, and all of them ship edited copies of the game's files, which was the usual way before Rosetta. The base game part of the [latest one](https://www.nexusmods.com/battlebrothers/mods/1085) (version 1.2.13), for example, replaces more than 2,000 script files.
 
-| | Replaced game files | Vanilla Deutsch (Rosetta) |
+| | Replaced game files | Rosetta |
 |---|---|---|
 | **Game files replaced** | Every file with translated text | None |
-| **After a game update** | Still contains the old game code, so it can undo fixes until it is rebuilt | Keeps working. Only new or changed text is in English until we translate it |
+| **After a game update** | The game ignores the translated scripts, because its own are now newer. Almost all text is in English again until the translation is updated | Usually keeps working. Only new or changed text is in English until we translate it |
+| **Decompilation errors** | The game's scripts are only available in compiled form and have to be converted back into readable code, which doesn't always work perfectly. Any mistake ends up in the running game | We only take the text from the converted scripts, the game keeps running its own code. At worst, a text stays in English |
 | **Mods that replace the same file** | Only one of the two versions is loaded | No conflict |
 | **Mods that look for English words** | Can break without an error message, see below | Mostly keep working, because the text in the game files stays English |
 | **Text from other mods** | Needs edited copies of that mod's files, made for one specific version | Text that is identical to the base game is translated automatically. The rest can be added by a separate Rosetta translation |
-| **Buttons and menus** | Can be translated | Mostly in English for now |
-| **Other mods required** | Few or none | Rosetta and the mods it needs |
+| **Buttons and menus** | Translated | Mostly in English for now |
+| **Other mods required** | Few or none | Rosetta and the few mods it needs |
 
 ### Why English words matter to other mods
 

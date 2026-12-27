@@ -11,9 +11,7 @@ Die Texte wurden von einer KI übersetzt, über die schwierigen Fälle habe ich 
 # Installation
 
 1. Installiere die benötigten Mods:
-	- [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
 	- [MSU](https://www.nexusmods.com/battlebrothers/mods/479) ab Version 1.6.0
-	- [stdlib](https://www.nexusmods.com/battlebrothers/mods/676) ab Version 2.5
 	- [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) ab Version 0.6.0
 2. Lade `mod_vanilla_german.zip` aus dem [neuesten Release](https://github.com/Darxo/bb-vanilla-german/releases/latest) herunter, nicht "Source code"
 3. Lege die Datei ungeöffnet in den Ordner `data` des Spiels. Bei einem Update ersetzt du die alte Datei
@@ -48,17 +46,18 @@ Die Zahlen sind Schätzungen. Sie beruhen auf einem Vergleich der Spielskripte m
 
 # Vergleich mit anderen Übersetzungen
 
-Vor Rosetta wurde das Spiel meist übersetzt, indem man bearbeitete Original-Kopien der Spieldateien mitlieferte. So funktioniert zum Beispiel die [deutsche Übersetzung für das Grundspiel und Legends](https://www.nexusmods.com/battlebrothers/mods/1085). Ihr Teil für das Grundspiel (Version 1.2.13) ersetzt mehr als 2.000 Skriptdateien.
+Vanilla Deutsch ist nicht die erste deutsche Übersetzung von Battle Brothers. Wir kennen drei weitere, und alle liefern bearbeitete Kopien der Spieldateien mit, wie es vor Rosetta üblich war. Bei der [neuesten](https://www.nexusmods.com/battlebrothers/mods/1085) ersetzt zum Beispiel allein der Teil für das Grundspiel (Version 1.2.13) mehr als 2.000 Skriptdateien.
 
-| | Ersetzte Spieldateien | Vanilla Deutsch (Rosetta) |
+| | Ersetzte Spieldateien | Rosetta |
 |---|---|---|
 | **Ersetzte Dateien** | Jede Datei mit übersetztem Text | Keine |
-| **Nach einem Update des Spiels** | Enthält noch den alten Code des Spiels und kann so Fehlerbehebungen rückgängig machen, bis die Übersetzung angepasst wird | Funktioniert weiter. Nur neue oder geänderte Texte sind auf Englisch, bis wir sie übersetzen |
+| **Nach einem Update des Spiels** | Das Spiel ignoriert die übersetzten Skripte, weil seine eigenen jetzt neuer sind. Fast alle Texte sind wieder auf Englisch, bis die Übersetzung aktualisiert wird | Funktioniert in der Regel weiter. Nur neue oder geänderte Texte sind auf Englisch, bis wir sie übersetzen |
+| **Fehler beim Dekompilieren** | Die Skripte des Spiels gibt es nur in kompilierter Form. Sie müssen erst in lesbaren Code zurückverwandelt werden, was nicht immer perfekt klappt. Jeder Fehler dabei landet im laufenden Spiel | Wir entnehmen den zurückverwandelten Skripten nur die Texte, das Spiel verwendet weiter seinen eigenen Code. Schlimmstenfalls bleibt ein Text auf Englisch |
 | **Mods, die dieselbe Datei ersetzen** | Nur eine der beiden Versionen wird geladen | Kein Konflikt |
 | **Mods, die nach englischen Wörtern suchen** | Können ohne Fehlermeldung kaputtgehen, siehe unten | Funktionieren größtenteils weiter, weil die Texte in den Spieldateien englisch bleiben |
 | **Texte aus anderen Mods** | Erfordern bearbeitete Kopien der Dateien dieser Mod, die nur zu einer bestimmten Version passen | Texte, die mit dem Grundspiel übereinstimmen, werden automatisch übersetzt. Der Rest lässt sich durch eine eigene Rosetta-Übersetzung ergänzen |
-| **Knöpfe und Menüs** | Können übersetzt werden | Vorerst größtenteils auf Englisch |
-| **Weitere benötigte Mods** | Wenige oder keine | Rosetta und die Mods, die es voraussetzt |
+| **Knöpfe und Menüs** | Übersetzt | Vorerst größtenteils auf Englisch |
+| **Weitere benötigte Mods** | Wenige oder keine | Rosetta und die wenigen Mods, die es voraussetzt |
 
 ### Warum englische Wörter für andere Mods wichtig sind
 
