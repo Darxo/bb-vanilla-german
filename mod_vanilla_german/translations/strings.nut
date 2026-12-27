@@ -1628,7 +1628,7 @@ local pairs = [
 	}
 	{
 		en = "Forsaken Returned"
-		de = "Heimkehrer"
+		de = "Verfluchte Heimkehrer"
 	}
 	{
 		en = "White Company"
@@ -1676,14 +1676,14 @@ local pairs = [
 	}
 	{
 		en = "Iron Pact"
-		de = "Paktbrüder"
+		de = "Brüder des Eisernen Pakts"
 	}
 	{
 		en = "Blood Bound"
 		de = "Blutsbrüder"
 	}
 	{
-		en = "Bulwark"
+		id = "company:Bulwark"
 		de = "Kompanie Bollwerk"
 	}
 	{
@@ -1708,7 +1708,7 @@ local pairs = [
 	}
 	{
 		en = "Rightful Ravagers"
-		de = "Verwüster im Recht"
+		de = "Verwüster mit Freibrief"
 	}
 	{
 		en = "Forsaken Brigade"

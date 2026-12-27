@@ -252,7 +252,7 @@ local pairs = [
 	}
 	{
 		en = "the Scourge"
-		de = "die Geißel"
+		de = "der Peiniger"
 	}
 	{
 		en = "the Cursed"
@@ -380,7 +380,7 @@ local pairs = [
 	}
 	{
 		en = "The Scourge"
-		de = "Die Geißel"
+		de = "Der Peiniger"
 	}
 	{
 		en = "The Cursed"
@@ -1168,7 +1168,7 @@ local pairs = [
 	}
 	{
 		en = "%randomname% the Scourge"
-		de = "%randomname% die Geißel"
+		de = "%randomname% der Peiniger"
 	}
 	{
 		en = "The Raiding Lord"
@@ -1248,7 +1248,7 @@ local pairs = [
 	}
 	{
 		en = "The Scourge of %randomtown%"
-		de = "Die Geißel von %randomtown%"
+		de = "Der Peiniger von %randomtown%"
 	}
 	{
 		en = "%randomname% the Bleak"

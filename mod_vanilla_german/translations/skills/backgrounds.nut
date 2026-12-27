@@ -1733,7 +1733,7 @@ local pairs = [
 	}
 	{
 		en = "the Desert Scourge"
-		de = "die Geißel der Wüste"
+		de = "der Peiniger der Wüste"
 	}
 	{
 		en = "the Scorpion"
