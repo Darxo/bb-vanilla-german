@@ -55,4 +55,11 @@ local hasTag = function( _text )
 		if (isLowercase(_matches.town)) return null;
 		return "von " + _matches.town;
 	}
+
+	// "<n1:str_tag>'s <item:str> is hit for <v1:val_tag> damage". Mods may write body parts there, e.g. "head (80)" in Hardened
+	function damageItem( _text, _matches )
+	{
+		if (isLowercase(_matches.item)) return null;
+		return _matches.item + " von " + _matches.n1 + " erleidet " + _matches.v1 + " Schaden";
+	}
 }

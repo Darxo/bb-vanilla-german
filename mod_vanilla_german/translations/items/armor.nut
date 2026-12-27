@@ -147,7 +147,7 @@ local pairs = [
 		// this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s " + this.getName() + " is hit for [b]" + this.Math.floor(_damage) + "[/b] damage");
 		mode = "pattern"
 		en = "<n1:str_tag>'s <item:str> is hit for <v1:val_tag> damage"
-		de = "<item> von <n1> erleidet <v1> Schaden"
+		use = ::VanillaGerman.Patterns.damageItem
 	}
 	// FILE: armor.zip/data_001/scripts/items/armor/barbarians/animal_hide_armor.nut
 	{
