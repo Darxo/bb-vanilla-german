@@ -1,7 +1,7 @@
 ::VanillaGerman <- {
 	ID = "mod_vanilla_german",
-	Name = "German Vanilla Translation",
-	Version = "0.1.0",
+	Name = "Vanilla Deutsch",
+	Version = "1.0.0",
 	GitHubURL = "https://github.com/Darxo/bb-vanilla-german",
 	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
 		mod = {id = "vanilla", version = "1.5.2-3"},
@@ -68,7 +68,7 @@ local loadOrder = [
 					local b = key in pair ? pair[key] : null;
 					if (a != b)
 					{
-						::logWarning("German Vanilla: conflicting translations for '" + pair.en + "' (" + key + "): '" + a + "' / '" + b + "'");
+						::logWarning(::VanillaGerman.Name + ": conflicting translations for '" + pair.en + "' (" + key + "): '" + a + "' / '" + b + "'");
 					}
 				}
 			}
