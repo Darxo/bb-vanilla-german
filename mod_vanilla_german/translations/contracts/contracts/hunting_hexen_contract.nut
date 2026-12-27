@@ -92,7 +92,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_106.png[/img]{With a flip of her hand and a bump of her wrist the witch shunts the green vial down her sleeve. The remaining blue vial she holds out to you.%SPEECH_ON%A smart man you are, sellsword.%SPEECH_OFF%She snorts harshly, her fat nose shriveling into a maggot's girth before flopping back down.%SPEECH_ON%I do sense sharp minded men in your blood, sellsword. I'd almost want to have the blood for myself.%SPEECH_OFF%Her eyes stare at you like a cat upon a delimbed cricket, a cricket which still dares to move. But then her smile returns, more gum than teeth, more black than pink.%SPEECH_ON%Ah, well, a deal is a deal. Here you are.%SPEECH_OFF%She throws the vial through the air and by the time you catch it and look back the witches are gone. You hear the faint cry of horrific torture, its distance seemingly both near and far, and you've little doubt that it is the demise of %employer%'s firstborn.}"

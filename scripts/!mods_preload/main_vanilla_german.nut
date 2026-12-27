@@ -77,6 +77,7 @@ local loadOrder = [
 		}
 	}
 
+	::include("mod_vanilla_german/pattern_checks");		// Used by the translation files
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/translations"));
 	::Rosetta.add = originalAdd;
 

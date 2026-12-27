@@ -371,7 +371,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	// FILE: events_crisis_civilwar.zip/data_001/scripts/events/events/crisis/civilwar_intro_event.nut
 	{
@@ -460,7 +460,7 @@ local pairs = [
 		// text = "You gain " + food.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	// FILE: events_crisis_civilwar.zip/data_001/scripts/events/events/crisis/civilwar_savagery_event.nut
 	{

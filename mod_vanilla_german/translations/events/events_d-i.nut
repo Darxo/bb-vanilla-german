@@ -784,7 +784,7 @@ local pairs = [
 		// text = "You lose " + food.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	// FILE: events_events_d-i.zip/data_001/scripts/events/events/forestlover_event.nut
 	{
@@ -887,7 +887,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		// this.m.UniqueItemName = this.m.NobleName + "\'s Shield";

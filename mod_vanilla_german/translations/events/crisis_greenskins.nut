@@ -46,7 +46,7 @@ local pairs = [
 		// text = "You gain " + food.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_60.png[/img]{You order the men to wait for the right moment.\n\n When the peasants march further down the road, the goblins waylaid them with a volley of poison arrows. The arguing men go down, arrows stuck in their chests, muscles stiffening, faces drawn taut as the poison courses through. A few other men grab the reins from their wives and steer the wagons around. Some stand guard, a bunch of pitchfork-carrying farmers for a  rearguard, but they don't last long in the face of the dishonorable gobbos. Seeing that the goblins are scattered in their attack, you order the %companyname% to begin its own ambush.}"
@@ -398,7 +398,7 @@ local pairs = [
 		// text = _event.m.Dude.getName() + " leaves the " + this.World.Assets.getName()
 		mode = "pattern"
 		en = "<name:str> leaves the <company:str>"
-		de = "<name> verlässt die <company>"
+		use = ::VanillaGerman.Patterns.leaveCompany
 	}
 	// FILE: events_crisis_greenskins.zip/data_001/scripts/events/events/crisis/greenskins_town_destroyed_event.nut
 	{

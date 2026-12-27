@@ -298,7 +298,7 @@ local pairs = [
 		// character.setTitle("of " + this.m.Name);
 		mode = "pattern"
 		en = "of <town:str>"
-		de = "von <town>"
+		use = ::VanillaGerman.Patterns.ofTown
 	}
 	// FILE: factions.zip/data_001/scripts/factions/faction_manager.nut
 	{

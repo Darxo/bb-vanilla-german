@@ -368,7 +368,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "%terrainImage%{You tell the monk to stand down. He shrugs and returns to your side. When you look back at the man you realize he's lit a fire and watch just as he leaps into the well.\n\n The explosion blows out your ears and puts you on the ground. The earth rolls beneath you in tremble that can be felt through the deafness which you are now submerged. A pluming cloud of fire spears into the sky and growls with the clinking and clanking of metals and the dull plops of leather and other goods, and you roll to your belly and cover your head as it all comes down like the scraps of some god's hellstorm.\n\n Absolutely none of the debris is of any use. As for the man himself, well, he got his wish. He no doubt died in the blink of an eye, all that remains are charred chunks here and there and broiled lungs and seared strips of sinews and more. You check to make sure your eyebrows are still there and, satisfied, prepare to move on.}"
@@ -1111,7 +1111,7 @@ local pairs = [
 		skip_unmatched = true // the book, tried after the crowns lines
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		// text = "You gain the " + item.getName()

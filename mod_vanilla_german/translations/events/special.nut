@@ -67,7 +67,7 @@ local pairs = [
 		// text = _event.m.Deserter.getName() + " leaves the " + this.World.Assets.getName()
 		mode = "pattern"
 		en = "<name:str> leaves the <company:str>"
-		de = "<name> verlässt die <company>"
+		use = ::VanillaGerman.Patterns.leaveCompany
 	}
 	// FILE: events_special.zip/data_001/scripts/events/events/special/dismiss_injured_event.nut
 	{
@@ -125,7 +125,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	// FILE: events_special.zip/data_001/scripts/events/events/special/oathtakers_confrontation_event.nut
 	{
@@ -178,7 +178,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_87.png[/img]{You stare in disbelief as your chosen fighters go down. A thought crosses your mind to kill the Oathbringers, but rules are rules and you wouldn't dare infringe on Young Anselm's oath of proper combat. You watch as an Oathbringer takes up Young Anselm's jawbone, presses thumb to mandible, and promptly snaps the relic in half.%SPEECH_ON%Despite our victory, even we Oathbringers can see that we've both our errors. So let schism grace schism! Through us we all take on the Oath of Failure, and see unto this world that we find true followers of the Oaths...%SPEECH_OFF%The Oathbringer stares at you through the broken bones, himself shielded by a dead man's decree.%SPEECH_ON%When Young Anselm's guidance finds fulfillment, only then shall he be made whole again.%SPEECH_OFF%The Oathbringer turns and leaves. Your heart races with ideas of stabbing him in the back, cobbling Anselm's remains back together, and completing your ultimate task. But the notion passes. To do such a thing would curse you forever with having ruined your firmest beliefs. You simply watch the Oathbringer go, knowing that the Oaths and all its believers may one day come back together, but it will not be in your lifetime.}"

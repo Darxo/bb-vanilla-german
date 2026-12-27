@@ -117,7 +117,7 @@ local pairs = [
 		// text = "You gain " + part.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_14.png[/img]{A wheelbarrow is needed to haul the huge organ. %anatomist% claims it is the heart of an Unhold and will be of plenty use as a specimen of study. The wheelbarrow is lowered and you both take a look at it, yourself an uncultured and uneducated layman looking at something gross and unsightly, and the anatomist an uncultured and educated layman looking at something gross and fascinating. What has you uneasy is that something so massive could be at the core of beast. The heart of man is small, yet it pumps with the fire and determination to bring all under his domain. Yet this heart...\n\nDisturbingly, %anatomist% balls up his fist and punches it into one of the heart's chambers. You can see the muscle moving, seemingly pumping and throbbing like it may have once done. He takes his hand back out and looks upon the grime there: black tissues and a filmy layer of mold or blood or molding blood.%SPEECH_ON%Our studies will gain much from this specimen.%SPEECH_OFF%He looks at you as though for confirmation. You look at the weighted wheelbarrow and tell him if it's his specimen then it'll be his spine that gets broken hauling the damn thing around.}"
@@ -415,7 +415,7 @@ local pairs = [
 		// text = _event.m.Disowned.getName() + " leaves the " + this.World.Assets.getName()
 		mode = "pattern"
 		en = "<name:str> leaves the <company:str>"
-		de = "<name> verlässt die <company>"
+		use = ::VanillaGerman.Patterns.leaveCompany
 	}
 	{
 		en = "The company gained renown"
@@ -594,7 +594,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_143.png[/img]{You take your hand off your sword and agree with the wily albeit seemingly harmless request. You say he may have a whiff of your wagon if he pays upfront for it. The man nods, and gives out a few crowns. Before cycling around to the back of the cart. He puts his bulbous nose in, snorting around like a pig rooting up the ground.\n\nSuddenly, he snatches up a few jars of incense and tears off the covers. All the dust and powder goes flying, the snowy wastes briefly vibrant, and the chortling man dances through it. You go to knock him out, but he throws the cables of kites at you, knotting you up in their wiry grasps, all the while himself making a daring escape, cackling as the incense drifts off his shoulders like some wayward transient passing a celestial meridian. Furious, and cutting yourself loose of the damned kites, you take inventory of the damage wrought.}"

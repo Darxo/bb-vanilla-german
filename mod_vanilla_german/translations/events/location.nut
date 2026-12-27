@@ -38,7 +38,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_178.png[/img]{The fight is being lost. You know these monstrosities must, in part, be made of those who have fallen before them already. Not wishing to suffer such a fate, you order a retreat. The Flesh Golems are not quick enough to give chase and lumberingly peel off the rearguard and disappear.\n\nYou might still yet return to this place, for why are those things even here at all?}"

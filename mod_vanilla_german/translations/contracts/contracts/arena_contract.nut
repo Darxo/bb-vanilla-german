@@ -244,7 +244,7 @@ local pairs = [
 		// text = bro.getName() + " is now " + this.Const.Strings.getArticle(skill.getName()) + skill.getName()
 		mode = "pattern"
 		en = "<name:str> is now a <trait:str>"
-		de = "<name> ist jetzt <trait>"
+		use = ::VanillaGerman.Patterns.becomeTrait
 	}
 	{
 		skip_unmatched = true // second article

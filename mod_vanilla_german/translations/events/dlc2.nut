@@ -84,7 +84,7 @@ local pairs = [
 		// text = "You lose " + items[i].getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	// FILE: events_dlc2.zip/data_001/scripts/events/events/dlc2/ailing_recovers_event.nut
 	{
@@ -196,7 +196,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	// FILE: events_dlc2.zip/data_001/scripts/events/events/dlc2/alp_nightmare1_event.nut
 	{

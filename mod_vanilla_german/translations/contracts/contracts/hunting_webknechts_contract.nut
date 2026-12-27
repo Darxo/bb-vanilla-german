@@ -142,7 +142,7 @@ local pairs = [
 		// text = "You gain " + food.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

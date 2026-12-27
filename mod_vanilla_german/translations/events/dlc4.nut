@@ -38,7 +38,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "%terrainImage%{You move to take the hound, but as you crouch down one of the sheep bays and charges, knocking you over. The men laugh and by the time you get to your knees another sheep crushes you from behind to many cheers. Drawing out your sword emits a sharp twang that sends the sheep scurrying. When you look back at the hound its nose is to the dirt and its eyes peerless. It has died and the sheep slowly collect around it bleating and crying out. You sheathe your sword and tell the company to move on.}"
@@ -210,7 +210,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	// FILE: events_dlc4.zip/data_001/scripts/events/events/dlc4/cultist_origin_finale_event.nut
 	{
@@ -334,7 +334,7 @@ local pairs = [
 		// text = bro.getName() + " is now " + this.Const.Strings.getArticle(skill.getName()) + skill.getName()
 		mode = "pattern"
 		en = "<name:str> is now a <trait:str>"
-		de = "<name> ist jetzt <trait>"
+		use = ::VanillaGerman.Patterns.becomeTrait
 	}
 	{
 		skip_unmatched = true // second article

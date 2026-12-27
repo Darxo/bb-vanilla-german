@@ -61,7 +61,7 @@ local pairs = [
 		// text = "You gain " + food.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_141.png[/img]{You think it over for a time, and decide to let the anatomist do as he pleases. Stepping aside, you turn to watch the goings on, hoping that this won't be an event to tarnish the %companyname%'s name any more than these quacks already seem determined to do. %anatomist% sidles next to the old man and they look at each other for a moment, and a few peasants stare over as well. The anatomist pops a squat and asks the old man if he realizes he is a charlatan. You put your head in your hands. The old man stands up and pushes the anatomist backward.%SPEECH_ON%And who the fark are you, huh? A traveler with a toolbox of fancy vocabulary, huh?%SPEECH_OFF%The anatomist holds his hands out and plainly explains himself to be an intelligent, very well educated man from- before he can even finish, a peasant comes over and decks him, knocking him right into the mud. The %companyname% jumps in to save the anatomist and in the scuffle a few more blows are exchanged, but thankfully that's where it ends. You get %anatomist% back into your ranks and order everyone to settle down before the sellswords-side of the %companyname% is drawn out into the open for all the laity to see. The elder nods and says he wishes not to invite the militia to these affairs. It seems everyone barely escaped a far more gruesome affair. %anatomist% only looks at the blood coming out of his nose and ponders if anyone has been counting time to see how long it takes to coagulate.}"
@@ -673,7 +673,7 @@ local pairs = [
 		// text = _event.m.Asthmatic.getName() + " gains " + trait.getName()
 		mode = "pattern"
 		en = "<name:str> gains <trait:str>"
-		de = "<name> erhält: <trait>"
+		use = ::VanillaGerman.Patterns.gainTrait
 	}
 	{
 		en = "[img]gfx/ui/events/event_05.png[/img]{You tell %anatomist% no. The anatomist purses his lips and makes some eggheaded argument about the value of medicine and science, and you tell him about the value of a sellsword who doesn't have some fool goofing around with his lungs.}"
@@ -765,7 +765,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_19.png[/img]{You give %anatomist% the go ahead. He smiles like a child given his first gift. As he heads off, you wonder if you've made the wrong choice. You hear the anatomist wrangling with the dog, the clinking of its collar and the growling of it being roughed up. You await the yelp, only to hear instead a that's definitely human, and even a little bit feminine. As you race over to the scene, a large dog bolts past. You find %anatomist% on the ground holding his hand. Undeterred or perhaps trying to find some educational value, the anatomist mutters sweet scientific nothings to himself.%SPEECH_ON%Ah, I think that proves that maybe it did have a little direwolf in its blood.%SPEECH_OFF%Regardless of what %anatomist% could glean from a bleeding wound, the dog itself is nowhere to be found. No doubt it even understand that such a betrayal did not emerge from nothing. If there's direwolf in that dog, then there's also regular dog in that dog, and even a dog knows when its masters have betrayed it.}"

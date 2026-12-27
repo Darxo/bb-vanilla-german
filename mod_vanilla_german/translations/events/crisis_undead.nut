@@ -31,7 +31,7 @@ local pairs = [
 		// text = _event.m.Dude.getName() + " leaves the " + this.World.Assets.getName()
 		mode = "pattern"
 		en = "<name:str> leaves the <company:str>"
-		de = "<name> verlässt die <company>"
+		use = ::VanillaGerman.Patterns.leaveCompany
 	}
 	// FILE: events_crisis_undead.zip/data_001/scripts/events/events/crisis/undead_frozen_pond_event.nut
 	{
@@ -147,7 +147,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_76.png[/img]This is not your problem, nor should it ever be. Hoggart is dead and that's all you need, or want, to know about him or any of his family name. You leave Barnabas there in the rain and return to the %companyname% to plan for the next trip."
@@ -359,7 +359,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_29.png[/img]You tell %randombrother% to hand out some food and supplies. The elder thanks you and says he'll speak highly of the %companyname% wherever he goes. Taking a piece of bread, you squat beside a sickly child and the father holding him. But when you hold the loaf out, the child turns its head up and bites into his father's neck. Any peasant healthy enough to stand does so and runs off. The rest... well, the rest shamble to their feet, faces pale, jaws slacked, eyes glowing red with furious hunger. You quickly order the mercenaries into formation."

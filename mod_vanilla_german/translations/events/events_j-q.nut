@@ -599,7 +599,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	// FILE: events_events_j-q.zip/data_001/scripts/events/events/mason_vs_thief_event.nut
 	{

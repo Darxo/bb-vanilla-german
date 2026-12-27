@@ -66,7 +66,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_37.png[/img]A rugged dog such as he would make for a great mascot. The little mutt could definitely boost morale. You order %bro% to feed it some food in the hopes that it'll tag along. He goes out with a scrap of leftovers and crouches down.%SPEECH_ON%Good dog.%SPEECH_OFF%The mongrel sniffs the food, then chomps down on it - and the mercenary's hand along with it. The brother jumps back, nestling his arm into his chest as though he might lose it otherwise. The dog, on the other hand, swallows the scrap and then runs off."
@@ -526,7 +526,7 @@ local pairs = [
 		// text = _event.m.Bastard.getName() + " leaves the " + this.World.Assets.getName()
 		mode = "pattern"
 		en = "<name:str> leaves the <company:str>"
-		de = "<name> verlässt die <company>"
+		use = ::VanillaGerman.Patterns.leaveCompany
 	}
 	{
 		// text = _event.m.Assassin.getName() + " joins the " + this.World.Assets.getName()
@@ -687,7 +687,7 @@ local pairs = [
 		// text = "You lose " + item.getName()
 		mode = "pattern"
 		en = "<you:word> lose <item:str>"
-		de = "Du verlierst: <item>"
+		use = ::VanillaGerman.Patterns.loseItem
 	}
 	{
 		// item.m.Name = _event.m.Bowyer.getNameOnly() + "\'s " + item.m.Name;

@@ -139,7 +139,7 @@ local pairs = [
 		// text = "You gain " + item.getName()
 		mode = "pattern"
 		en = "<you:word> gain <item:str>"
-		de = "Du erhältst: <item>"
+		use = ::VanillaGerman.Patterns.gainItem
 	}
 	{
 		en = "[img]gfx/ui/events/event_147.png[/img]{You decide to depart the tournament and preserve your men to fight another day. No boos or hisses are heard as this is done in the belly of the arena. It is a bureaucratic affair at best, a small exchange of monetary compensation and you are sent on your way. No grief is given, especially not from fellow gladiators who understand the point of the decision better than anyone. And the crowd? They just want blood, they'll never even notice which bodies carrying it are gone.}"
@@ -183,7 +183,7 @@ local pairs = [
 		// text = bro.getName() + " is now " + this.Const.Strings.getArticle(skill.getName()) + skill.getName()
 		mode = "pattern"
 		en = "<name:str> is now a <trait:str>"
-		de = "<name> ist jetzt <trait>"
+		use = ::VanillaGerman.Patterns.becomeTrait
 	}
 	{
 		skip_unmatched = true // second article
