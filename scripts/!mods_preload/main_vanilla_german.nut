@@ -82,9 +82,12 @@ local loadOrder = [
 	{
 		::Rosetta.activate("de");
 	}
-
-	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/hooks"));
 });
+
+// Runs late, so that our hooks wrap those of other mods. E.g. Hardened writes its own text into the world map labels
+::VanillaGerman.HooksMod.queue(function() {
+	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/hooks"));
+}, ::Hooks.QueueBucket.Last);
 
 // Runs once all mods are loaded, so that their texts and German translations are included
 ::VanillaGerman.HooksMod.queue(function() {
