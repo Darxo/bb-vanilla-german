@@ -63,7 +63,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]-5[/color] Fatigue Recovery per turn"
 		mode = "pattern"
 		en = "<v1:val_tag> Fatigue Recovery per turn"
-		de = "<v1> Erschöpfungsabbau pro Zug"
+		de = "<v1> Erschöpfungs-Abbau pro Zug"
 	}
 	// FILE: injury.zip/data_001/scripts/skills/injury/broken_ribs_injury.nut
 	{

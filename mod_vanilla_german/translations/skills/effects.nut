@@ -328,7 +328,7 @@ local pairs = [
 		// text = "Attacks that miss have [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] of their Fatigue cost refunded"
 		mode = "pattern"
 		en = "Attacks that miss have <v1:val_tag> of their Fatigue cost refunded"
-		de = "Verfehlte Angriffe erstatten <v1> ihrer Erschöpfungskosten zurück"
+		de = "Verfehlte Angriffe erstatten <v1> ihrer Erschöpfungs-Kosten zurück"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/disarmed_effect.nut
 	{
@@ -423,7 +423,7 @@ local pairs = [
 		// text = "An additional [color=" + this.Const.UI.Color.PositiveValue + "]5%[/color] of damage ignores armor when using melee weapons"
 		mode = "pattern"
 		en = "An additional <v1:val_tag> of damage ignores armor when using melee weapons"
-		de = "Zusätzlich <v1> Rüstungsdurchschlag mit Nahkampfwaffen"
+		de = "Zusätzlich <v1> Rüstungs-Durchschlag mit Nahkampfwaffen"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/goblin_grunt_potion_effect.nut
 	{
@@ -438,13 +438,13 @@ local pairs = [
 		// text = "The Action Point costs of the Rotation and Footwork skills are reduced to [color=" + this.Const.UI.Color.PositiveValue + "]2[/color]"
 		mode = "pattern"
 		en = "The Action Point costs of the Rotation and Footwork skills are reduced to <v1:val_tag>"
-		de = "Die Aktionspunktkosten von 'Rotation' und 'Beinarbeit' sinken auf <v1>"
+		de = "Die Aktionspunkt-Kosten von 'Rotation' und 'Beinarbeit' sinken auf <v1>"
 	}
 	{
 		// text = "The Fatigue costs of the Rotation and Footwork skills are reduced by [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color]"
 		mode = "pattern"
 		en = "The Fatigue costs of the Rotation and Footwork skills are reduced by <v1:val_tag>"
-		de = "Die Erschöpfungskosten von 'Rotation' und 'Beinarbeit' sinken um <v1>"
+		de = "Die Erschöpfungs-Kosten von 'Rotation' und 'Beinarbeit' sinken um <v1>"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/goblin_overseer_potion_effect.nut
 	{
@@ -459,7 +459,7 @@ local pairs = [
 		// text = "An additional [color=" + this.Const.UI.Color.PositiveValue + "]5%[/color] of damage ignores armor when using bows or crossbows"
 		mode = "pattern"
 		en = "An additional <v1:val_tag> of damage ignores armor when using bows or crossbows"
-		de = "Zusätzlich <v1> Rüstungsdurchschlag mit Bögen und Armbrüsten"
+		de = "Zusätzlich <v1> Rüstungs-Durchschlag mit Bögen und Armbrüsten"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/goblin_poison_effect.nut
 	{
@@ -937,7 +937,7 @@ local pairs = [
 	}
 	{
 		en = "Using orc weapons no longer imposes additional fatigue costs"
-		de = "Orkwaffen verursachen keine zusätzlichen Erschöpfungskosten mehr"
+		de = "Orkwaffen verursachen keine zusätzlichen Erschöpfungs-Kosten mehr"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/orc_warrior_potion_effect.nut
 	{
@@ -1066,7 +1066,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+4[/color] Fatigue Recovery per turn"
 		mode = "pattern"
 		en = "<v1:val_tag> Fatigue Recovery per turn"
-		de = "<v1> Erschöpfungsabbau pro Zug"
+		de = "<v1> Erschöpfungs-Abbau pro Zug"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/reforming_effect.nut
 	{
@@ -1175,7 +1175,7 @@ local pairs = [
 		// text = "Reduces the Fatigue cost of the \'Shieldwall\' skill by [color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
 		mode = "pattern"
 		en = "Reduces the Fatigue cost of the 'Shieldwall' skill by <v1:val_tag>"
-		de = "Verringert die Erschöpfungskosten von 'Schildwall' um <v1>"
+		de = "Verringert die Erschöpfungs-Kosten von 'Schildwall' um <v1>"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/sleeping_effect.nut
 	{
@@ -1219,7 +1219,7 @@ local pairs = [
 	}
 	{
 		en = "Having readied the spear, this character gains an automatic free attack on any opponent trying to enter into his Zone of Control."
-		de = "Dieser Charakter hält seinen Speer bereit und erhält automatisch einen Gelegenheitsangriff auf jeden Gegner, der in seine Kontrollzone eindringen will."
+		de = "Dieser Charakter hält seinen Speer bereit und erhält automatisch einen Gelegenheits-Angriff auf jeden Gegner, der in seine Kontrollzone eindringen will."
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/spider_poison_coat_effect.nut
 	{
@@ -1355,7 +1355,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]Twice as much damage received by a Webknecht\'s attack will ignore armor[/color]"
 		mode = "pattern"
 		en = "<open:tag>Twice as much damage received by a Webknecht's attack will ignore armor<close:tag>"
-		de = "<open>Angriffe von Webknechten haben doppelten Rüstungsdurchschlag<close>"
+		de = "<open>Angriffe von Webknechten haben doppelten Rüstungs-Durchschlag<close>"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/webknecht_potion_effect.nut
 	{

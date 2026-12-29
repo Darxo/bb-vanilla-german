@@ -1298,7 +1298,7 @@ local pairs = [
 	}
 	{
 		en = "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls."
-		de = "Mit diesen Punkten steigerst du pro Attributsteigerung 3 von 8 Attributen deiner Wahl um einen zufälligen Wert. Jedes Attribut lässt sich dabei nur einmal steigern.\n\nSterne zeigen, dass ein Charakter für ein Attribut besonders begabt ist und dort durchweg besser würfelt."
+		de = "Mit diesen Punkten steigerst du pro Attribut-Steigerung 3 von 8 Attributen deiner Wahl um einen zufälligen Wert. Jedes Attribut lässt sich dabei nur einmal steigern.\n\nSterne zeigen, dass ein Charakter für ein Attribut besonders begabt ist und dort durchweg besser würfelt."
 	}
 	{
 		en = "Compensation"

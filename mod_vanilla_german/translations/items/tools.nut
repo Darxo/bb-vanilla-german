@@ -90,7 +90,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.DamageValue + "]100%[/color] of damage ignores armor"
 		mode = "pattern"
 		en = "<v1:val_tag> of damage ignores armor"
-		de = "<v1> Rüstungsdurchschlag"
+		de = "<v1> Rüstungs-Durchschlag"
 	}
 	{
 		// text = "Has a [color=" + this.Const.UI.Color.DamageValue + "]33%[/color] chance to hit bystanders at the same or lower height level as well."

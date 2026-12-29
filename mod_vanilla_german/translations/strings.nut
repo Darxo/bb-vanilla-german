@@ -4466,7 +4466,7 @@ local pairs = [
 	}
 	{
 		en = "Unlocks the 'Footwork' skill which allows you to leave a Zone of Control without triggering free attacks by using skillful footwork."
-		de = "Schaltet die Fähigkeit 'Beinarbeit' frei, mit der du durch geschickte Schritte eine Kontrollzone verlassen kannst, ohne Gelegenheitsangriffe auszulösen."
+		de = "Schaltet die Fähigkeit 'Beinarbeit' frei, mit der du durch geschickte Schritte eine Kontrollzone verlassen kannst, ohne Gelegenheits-Angriffe auszulösen."
 	}
 	{
 		// Debilitate = "Unlocks the \'Debilitate\' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=" + this.Const.UI.Color.NegativeValue + "]-50%[/color].",
@@ -4560,7 +4560,7 @@ local pairs = [
 		// Duelist = "Become one with your weapon and go for the weak spots! With the offhand free or carrying a buckler or throwable tool (e.g. throwing net), an additional [color=" + this.Const.UI.Color.PositiveValue + "]+25%[/color] of any damage ignores armor. Does not work with two-handed weapons.",
 		mode = "pattern"
 		en = "Become one with your weapon and go for the weak spots! With the offhand free or carrying a buckler or throwable tool (e.g. throwing net), an additional <v1:val_tag> of any damage ignores armor. Does not work with two-handed weapons."
-		de = "Werde eins mit deiner Waffe und ziele auf die Schwachstellen! Ist deine Nebenhand frei oder trägt sie einen Faustschild oder ein Werkzeug (z. B. ein Wurfnetz), erhältst du <v1> Rüstungsdurchschlag. Wirkt nicht mit Zweihandwaffen."
+		de = "Werde eins mit deiner Waffe und ziele auf die Schwachstellen! Ist deine Nebenhand frei oder trägt sie einen Faustschild oder ein Werkzeug (z. B. ein Wurfnetz), erhältst du <v1> Rüstungs-Durchschlag. Wirkt nicht mit Zweihandwaffen."
 	}
 	{
 		// CripplingStrikes = "Cripple your enemies! Lowers the threshold to inflict injuries by [color=" + this.Const.UI.Color.NegativeValue + "]33%[/color] for both melee and ranged attacks.",
@@ -4664,7 +4664,7 @@ local pairs = [
 	}
 	{
 		en = "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents."
-		de = "Das Söldnerleben fällt leicht, wenn man ein Naturtalent ist. Erhalte sofort eine Attributsteigerung mit den höchstmöglichen Werten, aber ohne Begabungen."
+		de = "Das Söldnerleben fällt leicht, wenn man ein Naturtalent ist. Erhalte sofort eine Attribut-Steigerung mit den höchstmöglichen Werten, aber ohne Begabungen."
 	}
 	{
 		// Zweihander = "Fatigue costs for all two-handed weapon skills are reduced by [color=" + this.Const.UI.Color.NegativeValue + "]-20%[/color].",
@@ -4676,7 +4676,7 @@ local pairs = [
 		// Pathfinder = "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=" + this.Const.UI.Color.NegativeValue + "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
 		mode = "pattern"
 		en = "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by <v1:val_tag> to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore."
-		de = "Lerne, dich in schwierigem Gelände zu bewegen. Die Aktionspunktkosten für Bewegung verändern sich in jedem Gelände um <v1>, auf mindestens 2 Aktionspunkte pro Feld, und die Erschöpfungskosten halbieren sich. Höhenunterschiede kosten keine zusätzlichen Aktionspunkte mehr."
+		de = "Lerne, dich in schwierigem Gelände zu bewegen. Die Aktionspunkt-Kosten für Bewegung verändern sich in jedem Gelände um <v1>, auf mindestens 2 Aktionspunkte pro Feld, und die Erschöpfungs-Kosten halbieren sich. Höhenunterschiede kosten keine zusätzlichen Aktionspunkte mehr."
 	}
 	{
 		// FortifiedMind = "An iron will is not swayed from the true path easily. Resolve is increased by [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color].",
@@ -4738,7 +4738,7 @@ local pairs = [
 		// SpecCrossbow = "Master crossbows and firearms, and learn where to aim best. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nAn additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require [color=" + this.Const.UI.Color.NegativeValue + "]6[/color] Action Points to reload and can be fired every turn instead of every other turn.",
 		mode = "pattern"
 		en = "Master crossbows and firearms, and learn where to aim best. Skills build up <v1:val_tag> less Fatigue.\n\nAn additional <v2:val_tag> of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require <v3:val_tag> Action Points to reload and can be fired every turn instead of every other turn."
-		de = "Meistere Armbrüste und Feuerwaffen und lerne, wohin man am besten zielt. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nArmbrüste erhalten zusätzlich <v2> Rüstungsdurchschlag.\n\nHandbüchsen brauchen zum Nachladen nur noch <v3> Aktionspunkte und können jeden Zug abgefeuert werden statt nur jeden zweiten."
+		de = "Meistere Armbrüste und Feuerwaffen und lerne, wohin man am besten zielt. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\nArmbrüste erhalten zusätzlich <v2> Rüstungs-Durchschlag.\n\nHandbüchsen brauchen zum Nachladen nur noch <v3> Aktionspunkte und können jeden Zug abgefeuert werden statt nur jeden zweiten."
 	}
 	{
 		// SpecThrowing = "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nDamage is increased by [color=" + this.Const.UI.Color.PositiveValue + "]30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] when attacking at 3 tiles of distance.",
@@ -4774,7 +4774,7 @@ local pairs = [
 		// SpecSpear = "Master fighting with spears and keeping the enemy at bay. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
 		en = "Master fighting with spears and keeping the enemy at bay. Skills build up <v1:val_tag> less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent."
-		de = "Meistere den Kampf mit Speeren und halte dir den Feind vom Leib. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Speerwall' endet nicht mehr, wenn ein Gegner ihn überwindet. Stattdessen kannst du ihn weiter einsetzen und erhältst weiterhin Gelegenheitsangriffe auf jeden weiteren Gegner, der in deine Kontrollzone eindringen will.\n\nSpetum und Kriegsgabel haben keinen Abzug mehr gegen direkt angrenzende Ziele."
+		de = "Meistere den Kampf mit Speeren und halte dir den Feind vom Leib. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Speerwall' endet nicht mehr, wenn ein Gegner ihn überwindet. Stattdessen kannst du ihn weiter einsetzen und erhältst weiterhin Gelegenheits-Angriffe auf jeden weiteren Gegner, der in deine Kontrollzone eindringen will.\n\nSpetum und Kriegsgabel haben keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecPolearm = "Master polearms and keeping the enemy at bay. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=" + this.Const.UI.Color.NegativeValue + "]5[/color], and no longer have a penalty for attacking targets directly adjacent.",
@@ -4798,7 +4798,7 @@ local pairs = [
 		// SpecFlail = "Master flails and circumvent your opponent\'s shield. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] of armor on head hits.\n\nThresh gains [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit."
 		mode = "pattern"
 		en = "Master flails and circumvent your opponent's shield. Skills build up <v1:val_tag> less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional <v2:val_tag> of armor on head hits.\n\nThresh gains <v3:val_tag> chance to hit."
-		de = "Meistere Flegel und umgehe den Schild deines Gegners. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Kopfschlag' und 'Hagelschlag' ignorieren den Abwehrbonus von Schilden.\n\n'Schmettern' erhält bei Kopftreffern zusätzlich <v2> Rüstungsdurchschlag.\n\n'Dreschen' erhält <v3> Trefferchance."
+		de = "Meistere Flegel und umgehe den Schild deines Gegners. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Kopfschlag' und 'Hagelschlag' ignorieren den Abwehrbonus von Schilden.\n\n'Schmettern' erhält bei Kopftreffern zusätzlich <v2> Rüstungs-Durchschlag.\n\n'Dreschen' erhält <v3> Trefferchance."
 	}
 	{
 		en = "Click to focus party"

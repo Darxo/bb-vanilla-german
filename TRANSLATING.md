@@ -139,6 +139,19 @@ Names of skills and effects go in single quotes inside a sentence.
 | Removes the Bleeding status effect | Entfernt den Effekt 'Blutend' |
 | Hans uses Riposte | Hans setzt 'Riposte' ein |
 
+## 8. Hyphens in long compounds
+
+In rules text, long compounds get a hyphen, because they are easier to read that way: "Erschöpfungs-Abbau".
+
+- **Where:** names of concepts, stats and mechanics, UI labels, and rules text. Never in lore, events or dialogue.
+- **Which words:** only game terms that come up often. A long word that appears once or twice stays together.
+- **When:** from about 17 letters. The singular counts, so "Fernkampfangriffe" stays together like "Fernkampfangriff".
+  Shorter compounds stay together: Moralprobe, Trefferchance, Fernkampfangriff.
+- **How:** one hyphen at the main joint, with both parts capitalized: "Rüstungs-Durchschlag".
+- **Not for derived words** such as "Entschlossenheit".
+- **Same spelling everywhere** in rules text, including plurals: "Gelegenheits-Angriffe".
+- **Fixed patterns keep their hyphen**, whatever their length: "Axt-Meister", "Zweihand-Hammer".
+
 ## Glossary
 
 | English | German | Note |
@@ -146,7 +159,7 @@ Names of skills and effects go in single quotes inside a sentence.
 | Action Points (AP) | Aktionspunkte (AP) | |
 | Ambition | Vorhaben | Not "Ziel", which is needed for targets and contract objectives |
 | Armor | Rüstung | |
-| Armor penetration ("of damage ignores armor") | Rüstungsdurchschlag | In sentences also "durchdringt die Rüstung". Not "ignoriert", because the armor still reduces this damage |
+| Armor penetration ("of damage ignores armor") | Rüstungs-Durchschlag | In sentences also "durchdringt die Rüstung". Not "ignoriert", because the armor still reduces this damage |
 | Attack | Angriff | Melee / ranged attack: Nahkampfangriff / Fernkampfangriff. "Attacke" is not a game term, but fine in flavor text |
 | Background | Hintergrund | What a character was before joining the company |
 | Chance to hit | Trefferchance | |
@@ -160,14 +173,14 @@ Names of skills and effects go in single quotes inside a sentence.
 | the Gilder | der Vergolder | The god of the south |
 | Crownling | Kronling | Southern word for mercenaries |
 | Experience Gain | Erfahrungsgewinn | |
-| Fatigue Recovery per turn | Erschöpfungsabbau pro Zug | Not "Ausdauererholung", because "Ausdauer" is the maximum, which doesn't change |
-| Free attack | Gelegenheitsangriff | Triggered by leaving a Zone of Control or moving into a Spearwall. Not "freier Angriff", which sounds like a free choice of target |
+| Fatigue Recovery per turn | Erschöpfungs-Abbau pro Zug | Not "Ausdauererholung", because "Ausdauer" is the maximum, which doesn't change |
+| Free attack | Gelegenheits-Angriff | Triggered by leaving a Zone of Control or moving into a Spearwall. Not "freier Angriff", which sounds like a free choice of target |
 | Hitpoints | Lebenspunkte | |
 | Initiative | Initiative | |
 | Injury | Verletzung | |
 | Level | Level | The character level: "das Level, die Level". Not "Stufe", "Level" is the usual word among players |
 | Level up (reaching a level) | Levelaufstieg | As a verb: "ein Level aufsteigen" |
-| Levelup (the reward) | Attributsteigerung | Improves three attributes. The other reward is a "Talentpunkt" |
+| Levelup (the reward) | Attribut-Steigerung | Improves three attributes. The other reward is a "Talentpunkt" |
 | Maximum Fatigue | Ausdauer | How much "Erschöpfung" a character can take |
 | Melee Defense | Nahabwehr | |
 | Melee Skill | Nahkampf | Not "Nahangriff", which sounds like a single attack and looks too similar to "Nahabwehr" |
@@ -1857,7 +1870,7 @@ Some decisions that aren't obvious:
 | Paint / Paint Set / Dyes | Farbe / Malfarben / Farbstoffe | |
 | Company Ledger / Ledger of the Dead | Kompaniebuch / Totenregister | |
 | Tome of Beasts / Book of Legends | Foliant der Bestien / Buch der Legenden | |
-| Veteran level up | Attributsteigerung für Veteranen | |
+| Veteran level up | Attribut-Steigerung für Veteranen | |
 
 Potions of the Anatomists:
 

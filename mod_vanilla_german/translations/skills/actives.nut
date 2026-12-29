@@ -536,7 +536,7 @@ local pairs = [
 		// text = "Inflicts [color=" + this.Const.UI.Color.DamageValue + "]33%[/color] more damage against and ignores additional [color=" + this.Const.UI.Color.DamageValue + "]20%[/color] armor of targets that have the Dazed, Stunned or Trapped in Net status effects"
 		mode = "pattern"
 		en = "Inflicts <v1:val_tag> more damage against and ignores additional <v2:val_tag> armor of targets that have the Dazed, Stunned or Trapped in Net status effects"
-		de = "Gegen Ziele mit den Effekten 'Benommen', 'Betäubt' oder 'Im Netz gefangen': <v1> mehr Schaden und zusätzlich <v2> Rüstungsdurchschlag"
+		de = "Gegen Ziele mit den Effekten 'Benommen', 'Betäubt' oder 'Im Netz gefangen': <v1> mehr Schaden und zusätzlich <v2> Rüstungs-Durchschlag"
 	}
 	// FILE: actives.zip/data_001/scripts/skills/actives/debilitate.nut
 	{
@@ -808,7 +808,7 @@ local pairs = [
 	}
 	{
 		en = "Use skillful footwork to leave a Zone of Control without triggering free attacks."
-		de = "Verlasse eine Kontrollzone mit geschickter Beinarbeit, ohne Gelegenheitsangriffe auszulösen."
+		de = "Verlasse eine Kontrollzone mit geschickter Beinarbeit, ohne Gelegenheits-Angriffe auszulösen."
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]Can only be used when in an opponent\'s Zone of Control[/color]"
@@ -1402,7 +1402,7 @@ local pairs = [
 		// text = "Hits to the head ignore an additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] of armor"
 		mode = "pattern"
 		en = "Hits to the head ignore an additional <v1:val_tag> of armor"
-		de = "Kopftreffer haben zusätzlich <v1> Rüstungsdurchschlag"
+		de = "Kopftreffer haben zusätzlich <v1> Rüstungs-Durchschlag"
 	}
 	// FILE: actives.zip/data_001/scripts/skills/actives/prong_skill.nut
 	{
@@ -1723,7 +1723,7 @@ local pairs = [
 	}
 	{
 		en = "Ignores additional armor, the higher the user's current Initiative"
-		de = "Hat umso mehr Rüstungsdurchschlag, je höher die aktuelle Initiative ist"
+		de = "Hat umso mehr Rüstungs-Durchschlag, je höher die aktuelle Initiative ist"
 	}
 	// FILE: actives.zip/data_001/scripts/skills/actives/slash.nut
 	{

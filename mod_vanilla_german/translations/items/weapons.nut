@@ -1238,7 +1238,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.DamageValue + "]" + this.Math.floor((this.m.DirectDamageMult + this.m.DirectDamageAdd) * 100) + "%[/color] of damage ignores armor"
 		mode = "pattern"
 		en = "<v1:val_tag> of damage ignores armor"
-		de = "<v1> Rüstungsdurchschlag"
+		de = "<v1> Rüstungs-Durchschlag"
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.DamageValue + "]" + this.Math.floor(this.m.ArmorDamageMult * 100) + "%[/color] effective against armor"

@@ -400,7 +400,7 @@ local pairs = [
 	}
 	{
 		en = "Stunned characters get no attack of opportunity when someone moves inside their zone of control."
-		de = "Betäubte Charaktere erhalten keinen Gelegenheitsangriff, wenn sich jemand in ihrer Kontrollzone bewegt."
+		de = "Betäubte Charaktere erhalten keinen Gelegenheits-Angriff, wenn sich jemand in ihrer Kontrollzone bewegt."
 	}
 	{
 		en = "Try playing a campaign in veteran mode once you've gained some experience - it's the recommended difficulty."

@@ -93,7 +93,7 @@ local pairs = [
 	}
 	{
 		en = "Grants a veteran level up"
-		de = "Gewährt eine Attributsteigerung für Veteranen"
+		de = "Gewährt eine Attribut-Steigerung für Veteranen"
 	}
 	// FILE: special.zip/data_001/scripts/items/special/trade_jug_01_item.nut
 	{

@@ -87,7 +87,7 @@ local pairs = [
 		// text = "Attacks that miss have [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] of their Fatigue cost refunded"
 		mode = "pattern"
 		en = "Attacks that miss have <v1:val_tag> of their Fatigue cost refunded"
-		de = "Verfehlte Angriffe erstatten <v1> ihrer Erschöpfungskosten zurück"
+		de = "Verfehlte Angriffe erstatten <v1> ihrer Erschöpfungs-Kosten zurück"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/fallen_hero_potion_item.nut
 	{
@@ -115,7 +115,7 @@ local pairs = [
 		// text = "An additional [color=" + this.Const.UI.Color.PositiveValue + "]5%[/color] of damage ignores armor when using melee weapons"
 		mode = "pattern"
 		en = "An additional <v1:val_tag> of damage ignores armor when using melee weapons"
-		de = "Zusätzlich <v1> Rüstungsdurchschlag mit Nahkampfwaffen"
+		de = "Zusätzlich <v1> Rüstungs-Durchschlag mit Nahkampfwaffen"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/goblin_grunt_potion_item.nut
 	{
@@ -130,13 +130,13 @@ local pairs = [
 		// text = "The Action Point costs of the Rotation and Footwork skills are reduced to [color=" + this.Const.UI.Color.PositiveValue + "]2[/color]"
 		mode = "pattern"
 		en = "The Action Point costs of the Rotation and Footwork skills are reduced to <v1:val_tag>"
-		de = "Die Aktionspunktkosten von 'Rotation' und 'Beinarbeit' sinken auf <v1>"
+		de = "Die Aktionspunkt-Kosten von 'Rotation' und 'Beinarbeit' sinken auf <v1>"
 	}
 	{
 		// text = "The Fatigue costs of the Rotation and Footwork skills are reduced by [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color]"
 		mode = "pattern"
 		en = "The Fatigue costs of the Rotation and Footwork skills are reduced by <v1:val_tag>"
-		de = "Die Erschöpfungskosten von 'Rotation' und 'Beinarbeit' sinken um <v1>"
+		de = "Die Erschöpfungs-Kosten von 'Rotation' und 'Beinarbeit' sinken um <v1>"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/goblin_overseer_potion_item.nut
 	{
@@ -151,7 +151,7 @@ local pairs = [
 		// text = "An additional [color=" + this.Const.UI.Color.PositiveValue + "]5%[/color] of damage ignores armor when using bows or crossbows"
 		mode = "pattern"
 		en = "An additional <v1:val_tag> of damage ignores armor when using bows or crossbows"
-		de = "Zusätzlich <v1> Rüstungsdurchschlag mit Bögen und Armbrüsten"
+		de = "Zusätzlich <v1> Rüstungs-Durchschlag mit Bögen und Armbrüsten"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/goblin_shaman_potion_item.nut
 	{
@@ -382,7 +382,7 @@ local pairs = [
 	}
 	{
 		en = "No longer suffer any additional fatigue penalty for using orc weapons"
-		de = "Orkwaffen verursachen keine zusätzlichen Erschöpfungskosten mehr"
+		de = "Orkwaffen verursachen keine zusätzlichen Erschöpfungs-Kosten mehr"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/orc_warrior_potion_item.nut
 	{
@@ -868,7 +868,7 @@ local pairs = [
 		// text = "The Fatigue cost of the \'Shieldwall\' skill is reduced by [color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
 		mode = "pattern"
 		en = "The Fatigue cost of the 'Shieldwall' skill is reduced by <v1:val_tag>"
-		de = "Die Erschöpfungskosten von 'Schildwall' sinken um <v1>"
+		de = "Die Erschöpfungs-Kosten von 'Schildwall' sinken um <v1>"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/unhold_potion_item.nut
 	{

@@ -149,7 +149,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]-3[/color] Fatigue Recovery per turn"
 		mode = "pattern"
 		en = "<v1:val_tag> Fatigue Recovery per turn"
-		de = "<v1> Erschöpfungsabbau pro Zug"
+		de = "<v1> Erschöpfungs-Abbau pro Zug"
 	}
 	// FILE: traits.zip/data_001/scripts/skills/traits/athletic_trait.nut
 	{
@@ -990,7 +990,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+3[/color] Fatigue Regeneration per turn if there are no allies in adjacent tiles"
 		mode = "pattern"
 		en = "<v1:val_tag> Fatigue Regeneration per turn if there are no allies in adjacent tiles"
-		de = "<v1> Erschöpfungsabbau pro Zug, wenn keine Verbündeten angrenzen"
+		de = "<v1> Erschöpfungs-Abbau pro Zug, wenn keine Verbündeten angrenzen"
 	}
 	{
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] damage if there are no allies in adjacent tiles"

@@ -1256,7 +1256,7 @@ local pairs = [
 		// this.m.OathBoonText = "Your men get [color=" + this.Const.UI.Color.PositiveValue + "]+10[/color] Resolve, [color=" + this.Const.UI.Color.PositiveValue + "]+3[/color] Fatigue Recovery per turn, and deal [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] damage if there are no allies on adjacent tiles.";
 		mode = "pattern"
 		en = "Your men get <v1:val_tag> Resolve, <v2:val_tag> Fatigue Recovery per turn, and deal <v3:val_tag> damage if there are no allies on adjacent tiles."
-		de = "Deine Männer erhalten <v1> Willenskraft, <v2> Erschöpfungsabbau pro Zug und <v3> Schaden, wenn auf den angrenzenden Feldern keine Verbündeten stehen."
+		de = "Deine Männer erhalten <v1> Willenskraft, <v2> Erschöpfungs-Abbau pro Zug und <v3> Schaden, wenn auf den angrenzenden Feldern keine Verbündeten stehen."
 	}
 	{
 		en = "Your men gain no experience for allied kills."
@@ -1324,7 +1324,7 @@ local pairs = [
 		// this.m.OathBoonText = "Your men recover [color=" + this.Const.UI.Color.PositiveValue + "]+3[/color] Fatigue per turn.";
 		mode = "pattern"
 		en = "Your men recover <v1:val_tag> Fatigue per turn."
-		de = "Deine Männer erhalten <v1> Erschöpfungsabbau pro Zug."
+		de = "Deine Männer erhalten <v1> Erschöpfungs-Abbau pro Zug."
 	}
 	{
 		// this.m.OathBurdenText = "You can only take up to [color=" + this.Const.UI.Color.NegativeValue + "]10[/color] men into battle.";

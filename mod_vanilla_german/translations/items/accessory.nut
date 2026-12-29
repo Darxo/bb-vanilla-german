@@ -294,7 +294,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.PositiveValue + "]+4[/color] Fatigue Recovery per turn"
 		mode = "pattern"
 		en = "<v1:val_tag> Fatigue Recovery per turn"
-		de = "<v1> Erschöpfungsabbau pro Zug"
+		de = "<v1> Erschöpfungs-Abbau pro Zug"
 	}
 	// FILE: accessory.zip/data_001/scripts/items/accessory/sergeant_badge_item.nut
 	{
