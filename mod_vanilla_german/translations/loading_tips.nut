@@ -148,7 +148,7 @@ local pairs = [
 	}
 	{
 		en = "The higher their level, the more your men will demand in wages."
-		de = "Je höher ihre Stufe, desto mehr Sold verlangen deine Männer."
+		de = "Je höher ihr Level, desto mehr Sold verlangen deine Männer."
 	}
 	{
 		en = "Selling in rich and big cities will net you the most crowns for your goods."

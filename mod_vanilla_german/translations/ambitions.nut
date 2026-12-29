@@ -1266,7 +1266,7 @@ local pairs = [
 		// return "You gain extra Renown if one of your men levels up " + this.getBonusObjectiveGoal() + " times (" + this.getBonusObjectiveProgress() + "/" + this.getBonusObjectiveGoal() + ").";
 		mode = "pattern"
 		en = "You gain extra Renown if one of your men levels up <goal:int> times (<n:int>/<max:int>)."
-		de = "Du erhältst zusätzlichen Ruhm, wenn einer deiner Männer <goal> Stufen aufsteigt (<n>/<max>)."
+		de = "Du erhältst zusätzlichen Ruhm, wenn einer deiner Männer <goal> Level aufsteigt (<n>/<max>)."
 	}
 	// FILE: ambitions.zip/data_001/scripts/ambitions/oaths/oath_of_dominion_ambition.nut
 	{

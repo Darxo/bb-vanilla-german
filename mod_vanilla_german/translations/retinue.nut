@@ -166,7 +166,7 @@ local pairs = [
 	}
 	{
 		en = "Makes your men gain 20% more experience at level 1, with 2% less at each further level"
-		de = "Deine Männer erhalten auf Stufe 1 20% mehr Erfahrung. Mit jeder weiteren Stufe sinkt dieser Bonus um 2%"
+		de = "Deine Männer erhalten auf Level 1 20% mehr Erfahrung. Mit jedem weiteren Level sinkt dieser Bonus um 2%"
 	}
 	{
 		en = "Makes men in reserve never lose mood from not taking part in battles"

@@ -2315,7 +2315,7 @@ local pairs = [
 	}
 	{
 		en = "Gives the targeted indebted the 'Whipped' status effect, increasing many of their stats for 2 rounds. The higher the level of the character using this skill, the higher the increase."
-		de = "Gibt dem Schuldsklaven den Effekt 'Angepeitscht', der viele seiner Werte 2 Runden lang erhöht. Je höher die Stufe des Anwenders, desto stärker die Erhöhung."
+		de = "Gibt dem Schuldsklaven den Effekt 'Angepeitscht', der viele seiner Werte 2 Runden lang erhöht. Je höher das Level des Anwenders, desto stärker die Erhöhung."
 	}
 	{
 		en = "Resets the morale of the targeted indebted to 'Steady' if currently below"

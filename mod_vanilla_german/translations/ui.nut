@@ -327,7 +327,7 @@ local pairs = [
 	}
 	{
 		en = "The daily wage will be paid every single day as payment for serving under your command. The wage is increased automatically by a cumulative 10% per level until the 11th, and then 3% afterwards."
-		de = "Der Sold wird jeden Tag für den Dienst unter deinem Kommando fällig. Er steigt automatisch um 10% pro Stufe bis zur 11. Stufe, danach um 3%. Die Erhöhungen bauen aufeinander auf."
+		de = "Der Sold wird jeden Tag für den Dienst unter deinem Kommando fällig. Er steigt automatisch um 10% pro Level bis zum 11. Level, danach um 3%. Die Erhöhungen bauen aufeinander auf."
 	}
 	{
 		en = "Provisions"
@@ -612,11 +612,11 @@ local pairs = [
 	}
 	{
 		en = "Higher Level"
-		de = "Höhere Stufe"
+		de = "Höheres Level"
 	}
 	{
 		en = "This character already has experience in combat and starts with a higher level."
-		de = "Dieser Charakter hat bereits Kampferfahrung und beginnt mit einer höheren Stufe."
+		de = "Dieser Charakter hat bereits Kampferfahrung und beginnt auf einem höheren Level."
 	}
 	{
 		en = "Load Campaign"
@@ -1094,11 +1094,11 @@ local pairs = [
 	}
 	{
 		en = "Leveled Up"
-		de = "Stufenaufstieg"
+		de = "Levelaufstieg"
 	}
 	{
 		en = "This character just leveled up! Find him in your roster, accessible on the worldmap, to raise his attributes and select a perk."
-		de = "Dieser Charakter ist gerade eine Stufe aufgestiegen! Du findest ihn auf der Weltkarte unter 'Kompanie', wo du seine Attribute steigern und ein Talent auswählen kannst."
+		de = "Dieser Charakter ist gerade ein Level aufgestiegen! Du findest ihn auf der Weltkarte unter 'Kompanie', wo du seine Attribute steigern und ein Talent auswählen kannst."
 	}
 	{
 		en = "Light Wounds"
@@ -1132,7 +1132,7 @@ local pairs = [
 	}
 	{
 		en = "The number of experience points gained during the battle from fighting and killing opponents. Gaining enough experience points will allow this man to level up, increase attributes and gain new perks."
-		de = "So viele Erfahrungspunkte hat dieser Charakter in der Schlacht durch das Bekämpfen und Töten von Gegnern gewonnen. Mit genug Erfahrung steigt er eine Stufe auf, steigert seine Attribute und erhält neue Talente."
+		de = "So viele Erfahrungspunkte hat dieser Charakter in der Schlacht durch das Bekämpfen und Töten von Gegnern gewonnen. Mit genug Erfahrung steigt er ein Level auf, steigert seine Attribute und erhält neue Talente."
 	}
 	{
 		en = "Damage Dealt"
@@ -1196,19 +1196,19 @@ local pairs = [
 	}
 	{
 		en = "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve."
-		de = "Charaktere sammeln Erfahrung, wenn sie oder ihre Verbündeten in der Schlacht Gegner töten. Mit genug Erfahrung steigt ein Charakter eine Stufe auf, steigert seine Attribute und wählt ein Talent mit einem einzigartigen Bonus.\n\nAb der 11. Stufe gelten Charaktere als Veteranen. Sie erhalten dann keine Talentpunkte mehr, können sich aber weiter verbessern."
+		de = "Charaktere sammeln Erfahrung, wenn sie oder ihre Verbündeten in der Schlacht Gegner töten. Mit genug Erfahrung steigt ein Charakter ein Level auf, steigert seine Attribute und wählt ein Talent mit einem einzigartigen Bonus.\n\nAb dem 11. Level gelten Charaktere als Veteranen. Sie erhalten dann keine Talentpunkte mehr, können sich aber weiter verbessern."
 	}
 	{
 		en = "Level"
-		de = "Stufe"
+		de = "Level"
 	}
 	{
 		en = "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve."
-		de = "Die Stufe zeigt, wie viel Kampferfahrung ein Charakter hat. Mit wachsender Erfahrung steigen Charaktere auf, steigern ihre Attribute und erhalten Talente, die sie zu besseren Söldnern machen.\n\nAb der 11. Stufe gelten Charaktere als Veteranen. Sie erhalten dann keine Talentpunkte mehr, können sich aber weiter verbessern."
+		de = "Das Level zeigt, wie viel Kampferfahrung ein Charakter hat. Mit wachsender Erfahrung steigen Charaktere auf, steigern ihre Attribute und erhalten Talente, die sie zu besseren Söldnern machen.\n\nAb dem 11. Level gelten Charaktere als Veteranen. Sie erhalten dann keine Talentpunkte mehr, können sich aber weiter verbessern."
 	}
 	{
 		en = "This character has leveled up. Increase his attributes and select a perk!"
-		de = "Dieser Charakter ist eine Stufe aufgestiegen. Steigere seine Attribute und wähle ein Talent!"
+		de = "Dieser Charakter ist ein Level aufgestiegen. Steigere seine Attribute und wähle ein Talent!"
 	}
 	{
 		en = "Dismiss"

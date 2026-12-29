@@ -4660,7 +4660,7 @@ local pairs = [
 		// Student = "Everything can be learned if you put your mind to it. Gain additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the \'Manhunters\' origin, your indebted get the perk point refunded at the seventh character level.",
 		mode = "pattern"
 		en = "Everything can be learned if you put your mind to it. Gain additional <v1:val_tag> experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the 'Manhunters' origin, your indebted get the perk point refunded at the seventh character level."
-		de = "Man kann alles lernen, wenn man nur will. Erhalte <v1> mehr Erfahrung aus Kämpfen. Auf Stufe 11 erhältst du einen zusätzlichen Talentpunkt, und dieses Talent verliert seine Wirkung.\n\nIm Startszenario 'Menschenjäger' erhalten deine Schuldsklaven den Talentpunkt schon auf Stufe 7 zurück."
+		de = "Man kann alles lernen, wenn man nur will. Erhalte <v1> mehr Erfahrung aus Kämpfen. Auf Level 11 erhältst du einen zusätzlichen Talentpunkt, und dieses Talent verliert seine Wirkung.\n\nIm Startszenario 'Menschenjäger' erhalten deine Schuldsklaven den Talentpunkt schon auf Level 7 zurück."
 	}
 	{
 		en = "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents."

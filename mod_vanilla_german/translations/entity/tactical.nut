@@ -818,7 +818,7 @@ local pairs = [
 		// text = "Level " + this.m.Level
 		mode = "pattern"
 		en = "Level <n:int>"
-		de = "Stufe <n>"
+		de = "Level <n>"
 	}
 	{
 		// text = "Paid [img]gfx/ui/tooltips/money.png[/img]" + this.getDailyCost() + " daily"

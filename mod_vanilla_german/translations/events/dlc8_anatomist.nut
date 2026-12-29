@@ -759,7 +759,7 @@ local pairs = [
 		// text = _event.m.Anatomist.getName() + " levels up"
 		mode = "pattern"
 		en = "<name:str> levels up"
-		de = "<name> steigt eine Stufe auf"
+		de = "<name> steigt ein Level auf"
 	}
 	{
 		// text = "You lose " + item.getName()

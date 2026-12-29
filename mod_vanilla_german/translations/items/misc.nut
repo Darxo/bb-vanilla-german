@@ -177,7 +177,7 @@ local pairs = [
 	}
 	{
 		en = "Immediately gain 10 levels worth of XP"
-		de = "Gewährt sofort Erfahrung im Wert von 10 Stufen"
+		de = "Gewährt sofort Erfahrung im Wert von 10 Leveln"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/greater_flesh_golem_potion_item.nut
 	{

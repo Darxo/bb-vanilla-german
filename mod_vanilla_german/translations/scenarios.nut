@@ -217,7 +217,7 @@ local pairs = [
 	}
 	{
 		en = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 7, and will die if struck down.[/p]"
-		de = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Der ständige Streit zwischen Stadtstaaten und Nomaden ist gut fürs Geschäft. Der Großteil deiner Truppe besteht aus Gefangenen, die sich ihre Freiheit erkämpfen müssen, und nach jeder Schlacht werden es mehr.\n\n[color=#bcad8c]Armee der Gefangenen:[/color] Du beginnst mit zwei Menschenjägern und vier Schuldsklaven. Bis zu 16 Männer können gleichzeitig in die Schlacht ziehen. Hast du nicht mehr Schuldsklaven als freie Männer, werden deine Männer unzufrieden.\n[color=#bcad8c]Aufseher:[/color] Alle freien Männer können Schuldsklaven im Kampf auspeitschen, um ihre Moral zurückzusetzen und ihre Werte zu steigern.\n[color=#bcad8c]Gefangene:[/color] Schuldsklaven erhalten 10% mehr Erfahrung, erreichen höchstens Stufe 7 und sterben, wenn sie niedergestreckt werden.[/p]"
+		de = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Der ständige Streit zwischen Stadtstaaten und Nomaden ist gut fürs Geschäft. Der Großteil deiner Truppe besteht aus Gefangenen, die sich ihre Freiheit erkämpfen müssen, und nach jeder Schlacht werden es mehr.\n\n[color=#bcad8c]Armee der Gefangenen:[/color] Du beginnst mit zwei Menschenjägern und vier Schuldsklaven. Bis zu 16 Männer können gleichzeitig in die Schlacht ziehen. Hast du nicht mehr Schuldsklaven als freie Männer, werden deine Männer unzufrieden.\n[color=#bcad8c]Aufseher:[/color] Alle freien Männer können Schuldsklaven im Kampf auspeitschen, um ihre Moral zurückzusetzen und ihre Werte zu steigern.\n[color=#bcad8c]Gefangene:[/color] Schuldsklaven erhalten 10% mehr Erfahrung, erreichen höchstens Level 7 und sterben, wenn sie niedergestreckt werden.[/p]"
 	}
 	{
 		en = "the Stoic"
@@ -299,7 +299,7 @@ local pairs = [
 	}
 	{
 		en = "Limited to character level 7"
-		de = "Erreicht höchstens Stufe 7"
+		de = "Erreicht höchstens Level 7"
 	}
 	{
 		en = "Is permanently dead if struck down and will not survive with a permanent injury"

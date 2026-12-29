@@ -165,7 +165,8 @@ Names of skills and effects go in single quotes inside a sentence.
 | Hitpoints | Lebenspunkte | |
 | Initiative | Initiative | |
 | Injury | Verletzung | |
-| Level up (reaching a level) | Stufenaufstieg | |
+| Level | Level | The character level: "das Level, die Level". Not "Stufe", "Level" is the usual word among players |
+| Level up (reaching a level) | Levelaufstieg | As a verb: "ein Level aufsteigen" |
 | Levelup (the reward) | Attributsteigerung | Improves three attributes. The other reward is a "Talentpunkt" |
 | Maximum Fatigue | Ausdauer | How much "Erschöpfung" a character can take |
 | Melee Defense | Nahabwehr | |
@@ -181,7 +182,7 @@ Names of skills and effects go in single quotes inside a sentence.
 | Rooted | festgehalten | Can't move, for example because of a net |
 | Round | Runde | Every character has acted once |
 | Skill | Fähigkeit | Never "Fertigkeit", the two are too easy to mix up. If "ability" is just an everyday word, rephrase: "hampers their ability to move" → "kann sich kaum bewegen". Only event texts may use "Fähigkeit" in the everyday sense |
-| Stack | Stapel | Also "stapelbar". Not "Stufe", which means character level |
+| Stack | Stapel | Also "stapelbar" |
 | Talent | Begabung | The stars on attributes. Never "Talent", which means perk |
 | Tile | Feld | |
 | Trait | Eigenschaft | |
@@ -2224,7 +2225,7 @@ Intro titles of the starting scenarios take the article: "Die Anatomen", "Der Ei
 | fire juggler | Feuerjongleur |
 | Wolf of Arena Alley | Wolf der Arenagasse |
 | X gains ... (a trait) | X erhält: ... |
-| X levels up | X steigt eine Stufe auf |
+| X levels up | X steigt ein Level auf |
 | Learned from X / Inspired by X | Hat von X gelernt / Wurde von X inspiriert |
 | Unnerved by X / Afraid of X | Findet X unheimlich / Hat Angst vor X |
 | Regent in Absentia | Regent in Abwesenheit |
