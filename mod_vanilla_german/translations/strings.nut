@@ -252,7 +252,7 @@ local pairs = [
 	}
 	{
 		en = "No"
-		de = "Kein"
+		de = "Nein"
 	}
 	{
 		en = "One"
