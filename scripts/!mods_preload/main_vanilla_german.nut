@@ -96,7 +96,7 @@ local loadOrder = [
 
 // The rosetta_hooks translate text that Rosetta does not reach yet. They will eventually move there
 
-// Runs early, so that the hooks of other mods wrap ours. For texts that they compare with the English ones
+// Runs early, so that the hooks of other mods wrap ours. For texts that they compare with the English ones or add something to
 ::VanillaGerman.HooksMod.queue(function() {
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/rosetta_hooks/early"));
 }, ::Hooks.QueueBucket.Early);
