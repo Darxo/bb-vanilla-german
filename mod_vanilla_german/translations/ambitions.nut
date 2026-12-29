@@ -179,6 +179,12 @@ local pairs = [
 		de = "Erfülle weitere Aufträge"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Complete more contracts (<n:int>/<max:int>)"
+		de = "Erfülle weitere Aufträge (<n>/<max>)"
+	}
+	{
 		en = "Complete 8 more contracts of any kind to prove yourselves reliable beyond doubt."
 		de = "Erfülle 8 weitere Aufträge jeder Art, um zweifelsfrei zu beweisen, dass auf euch Verlass ist."
 	}
@@ -200,6 +206,12 @@ local pairs = [
 		de = "Besiege umherziehende Bestienrudel"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Defeat packs of roving beasts (<n:int>/<max:int>)"
+		de = "Besiege umherziehende Bestienrudel (<n>/<max>)"
+	}
+	{
 		en = "Defeat 5 packs of roving beasts in battle, such as Direwolves or Nachzehrers, whether as part of a contract or by seeking them out on your own."
 		de = "Besiege 5 umherziehende Rudel von Bestien wie Düsterwölfen oder Nachzehrern in der Schlacht, sei es im Rahmen eines Auftrags oder auf eigene Faust."
 	}
@@ -219,6 +231,12 @@ local pairs = [
 	{
 		en = "End the war between noble houses"
 		de = "Beende den Krieg zwischen den Adelshäusern"
+	}
+	{
+		skip_unmatched = true // the same with its status, at the top of the world map
+		mode = "pattern"
+		en = "End the war between noble houses (<state:str>)"
+		de = "Beende den Krieg zwischen den Adelshäusern (<state:t>)"
 	}
 	{
 		en = "Pick one of the noble houses and work with them to crush their enemies. Every army destroyed, and every contract fulfilled, will bring you closer to ending the war."
@@ -262,6 +280,12 @@ local pairs = [
 		de = "Zerstöre Orte, die von Goblins beherrscht werden"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Destroy locations controlled by goblins (<n:int>/<max:int>)"
+		de = "Zerstöre Orte, die von Goblins beherrscht werden (<n>/<max>)"
+	}
+	{
 		en = "Destroy four locations controlled by goblins to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item."
 		de = "Zerstöre vier von Goblins beherrschte Orte, um die Stärke der Kompanie zu beweisen, sei es im Rahmen eines Auftrags oder auf eigene Faust. Außerdem brauchst du im Inventar einen freien Platz für den neuen Gegenstand."
 	}
@@ -281,6 +305,12 @@ local pairs = [
 	{
 		en = "Defeat the Greenskin Invasion"
 		de = "Schlage die Invasion der Grünhäute zurück"
+	}
+	{
+		skip_unmatched = true // the same with its status, at the top of the world map
+		mode = "pattern"
+		en = "Defeat the Greenskin Invasion (<state:str>)"
+		de = "Schlage die Invasion der Grünhäute zurück (<state:t>)"
 	}
 	{
 		en = "Defeat the Greenskin Invasion! Every contract against them, and every army or location destroyed, will bring you closer to saving the world of man."
@@ -318,6 +348,12 @@ local pairs = [
 	{
 		en = "End the war between north and south"
 		de = "Beende den Krieg zwischen Nord und Süd"
+	}
+	{
+		skip_unmatched = true // the same with its status, at the top of the world map
+		mode = "pattern"
+		en = "End the war between north and south (<state:str>)"
+		de = "Beende den Krieg zwischen Nord und Süd (<state:t>)"
 	}
 	{
 		en = "Pick either the northern noble houses or the southern city states and work with them to win their holy war. Every army destroyed, and every contract fulfilled, will bring you closer to ending the war."
@@ -387,6 +423,12 @@ local pairs = [
 		de = "Zerstöre Orte, die von Orks beherrscht werden"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Destroy locations controlled by orcs (<n:int>/<max:int>)"
+		de = "Zerstöre Orte, die von Orks beherrscht werden (<n>/<max>)"
+	}
+	{
 		en = "Destroy four locations controlled by orcs to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item."
 		de = "Zerstöre vier von Orks beherrschte Orte, um die Stärke der Kompanie zu beweisen, sei es im Rahmen eines Auftrags oder auf eigene Faust. Außerdem brauchst du im Inventar einen freien Platz für den neuen Gegenstand."
 	}
@@ -406,6 +448,12 @@ local pairs = [
 	{
 		en = "Defeat the Undead Scourge"
 		de = "Beende die Plage der Untoten"
+	}
+	{
+		skip_unmatched = true // the same with its status, at the top of the world map
+		mode = "pattern"
+		en = "Defeat the Undead Scourge (<state:str>)"
+		de = "Beende die Plage der Untoten (<state:t>)"
 	}
 	{
 		en = "Defeat the Undead Scourge! Every contract against them, and every army or location destroyed, will bring you closer to saving the world of man."
@@ -431,6 +479,12 @@ local pairs = [
 	{
 		en = "Destroy locations beset by undead"
 		de = "Zerstöre Orte, die von Untoten heimgesucht werden"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Destroy locations beset by undead (<n:int>/<max:int>)"
+		de = "Zerstöre Orte, die von Untoten heimgesucht werden (<n>/<max>)"
 	}
 	{
 		en = "Destroy four locations beset by undead to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item."
@@ -475,6 +529,12 @@ local pairs = [
 		de = "Entdecke verborgene Orte, indem du die Welt erkundest"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Discover hidden locations by exploring the world (<n:int>/<max:int>)"
+		de = "Entdecke verborgene Orte, indem du die Welt erkundest (<n>/<max>)"
+	}
+	{
 		en = "Discover 8 hidden locations, like ruins or hostile camps, by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!"
 		de = "Entdecke 8 verborgene Orte wie Ruinen oder feindliche Lager, indem du auf eigene Faust losziehst und die Welt erkundest. Denk daran, dich vor dem Aufbruch mit Proviant einzudecken!"
 	}
@@ -490,6 +550,12 @@ local pairs = [
 	{
 		en = "Discover legendary locations by exploring the world"
 		de = "Entdecke legendäre Orte, indem du die Welt erkundest"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Discover legendary locations by exploring the world (<n:int>/<max:int>)"
+		de = "Entdecke legendäre Orte, indem du die Welt erkundest (<n>/<max>)"
 	}
 	{
 		en = "Discover 3 legendary locations by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!"
@@ -530,6 +596,12 @@ local pairs = [
 		de = "Erfülle Aufträge für die Stadtstaaten"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Fulfill contracts for the city states (<n:int>/<max:int>)"
+		de = "Erfülle Aufträge für die Stadtstaaten (<n>/<max>)"
+	}
+	{
 		en = "Travel south, visit the southern city states and find employment there. Take on and complete contracts for the ruling elite."
 		de = "Reise nach Süden, besuche die südlichen Stadtstaaten und finde dort Arbeit. Nimm Aufträge der herrschenden Elite an und erfülle sie."
 	}
@@ -549,6 +621,12 @@ local pairs = [
 	{
 		en = "Have men with the hammer mastery perk"
 		de = "Habe Männer mit dem Talent 'Hammer-Meister'"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Have men with the hammer mastery perk (<n:int>/<max:int>)"
+		de = "Habe Männer mit dem Talent 'Hammer-Meister' (<n>/<max>)"
 	}
 	{
 		en = "Have 2 men with the hammer mastery perk."
@@ -859,6 +937,12 @@ local pairs = [
 		de = "Überfalle Handels- oder Versorgungskarawanen"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Raid trade or supply caravans (<n:int>/<max:int>)"
+		de = "Überfalle Handels- oder Versorgungskarawanen (<n>/<max>)"
+	}
+	{
 		en = "Raid 4 trade or supply caravans along the road. If you're not already hostile to their faction, you can force an attack by holding the CTRL key while left-clicking on them - but only if you're not currently hired for a contract."
 		de = "Überfalle 4 Handels- oder Versorgungskarawanen auf den Straßen. Bist du mit ihrer Fraktion noch nicht verfeindet, kannst du mit Strg + Linksklick einen Angriff erzwingen - aber nur, wenn du gerade keinen Auftrag hast."
 	}
@@ -878,6 +962,12 @@ local pairs = [
 	{
 		en = "Have men with the bow or crossbow mastery perk"
 		de = "Habe Männer mit dem Talent 'Bogen-Meister' oder 'Armbrust- & Feuerwaffen-Meister'"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Have men with the bow or crossbow mastery perk (<n:int>/<max:int>)"
+		de = "Habe Männer mit dem Talent 'Bogen-Meister' oder 'Armbrust- & Feuerwaffen-Meister' (<n>/<max>)"
 	}
 	{
 		en = "Have 3 men with the bow or crossbow mastery perk."
@@ -991,6 +1081,12 @@ local pairs = [
 		de = "Lass Gegenstände in der Trophäenwerkstatt anfertigen"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Craft items at the taxidermist (<n:int>/<max:int>)"
+		de = "Lass Gegenstände in der Trophäenwerkstatt anfertigen (<n>/<max>)"
+	}
+	{
 		en = "Have at least 12 items crafted from beast trophies at the taxidermist. A taxidermist can be found in settlements mostly near woods and swamp, and can craft useful items from trophies dropped by beasts, such as the unusually large wolf pelts dropped by direwolves."
 		de = "Lass mindestens 12 Gegenstände aus Bestientrophäen in der Trophäenwerkstatt anfertigen. Trophäenwerkstätten gibt es vor allem in Siedlungen nahe Wäldern und Sümpfen. Dort entstehen nützliche Gegenstände aus den Trophäen, die Bestien hinterlassen, etwa aus den ungewöhnlich großen Wolfsfellen der Düsterwölfe."
 	}
@@ -1010,6 +1106,12 @@ local pairs = [
 	{
 		en = "Buy and sell trading goods"
 		de = "Kaufe und verkaufe Handelswaren"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Buy and sell trading goods (<n:int>/<max:int>)"
+		de = "Kaufe und verkaufe Handelswaren (<n>/<max>)"
 	}
 	{
 		en = "Buy and sell 25 items of trading goods, such as furs, salt or spices. Buying them in small villages that produce them and selling them in big cities will earn you the most coin. Some trading goods are also exclusive to certain regions, like the southern deserts, and selling them in other parts of the world can further increase your profit margin."
@@ -1099,6 +1201,12 @@ local pairs = [
 		de = "Habe Männer mit je einem Meister-Talent für Waffen"
 	}
 	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Have men with a weapon mastery perk each (<n:int>/<max:int>)"
+		de = "Habe Männer mit je einem Meister-Talent für Waffen (<n>/<max>)"
+	}
+	{
 		en = "Have 5 of your men with a weapon mastery perk each, no matter which one."
 		de = "Habe 5 Männer mit je einem Meister-Talent für Waffen, egal welchem."
 	}
@@ -1160,6 +1268,12 @@ local pairs = [
 	{
 		en = "Win arena fights"
 		de = "Gewinne Arenakämpfe"
+	}
+	{
+		skip_unmatched = true // the same with its counter, at the top of the world map
+		mode = "pattern"
+		en = "Win arena fights (<n:int>/<max:int>)"
+		de = "Gewinne Arenakämpfe (<n>/<max>)"
 	}
 	{
 		en = "Enter and win 5 fights in the arena of the southern city states."
