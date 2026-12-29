@@ -162,6 +162,7 @@ In rules text, long compounds get a hyphen, because they are easier to read that
 | Armor penetration ("of damage ignores armor") | Rüstungs-Durchschlag | In sentences also "durchdringt die Rüstung". Not "ignoriert", because the armor still reduces this damage |
 | Attack | Angriff | Melee / ranged attack: Nahkampfangriff / Fernkampfangriff. "Attacke" is not a game term, but fine in flavor text |
 | Background | Hintergrund | What a character was before joining the company |
+| Base (of a value) | Grundwert | "des Grundwerts deiner Ausdauer", not "deiner Grundausdauer" |
 | Chance to hit | Trefferchance | |
 | Contract | Auftrag | |
 | Crowns | Kronen | |

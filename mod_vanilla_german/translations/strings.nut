@@ -4530,7 +4530,7 @@ local pairs = [
 		// Anticipation = "When being attacked with ranged weapons, gain [color=" + this.Const.UI.Color.PositiveValue + "]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=" + this.Const.UI.Color.PositiveValue + "]+10[/color] to Ranged Defense.",
 		mode = "pattern"
 		en = "When being attacked with ranged weapons, gain <open:tag>1 + 10% of your base Ranged Defense<close:tag> as additional Ranged Defense per tile that the attacker is away, and always at least <v1:val_tag> to Ranged Defense."
-		de = "Wirst du mit Fernkampfwaffen angegriffen, erhältst du pro Feld Entfernung zum Angreifer <open>1 + 10% deines Grundwerts an Fernabwehr<close> als zusätzliche Fernabwehr, mindestens aber <v1>."
+		de = "Wirst du mit Fernkampfwaffen angegriffen, erhältst du pro Feld Entfernung zum Angreifer <open>1 + 10% des Grundwerts deiner Fernabwehr<close> als zusätzliche Fernabwehr, mindestens aber <v1>."
 	}
 	{
 		// HoldOut = "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=" + this.Const.UI.Color.NegativeValue + "]1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.",
@@ -4594,7 +4594,7 @@ local pairs = [
 		// BattleFlow = "Once per turn, killing an opponent reduces current fatigue by [color=" + this.Const.UI.Color.NegativeValue + "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
 		mode = "pattern"
 		en = "Once per turn, killing an opponent reduces current fatigue by <v1:val_tag> of the base maximum fatigue (before penalties due to armor are applied)."
-		de = "Tötest du einen Gegner, verändert sich deine aktuelle Erschöpfung einmal pro Zug um <v1> deiner Grundausdauer (vor Abzügen durch Rüstung)."
+		de = "Tötest du einen Gegner, verändert sich deine aktuelle Erschöpfung einmal pro Zug um <v1> des Grundwerts deiner Ausdauer (vor Abzügen durch Rüstung)."
 	}
 	{
 		// DevastatingStrikes = "All damage inflicted is increased by [color=" + this.Const.UI.Color.PositiveValue + "]+20%[/color] for any weapon used. What could stand before you now?",
