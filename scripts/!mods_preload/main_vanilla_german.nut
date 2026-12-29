@@ -88,9 +88,17 @@ local loadOrder = [
 	}
 });
 
+// The rosetta_hooks translate text that Rosetta does not reach yet. They will eventually move there
+
+// Runs early, so that the hooks of other mods wrap ours. For texts that they compare with the English ones
+::VanillaGerman.HooksMod.queue(function() {
+	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/rosetta_hooks/early"));
+}, ::Hooks.QueueBucket.Early);
+
 // Runs late, so that our hooks wrap those of other mods. E.g. Hardened writes its own text into the world map labels
 ::VanillaGerman.HooksMod.queue(function() {
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/hooks"));
+	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/rosetta_hooks/normal"));
 }, ::Hooks.QueueBucket.Last);
 
 // Runs once all mods are loaded, so that their texts and German translations are included
