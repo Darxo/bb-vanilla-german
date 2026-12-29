@@ -151,6 +151,7 @@ In rules text, long compounds get a hyphen, because they are easier to read that
 - **Not for derived words** such as "Entschlossenheit".
 - **Same spelling everywhere** in rules text, including plurals: "Gelegenheits-Angriffe".
 - **Fixed patterns keep their hyphen**, whatever their length: "Axt-Meister", "Zweihand-Hammer".
+- **Exception:** "Rüstungs-Schaden" is shorter, but gets a hyphen to match "Rüstungs-Durchschlag".
 
 ## Glossary
 
@@ -159,6 +160,8 @@ In rules text, long compounds get a hyphen, because they are easier to read that
 | Action Points (AP) | Aktionspunkte (AP) | |
 | Ambition | Vorhaben | Not "Ziel", which is needed for targets and contract objectives |
 | Armor | Rüstung | |
+| Armor damage, as a stat ("effectiveness against armor") | Rüstungs-Schaden | The % value of a weapon or attack, and everything that changes it: "Angriffe haben +10% Rüstungs-Schaden" |
+| Armor damage, as an amount ("damage to armor") | Schaden an Rüstung | The armor points that a hit removes, and effects that reduce or react to them: "Verursacht 20 - 30 Schaden an Rüstung" |
 | Armor penetration ("of damage ignores armor") | Rüstungs-Durchschlag | In sentences also "durchdringt die Rüstung". Not "ignoriert", because the armor still reduces this damage |
 | Attack | Angriff | Melee / ranged attack: Nahkampfangriff / Fernkampfangriff. "Attacke" is not a game term, but fine in flavor text |
 | Background | Hintergrund | What a character was before joining the company |
@@ -1943,7 +1946,7 @@ Geisterträne and Höllenhundknochen.
 | Chopped up by a Direwolf | Zerhackt (Düsterwolf) | Killer in brackets, so that the inserted name needs no article |
 | Kills | Getötete Gegner | |
 | Light Wounds | Leichte Wunden | Lost hitpoints without an injury |
-| Effectiveness against Armor | Schaden an Rüstung | |
+| Effectiveness against Armor | Rüstungs-Schaden | |
 | Chance to hit head | Chance auf Kopftreffer | |
 | Hitpoint bars | Lebensbalken | |
 | Event Log | Kampfprotokoll | |

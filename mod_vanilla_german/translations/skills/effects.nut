@@ -967,7 +967,7 @@ local pairs = [
 		// text = "Attacks have an additional [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] effectiveness against armor"
 		mode = "pattern"
 		en = "Attacks have an additional <v1:val_tag> effectiveness against armor"
-		de = "Angriffe verursachen <v1> Schaden an Rüstung"
+		de = "Angriffe haben <v1> Rüstungs-Schaden"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/overwhelmed_effect.nut
 	{

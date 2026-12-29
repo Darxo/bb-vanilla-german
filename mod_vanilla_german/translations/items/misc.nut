@@ -412,7 +412,7 @@ local pairs = [
 		// text = "Attacks have [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] effectiveness against armor"
 		mode = "pattern"
 		en = "Attacks have <v1:val_tag> effectiveness against armor"
-		de = "Angriffe verursachen <v1> Schaden an Rüstung"
+		de = "Angriffe haben <v1> Rüstungs-Schaden"
 	}
 	// FILE: misc.zip/data_001/scripts/items/misc/anatomist/rachegeist_potion_item.nut
 	{

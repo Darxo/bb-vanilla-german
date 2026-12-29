@@ -1244,7 +1244,7 @@ local pairs = [
 		// text = "[color=" + this.Const.UI.Color.DamageValue + "]" + this.Math.floor(this.m.ArmorDamageMult * 100) + "%[/color] effective against armor"
 		mode = "pattern"
 		en = "<v1:val_tag> effective against armor"
-		de = "<v1> Schaden an Rüstung"
+		de = "<v1> Rüstungs-Schaden"
 	}
 	{
 		// text = "Shield damage of [color=" + this.Const.UI.Color.DamageValue + "]" + this.m.ShieldDamage + "[/color]"

@@ -572,11 +572,11 @@ local pairs = [
 	}
 	{
 		en = "The base damage the currently equipped weapon does. Will be applied in full against hitpoints if no armor is protecting the target. If the target is protected by armor, the damage is applied to armor instead based on the weapon's effectiveness against armor. The actual damage done is modified by the skill used and the target hit."
-		de = "Der Grundschaden der ausgerüsteten Waffe. Ohne Rüstung trifft er die Lebenspunkte des Ziels in voller Höhe. Trägt das Ziel Rüstung, geht der Schaden stattdessen gegen die Rüstung, je nachdem, wie viel Schaden an Rüstung die Waffe verursacht. Der tatsächliche Schaden hängt von der eingesetzten Fähigkeit und dem getroffenen Ziel ab."
+		de = "Der Grundschaden der ausgerüsteten Waffe. Ohne Rüstung trifft er die Lebenspunkte des Ziels in voller Höhe. Trägt das Ziel Rüstung, geht der Schaden stattdessen gegen die Rüstung, je nachdem, wie hoch der Rüstungs-Schaden der Waffe ist. Der tatsächliche Schaden hängt von der eingesetzten Fähigkeit und dem getroffenen Ziel ab."
 	}
 	{
 		en = "Effectiveness against Armor"
-		de = "Schaden an Rüstung"
+		de = "Rüstungs-Schaden"
 	}
 	{
 		en = "The base percentage of damage that will be applied when hitting a target protected by armor. Once the armor is destroyed, the weapon damage applies at 100% to hitpoints. The actual damage done is modified by the skill used and the target hit."

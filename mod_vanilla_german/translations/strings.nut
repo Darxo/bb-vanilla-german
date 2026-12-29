@@ -4502,7 +4502,7 @@ local pairs = [
 		// SunderingStrikes = "Effectiveness vs. Armor is increased by [color=" + this.Const.UI.Color.PositiveValue + "]+20%[/color] for any weapon used.",
 		mode = "pattern"
 		en = "Effectiveness vs. Armor is increased by <value:val_tag> for any weapon used."
-		de = "Alle Waffen verursachen <value> Schaden an Rüstung."
+		de = "Alle Waffen haben <value> Rüstungs-Schaden."
 	}
 	{
 		// FastAdaption = "Adapt to your opponent\'s moves! Gain an additional stacking [color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.",
@@ -4786,7 +4786,7 @@ local pairs = [
 		// SpecHammer = "Master hammers and fighting against heavily armored opponents. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nDestroy Armor and Demolish Armor inflict [color=" + this.Const.UI.Color.PositiveValue + "]33%[/color] more damage against armor.\n\nShatter gains [color=" + this.Const.UI.Color.PositiveValue + "]+5%[/color] chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent.",
 		mode = "pattern"
 		en = "Master hammers and fighting against heavily armored opponents. Skills build up <v1:val_tag> less Fatigue.\n\nDestroy Armor and Demolish Armor inflict <v2:val_tag> more damage against armor.\n\nShatter gains <v3:val_tag> chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent."
-		de = "Meistere Hämmer und den Kampf gegen schwer gepanzerte Gegner. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Rüstung zerstören' und 'Rüstung zertrümmern' verursachen <v2> mehr Schaden an Rüstung.\n\n'Zerschmettern' erhält <v3> Trefferchance.\n\nDer Stangenhammer hat keinen Abzug mehr gegen direkt angrenzende Ziele."
+		de = "Meistere Hämmer und den Kampf gegen schwer gepanzerte Gegner. Fähigkeiten verursachen <v1> weniger Erschöpfung.\n\n'Rüstung zerstören' und 'Rüstung zertrümmern' haben <v2> mehr Rüstungs-Schaden.\n\n'Zerschmettern' erhält <v3> Trefferchance.\n\nDer Stangenhammer hat keinen Abzug mehr gegen direkt angrenzende Ziele."
 	}
 	{
 		// SpecMace = "Master maces to beat your opponents into submission, armored or not. Skills build up [color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=" + this.Const.UI.Color.PositiveValue + "]100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.",
