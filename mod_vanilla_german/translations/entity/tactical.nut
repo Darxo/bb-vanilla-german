@@ -870,7 +870,7 @@ local pairs = [
 	}
 	{
 		en = "Suffered a permanent injury"
-		de = "Hat eine bleibende Verletzung erlitten"
+		de = "Hat eine permanente Verletzung erlitten"
 	}
 	{
 		en = "Devoured by a Nachzehrer"

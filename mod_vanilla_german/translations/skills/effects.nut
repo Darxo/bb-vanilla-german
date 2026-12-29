@@ -700,7 +700,7 @@ local pairs = [
 	}
 	{
 		en = "Not affected by non-permanent injuries"
-		de = "Nicht von heilbaren Verletzungen beeinträchtigt"
+		de = "Nicht von temporären Verletzungen beeinträchtigt"
 	}
 	// FILE: effects.zip/data_001/scripts/skills/effects/killing_frenzy_effect.nut
 	{

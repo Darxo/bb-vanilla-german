@@ -303,7 +303,7 @@ local pairs = [
 	}
 	{
 		en = "Is permanently dead if struck down and will not survive with a permanent injury"
-		de = "Stirbt endgültig, wenn er niedergestreckt wird, und überlebt nicht mit einer bleibenden Verletzung"
+		de = "Stirbt endgültig, wenn er niedergestreckt wird, und überlebt nicht mit einer permanenten Verletzung"
 	}
 	// FILE: scenarios.zip/data_001/scripts/scenarios/world/militia_scenario.nut
 	{

@@ -21,7 +21,7 @@ local pairs = [
 	}
 	{
 		en = "Instantly heals all temporary injuries, as well as the Hangover and Exhausted status effects"
-		de = "Heilt sofort alle heilbaren Verletzungen sowie die Effekte 'Verkatert' und 'Völlig erschöpft'"
+		de = "Heilt sofort alle temporären Verletzungen sowie die Effekte 'Verkatert' und 'Völlig erschöpft'"
 	}
 	{
 		en = "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process."
@@ -47,7 +47,7 @@ local pairs = [
 	}
 	{
 		en = "Will remove all temporary or permanent injuries, as well as the Old, Addicted, Exhausted and Hangover traits and status effects"
-		de = "Entfernt alle heilbaren und dauerhaften Verletzungen sowie die Eigenschaften und Effekte 'Alt', 'Süchtig', 'Völlig erschöpft' und 'Verkatert'"
+		de = "Entfernt alle temporären und permanenten Verletzungen sowie die Eigenschaften und Effekte 'Alt', 'Süchtig', 'Völlig erschöpft' und 'Verkatert'"
 	}
 	// FILE: special.zip/data_001/scripts/items/special/golden_goose_item.nut
 	{

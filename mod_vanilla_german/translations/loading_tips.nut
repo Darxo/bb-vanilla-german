@@ -412,7 +412,7 @@ local pairs = [
 	}
 	{
 		en = "Characters may sometimes be struck down during combat, but not outright killed, and will survive with a permanent injury."
-		de = "Wer im Kampf niedergestreckt wird, ist nicht immer gleich tot. Manche überleben mit einer dauerhaften Verletzung."
+		de = "Wer im Kampf niedergestreckt wird, ist nicht immer gleich tot. Manche überleben mit einer permanenten Verletzung."
 	}
 	{
 		en = "Learn from your mistakes. Don't just repeat them and hope you'll get lucky this time."

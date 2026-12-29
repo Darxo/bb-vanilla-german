@@ -165,7 +165,7 @@ local pairs = [
 	// FILE: injury_permanent.zip/data_001/scripts/skills/injury_permanent/permanent_injury.nut
 	{
 		en = "Permanent"
-		de = "Dauerhaft"
+		de = "Permanent"
 	}
 	// FILE: injury_permanent.zip/data_001/scripts/skills/injury_permanent/traumatized_injury.nut
 	{

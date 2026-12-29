@@ -188,7 +188,7 @@ local pairs = [
 	}
 	{
 		en = "Not affected by non-permanent injuries, new or old"
-		de = "Nicht von heilbaren Verletzungen beeinträchtigt, ob neu oder alt"
+		de = "Nicht von temporären Verletzungen beeinträchtigt, ob neu oder alt"
 	}
 	// FILE: accessory.zip/data_001/scripts/items/accessory/legendary/cursed_crystal_skull.nut
 	{

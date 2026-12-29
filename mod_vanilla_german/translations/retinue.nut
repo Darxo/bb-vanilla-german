@@ -174,7 +174,7 @@ local pairs = [
 	}
 	{
 		en = "Retired a man with a permanent injury that isn't indebted"
-		de = "Einen Mann mit einer bleibenden Verletzung entlassen, der kein Schuldsklave ist"
+		de = "Einen Mann mit einer permanenten Verletzung entlassen, der kein Schuldsklave ist"
 	}
 	// FILE: retinue.zip/data_001/scripts/retinue/followers/lookout_follower.nut
 	{
@@ -373,7 +373,7 @@ local pairs = [
 	}
 	{
 		en = "Makes every man without a permanent injury guaranteed to survive an otherwise fatal blow"
-		de = "Jeder Mann ohne bleibende Verletzung überlebt einen sonst tödlichen Schlag garantiert"
+		de = "Jeder Mann ohne permanente Verletzung überlebt einen sonst tödlichen Schlag garantiert"
 	}
 	{
 		en = "Makes every injury take one less day to heal"
