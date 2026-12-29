@@ -13,6 +13,7 @@
 
 ::VanillaGerman.HooksMod <- ::Hooks.register(::VanillaGerman.ID, ::VanillaGerman.Version, ::VanillaGerman.Name);
 ::VanillaGerman.HooksMod.require([
+	"mod_modern_hooks >= 0.7.0",	// Sends its list of mods to JS, which interface_texts.nut needs
 	"mod_msu >= 1.6.0",
 	"mod_rosetta >= 0.6.0",
 ]);
@@ -80,6 +81,7 @@ local loadOrder = [
 		}
 	}
 
+	::include("mod_vanilla_german/interface_texts");	// Used by the translation files
 	::include("mod_vanilla_german/pattern_checks");		// Used by the translation files
 	::includeFiles(::IO.enumerateFiles("mod_vanilla_german/translations"));
 	::Rosetta.add = originalAdd;
@@ -88,6 +90,7 @@ local loadOrder = [
 	if ("de" in ::Rosetta.maps)
 	{
 		::Rosetta.activate("de");
+		::Hooks.registerJS("ui/mods/mod_vanilla_german/interface_texts.js");
 	}
 });
 
