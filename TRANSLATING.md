@@ -179,6 +179,7 @@ In rules text, long compounds get a hyphen, because they are easier to read that
 | Hitpoints | Lebenspunkte | |
 | Initiative | Initiative | |
 | Injury | Verletzung | |
+| Debilitating injury | schwere Verletzung | |
 | Temporary / permanent injury | temporäre / permanente Verletzung | In rules text. Lore may also say "bleibende Verletzung" |
 | Level | Level | The character level: "das Level, die Level". Not "Stufe", "Level" is the usual word among players |
 | Level up (reaching a level) | Levelaufstieg | As a verb: "ein Level aufsteigen" |

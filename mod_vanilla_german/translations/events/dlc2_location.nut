@@ -307,7 +307,7 @@ local pairs = [
 	}
 	{
 		en = "Fall back for now."
-		de = "Vorerst zurückziehen."
+		de = "Wir ziehen uns vorerst zurück."
 	}
 	{
 		en = "[img]gfx/ui/events/event_119.png[/img]{The goblin city remains guarded by a horde of the little greenskins. You recall that the %companyname% will have to destroy a couple more of their patrols and scouts to draw the army away from the city.}"

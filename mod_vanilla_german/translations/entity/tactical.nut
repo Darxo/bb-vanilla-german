@@ -635,7 +635,7 @@ local pairs = [
 	}
 	{
 		en = "Presumably the last resting place of someone who died long ago."
-		de = "Vermutlich die letzte Ruhestätte von jemandem, der vor langer Zeit starb."
+		de = "Vermutlich die letzte Ruhestätte von jemandem, der vor langer Zeit gestorben ist."
 	}
 	// FILE: entity.zip/data_001/scripts/entity/tactical/objects/graveyard_wall.nut
 	{

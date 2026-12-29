@@ -642,7 +642,7 @@ local pairs = [
 	}
 	{
 		en = "Scimitars and Shamshirs are more likely to inflict debilitating injuries when hitting a target."
-		de = "Treffer mit Krummsäbeln und Shamshiren führen eher zu schwächenden Verletzungen."
+		de = "Treffer mit Krummsäbeln und Shamshiren führen eher zu schweren Verletzungen."
 	}
 	// FILE: tips.zip/data_008/scripts/dlc/dlc_desert.nut
 	{
