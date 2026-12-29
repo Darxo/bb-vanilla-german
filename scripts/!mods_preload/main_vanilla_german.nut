@@ -20,6 +20,7 @@
 local loadOrder = [
 	">mod_msu",
 	">mod_rosetta",
+	">mod_dev_console", // So that rosetta_log.nut also hides Rosetta's messages in its window
 	"<mod_reforged", // Overhaul mod
 	"<mod_hardened", // Overhaul mod
 ];
@@ -29,6 +30,8 @@ local loadOrder = [
 
 	::VanillaGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::VanillaGerman.GitHubURL);
 	::VanillaGerman.Mod.Registry.setUpdateSource(::MSU.System.Registry.ModSourceDomain.GitHub);
+
+	::include("mod_vanilla_german/rosetta_log");		// Before the translations, because Rosetta logs while adding them
 
 	// Rosetta 0.6.0 does not ship with German, so we register it ourselves. Newer versions or other mods may have done that already
 	if (!("de" in ::Rosetta.langs))
