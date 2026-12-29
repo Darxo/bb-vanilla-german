@@ -936,7 +936,7 @@ local pairs = [
 		// text = "Reduces the Resolve of any opponent engaged in melee by [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
 		mode = "pattern"
 		en = "Reduces the Resolve of any opponent engaged in melee by <v1:val_tag>"
-		de = "<v1> Willenskraft für alle Gegner, die mit dem Träger im Nahkampf sind"
+		de = "<v1> Willenskraft für alle Gegner, die mit dem Träger in einen Nahkampf verwickelt sind"
 	}
 	// FILE: armor.zip/data_001/scripts/items/armor/werewolf_mail_armor.nut
 	{

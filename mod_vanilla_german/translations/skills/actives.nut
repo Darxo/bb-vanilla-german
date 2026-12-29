@@ -829,7 +829,7 @@ local pairs = [
 	}
 	{
 		en = "A well-placed slashing attack that is likely to inflict debilitating injuries."
-		de = "Ein gut platzierter Schnitt, der mit hoher Wahrscheinlichkeit schwächende Verletzungen verursacht."
+		de = "Ein gut platzierter Schnitt, der mit hoher Wahrscheinlichkeit schwere Verletzungen verursacht."
 	}
 	{
 		en = "Cut down"
