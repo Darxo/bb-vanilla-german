@@ -87,7 +87,7 @@ local pairs = [
 	}
 	{
 		en = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]For too long have you been dragged from one bloody battle to another at the whim of lords sitting in high towers. Last night, you absconded from camp together with three others. You're dressed like soldiers still, but you're deserters, and the noose will be your end if you stay here for too long.\n\n[color=#bcad8c]Deserters:[/color] Start with three deserters and decent armor, but lower funds and a noble house that wants to hunt you down.\n[color=#bcad8c]First to Run:[/color] Your men always are first to act in the very first round of combat.[/p]"
-		de = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]Viel zu lange hat man dich nach Lust und Laune hoher Herren in ihren hohen Türmen von einer blutigen Schlacht in die nächste gezerrt. Letzte Nacht hast du dich mit drei anderen aus dem Lager gestohlen. Ihr tragt noch die Kleidung von Soldaten, aber ihr seid Deserteure, und wenn ihr zu lange hierbleibt, endet ihr am Strick.\n\n[color=#bcad8c]Deserteure:[/color] Du beginnst mit drei Deserteuren und ordentlicher Rüstung, aber geringerem Startkapital und einem Adelshaus, das dich zur Strecke bringen will.\n[color=#bcad8c]Als Erste auf den Beinen:[/color] Deine Männer handeln in der allerersten Runde eines Kampfes immer zuerst.[/p]"
+		de = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]Viel zu lange hat man dich nach Lust und Laune hoher Herren in ihren hohen Türmen von einer blutigen Schlacht in die nächste gezerrt. Letzte Nacht hast du dich mit drei anderen aus dem Lager gestohlen. Ihr tragt noch die Kleidung von Soldaten, aber ihr seid Deserteure, und wenn ihr zu lange hierbleibt, endet ihr am Strick.\n\n[color=#bcad8c]Deserteure:[/color] Du beginnst mit drei Deserteuren und ordentlicher Rüstung, aber geringerem Startkapital und einem Adelshaus, das dich zur Strecke bringen will.\n[color=#bcad8c]Als Erste auf den Beinen:[/color] Deine Männer handeln in der allerersten Runde einer Schlacht immer zuerst.[/p]"
 	}
 	{
 		en = "Was dragged from one bloody battle to the next"
@@ -115,7 +115,7 @@ local pairs = [
 	}
 	{
 		en = "Always acts first in the very first round of combat"
-		de = "Handelt in der allerersten Runde eines Kampfes immer zuerst"
+		de = "Handelt in der allerersten Runde einer Schlacht immer zuerst"
 	}
 	// FILE: scenarios.zip/data_001/scripts/scenarios/world/early_access_scenario.nut
 	{

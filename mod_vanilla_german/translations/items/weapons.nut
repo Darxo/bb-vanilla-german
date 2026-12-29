@@ -859,7 +859,7 @@ local pairs = [
 	}
 	{
 		en = "A spear of southern design with an explosive charge that will spew fire over two tiles when ignited. The charge is only usable once per battle, but automatically refilled after battle."
-		de = "Ein Speer südlicher Bauart mit einer Sprengladung, die nach dem Entzünden Feuer über zwei Felder speit. Die Ladung reicht nur einmal pro Kampf, wird danach aber automatisch erneuert."
+		de = "Ein Speer südlicher Bauart mit einer Sprengladung, die nach dem Entzünden Feuer über zwei Felder speit. Die Ladung reicht nur einmal pro Schlacht, wird danach aber automatisch erneuert."
 	}
 	{
 		en = "Fire Lance (Spent)"

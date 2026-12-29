@@ -192,6 +192,16 @@ Names of skills and effects go in single quotes inside a sentence.
 | Wage | Sold, Tagessold | What the company pays its own men. "Lohn" is for everything else: the payment for a contract, civilian work, or a reward |
 | Zone of Control | Kontrollzone | |
 
+### Battle: "Schlacht" or "Kampf"
+
+In rules text, the meaning decides:
+
+- **"Schlacht"** if battles are counted, or if a battle or a part of it is used as a time limit: "einmal pro Schlacht", "für die nächste Schlacht", "zu Beginn der Schlacht", "in der ersten Runde einer Schlacht", "für den Rest der Schlacht".
+- **"Kampf"** for fighting in general: "im Kampf", "Erfahrung aus Kämpfen". "in der Schlacht" is fine too if it sounds natural.
+
+Names are decided one by one: "Kampfrhythmus", but "Schlachterprobt". Lore, events and dialogue are free to use either.
+Fixed contract phrases such as "Nach dem Kampf ..." and "In den Kampf!" stay as they are.
+
 ### Renown, reputation and relations
 
 | English | German | Levels, from worst to best |

@@ -93,7 +93,7 @@ local pairs = [
 	}
 	{
 		en = "Completely absorbs the first hit of every combat encounter which doesn't ignore armor"
-		de = "Fängt den ersten Treffer jedes Kampfes vollständig ab, sofern er die Rüstung nicht ignoriert"
+		de = "Fängt den ersten Treffer jeder Schlacht vollständig ab, sofern er die Rüstung nicht ignoriert"
 	}
 	// FILE: armor_upgrades.zip/data_001/scripts/items/armor_upgrades/direwolf_pelt_upgrade.nut
 	{

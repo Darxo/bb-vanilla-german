@@ -360,7 +360,7 @@ local pairs = [
 		// this.m.Requirements[0].Text = "Won " + this.Math.min(5, this.World.Statistics.getFlags().getAsInt("BeastsDefeated")) + "/5 battles against beasts";
 		mode = "pattern"
 		en = "Won <n:int>/5 battles against beasts"
-		de = "<n>/5 Kämpfe gegen Bestien gewonnen"
+		de = "<n>/5 Schlachten gegen Bestien gewonnen"
 	}
 	// FILE: retinue.zip/data_001/scripts/retinue/followers/surgeon_follower.nut
 	{

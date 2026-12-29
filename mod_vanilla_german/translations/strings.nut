@@ -4646,7 +4646,7 @@ local pairs = [
 	}
 	{
 		en = "Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left and have all damage over time effects (e.g. bleeding, poisoned) cured. The next hit is likely to kill you for good, of course, but improved defensive stats until your next turn help you to survive until then."
-		de = "Einmal pro Kampf überlebst du einen tödlichen Treffer mit wenigen Lebenspunkten und wirst von allen Effekten geheilt, die über mehrere Züge Schaden verursachen (z. B. Blutung, Vergiftung). Der nächste Treffer wird dich wahrscheinlich endgültig töten, aber bis zu deinem nächsten Zug helfen dir verbesserte Abwehrwerte, am Leben zu bleiben."
+		de = "Einmal pro Schlacht überlebst du einen tödlichen Treffer mit wenigen Lebenspunkten und wirst von allen Effekten geheilt, die über mehrere Züge Schaden verursachen (z. B. Blutung, Vergiftung). Der nächste Treffer wird dich wahrscheinlich endgültig töten, aber bis zu deinem nächsten Zug helfen dir verbesserte Abwehrwerte, am Leben zu bleiben."
 	}
 	{
 		en = "Immunity against being stunned."
@@ -4692,7 +4692,7 @@ local pairs = [
 	}
 	{
 		en = "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits."
-		de = "Ein geborener Anführer bringt seine Männer dazu, über sich hinauszuwachsen. Verbündete beginnen jeden Kampf mit der Moral 'Siegessicher', sofern ihre Eigenschaften es zulassen."
+		de = "Ein geborener Anführer bringt seine Männer dazu, über sich hinauszuwachsen. Verbündete beginnen jede Schlacht mit der Moral 'Siegessicher', sofern ihre Eigenschaften es zulassen."
 	}
 	{
 		en = "I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instead."

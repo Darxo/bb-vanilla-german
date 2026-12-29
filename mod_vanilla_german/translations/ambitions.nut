@@ -1363,7 +1363,7 @@ local pairs = [
 	}
 	{
 		en = "Your men cannot move in the first round of combat."
-		de = "Deine Männer können sich in der ersten Runde des Kampfes nicht bewegen."
+		de = "Deine Männer können sich in der ersten Runde der Schlacht nicht bewegen."
 	}
 	{
 		// return "You gain extra Renown if none of your men fall in battle during the Oath (" + this.getBonusObjectiveProgress() + " fallen so far).";

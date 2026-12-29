@@ -811,7 +811,7 @@ local pairs = [
 	}
 	{
 		en = "Always acts first in the very first round of combat"
-		de = "Handelt in der allerersten Runde eines Kampfes immer zuerst"
+		de = "Handelt in der allerersten Runde einer Schlacht immer zuerst"
 	}
 	// FILE: traits.zip/data_001/scripts/skills/traits/insecure_trait.nut
 	{
@@ -1087,7 +1087,7 @@ local pairs = [
 	}
 	{
 		en = "Is focused on defense, and cannot move in the first round of combat"
-		de = "Konzentriert sich auf die Verteidigung und kann sich in der ersten Runde des Kampfes nicht bewegen"
+		de = "Konzentriert sich auf die Verteidigung und kann sich in der ersten Runde der Schlacht nicht bewegen"
 	}
 	// FILE: traits.zip/data_001/scripts/skills/traits/oath_of_honor_trait.nut
 	{
