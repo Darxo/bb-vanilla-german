@@ -82,13 +82,13 @@ local pairs = [
 		skip_unmatched = true // the name is already German
 		mode = "pattern"
 		en = "A <name:str> was slain here."
-		de = "<name> wurde hier getötet."
+		use = ::VanillaGerman.Patterns.slainHere
 	}
 	{
 		skip_unmatched = true // the name is already German
 		mode = "pattern"
 		en = "An <name:str> was slain here."
-		de = "<name> wurde hier getötet."
+		use = ::VanillaGerman.Patterns.slainHere
 	}
 	{
 		skip_unmatched = true // the name is already German

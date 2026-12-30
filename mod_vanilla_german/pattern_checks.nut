@@ -62,4 +62,13 @@ local hasTag = function( _text )
 		if (isLowercase(_matches.item)) return null;
 		return _matches.item + " von " + _matches.n1 + " erleidet " + _matches.v1 + " Schaden";
 	}
+
+	// "A <name:str> was slain here." and "An <name:str> was slain here."
+	// Prefers our entries with an article ("Eine Hexe"). If there is none, the name is already German
+	function slainHere( _text, _matches )
+	{
+		local corpse = _text.slice(0, _text.find(" ") + 1) + _matches.name;
+		local translated = ::Rosetta.translate(corpse);
+		return (translated == corpse ? _matches.name : translated) + " wurde hier getötet.";
+	}
 }

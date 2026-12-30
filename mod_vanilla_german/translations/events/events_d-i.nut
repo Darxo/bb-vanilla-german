@@ -889,12 +889,6 @@ local pairs = [
 		en = "<you:word> gain <item:str>"
 		use = ::VanillaGerman.Patterns.gainItem
 	}
-	{
-		// this.m.UniqueItemName = this.m.NobleName + "\'s Shield";
-		mode = "pattern"
-		en = "<noble:str>'s Shield"
-		de = "Schild von <noble>"
-	}
 	// FILE: events_events_d-i.zip/data_001/scripts/events/events/graverobber_heist_event.nut
 	{
 		en = "[img]gfx/ui/events/event_05.png[/img]%graverobber% the grimy graverobber enters your tent with his hands behind his back. You don't wish to delay what madness has been brought before you much longer, so you go ahead and ask what the man wants.%SPEECH_ON%Sir... I've... I've gotten word that a local baron - a wealthy man, indeed! - has been recently put to rest in a graveyard not far from here.%SPEECH_OFF%Leaning back in your chair, you give the man a shrug. He continues.%SPEECH_ON%I... I don't wish to ask the other men to help, for they look at me like some sort of horrid thing. But you... you're different. You hired me after all.%SPEECH_OFF%You lean forward, drawing your armor taught and the chair beneath you to a groaning wooden whine.%SPEECH_ON%Let me guess: you want me to help you dig up this baron's grave.%SPEECH_OFF%The man grins, a pathetic sight, one that reminds you of the time you scolded a dog for stealing a biscuit."

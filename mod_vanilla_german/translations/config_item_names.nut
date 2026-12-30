@@ -2,8 +2,7 @@ local rosetta = ::VanillaGerman.Rosetta;
 
 // Names of famed items. The game builds them at runtime from a noun and a prefix, a suffix or an owner:
 // "Deadly Blade", "Champion's Blade", "Blade of the Desert", "Sir Roderick's Blade". The saved name stays English.
-// This file only has the logic. The words are in the files "config_item_names_...", which must load after this one.
-// All of them must load before the events, because those have a broad pattern for "<name>'s Shield"
+// This file only has the logic. The words are in the files "config_item_names_...", which must load after this one
 
 // Masculine nouns that get "-en" in the dative. Also applies to longer words, like "Wüstenprinz".
 // Nouns ending in "e", like "Ochse", don't need to be listed
@@ -14,6 +13,9 @@ local ownerExceptions = {
 	["König der Würmer"] = "von König der Würmer",
 	["Rote Viper"] = "von Roter Viper",
 };
+
+// English words such as "Champion's", filled by addItemNames
+local genitives = {};
 
 local isWeakNoun = function( _word )
 {
@@ -92,6 +94,7 @@ local getOwnerText = function( _owner )
 	foreach (entry in _genitives)
 	{
 		pairs.push({ en = entry[0], fgen = entry[1] });
+		genitives[entry[0]] <- true;
 	}
 
 	foreach (entry in _suffixes)
@@ -106,14 +109,19 @@ local getOwnerText = function( _owner )
 		pairs.push({ mode = "pattern", en = entry[0] + " <suffix:str>", de = entry[1] + " <suffix:fsuffix>" });
 	}
 
-	// Tried last, because "Champion's Blade" would match them too
+	// "Champion's Blade" matches these too, but belongs to the genitives above. Rosetta 0.6.0 tries those first,
+	// newer versions try these first, so they have to skip such names
 	foreach (entry in _nouns)
 	{
 		local noun = entry[1];
 		pairs.push({
 			mode = "pattern",
 			en = "<owner:str>'s " + entry[0],
-			use = function( _text, _matches ) { return noun + " " + getOwnerText(_matches.owner); }
+			use = function( _text, _matches )
+			{
+				if ((_matches.owner + "'s") in genitives) return null;
+				return noun + " " + getOwnerText(_matches.owner);
+			}
 		});
 	}
 

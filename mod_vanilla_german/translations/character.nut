@@ -290,5 +290,11 @@ local pairs = [
 		en = "Inspired by <name:str>'s bravery"
 		de = "Wurde durch den Mut von <name> inspiriert"
 	}
+	{
+		skip_unmatched = true // for the retinue, must come before "Raided <place>" from the contracts
+		mode = "pattern"
+		en = "Raided <n:int>/4 caravans"
+		de = "<n>/4 Karawanen überfallen"
+	}
 ]
 ::Rosetta.add(rosetta, pairs);
