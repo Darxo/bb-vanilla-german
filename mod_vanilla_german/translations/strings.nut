@@ -4660,7 +4660,7 @@ local pairs = [
 		// Student = "Everything can be learned if you put your mind to it. Gain additional [color=" + this.Const.UI.Color.PositiveValue + "]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the \'Manhunters\' origin, your indebted get the perk point refunded at the seventh character level.",
 		mode = "pattern"
 		en = "Everything can be learned if you put your mind to it. Gain additional <v1:val_tag> experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the 'Manhunters' origin, your indebted get the perk point refunded at the seventh character level."
-		de = "Man kann alles lernen, wenn man nur will. Erhalte <v1> mehr Erfahrung aus Kämpfen. Auf Level 11 erhältst du einen zusätzlichen Talentpunkt, und dieses Talent verliert seine Wirkung.\n\nIm Startszenario 'Menschenjäger' erhalten deine Schuldsklaven den Talentpunkt schon auf Level 7 zurück."
+		de = "Man kann alles lernen, wenn man sich nur dahinterklemmt. Erhalte <v1> mehr Erfahrung aus Kämpfen. Auf Level 11 erhältst du einen zusätzlichen Talentpunkt, und dieses Talent verliert seine Wirkung.\n\nIm Startszenario 'Menschenjäger' erhalten deine Schuldsklaven den Talentpunkt schon auf Level 7 zurück."
 	}
 	{
 		en = "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents."
@@ -4696,7 +4696,7 @@ local pairs = [
 	}
 	{
 		en = "I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instead."
-		de = "Das bin ich gewohnt. Dieser Charakter erhält keinen Abwehrabzug mehr, wenn er von Gegnern umzingelt ist. Hat ein Angreifer das Talent 'Hinterhältig', hebt sich dessen Wirkung auf, und stattdessen gilt der normale Abwehrabzug."
+		de = "Ich bin es gewohnt. Dieser Charakter erhält keinen Abwehrabzug mehr, wenn er von Gegnern umzingelt ist. Hat ein Angreifer das Talent 'Hinterhältig', hebt sich dessen Wirkung auf, und stattdessen gilt der normale Abwehrabzug."
 	}
 	{
 		// Recover = "Unlocks the \'Recover\' skill which allows for resting a turn in order to reduce accumulated Fatigue by [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color].",
