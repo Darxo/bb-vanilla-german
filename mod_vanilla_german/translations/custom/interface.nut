@@ -256,11 +256,11 @@ local pairs = [
 	// Character screen
 	{
 		en = "Click here to level up!"
-		de = "Hier klicken zum Levelaufstieg!"
+		de = "Hier Attribute steigern!"
 	}
 	{
 		en = "Level Up"
-		de = "Levelaufstieg"
+		de = "Attribut-Steigerung"
 	}
 	{
 		en = "Stash"
