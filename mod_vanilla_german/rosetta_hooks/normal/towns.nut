@@ -98,3 +98,45 @@ if (::Hooks.getMod("mod_rosetta").getVersion() <= ::Hooks.SQClass.ModVersion("0.
 		q.queryData = translateTitles;
 	});
 }
+
+// No Rosetta PR yet: The names of the lessons in the training hall
+::VanillaGerman.HooksMod.hook("scripts/ui/screens/world/modules/world_town_screen/town_training_dialog_module", function(q) {
+	q.queryRosterInformation = @(__original) function()
+	{
+		local ret = __original();
+		foreach (bro in ret.Roster)
+		{
+			foreach (lesson in bro.Training)
+			{
+				lesson.name = _(lesson.name);
+			}
+		}
+		return ret;
+	}
+});
+
+// No Rosetta PR yet: The names of the injuries in the temple
+::VanillaGerman.HooksMod.hook("scripts/ui/screens/world/modules/world_town_screen/town_temple_dialog_module", function(q) {
+	q.queryRosterInformation = @(__original) function()
+	{
+		local ret = __original();
+		foreach (bro in ret.Roster)
+		{
+			foreach (injury in bro.Injuries)
+			{
+				injury.name = _(injury.name);
+			}
+		}
+		return ret;
+	}
+
+	q.onTreatInjury = @(__original) function( _data )
+	{
+		local ret = __original(_data);
+		foreach (injury in ret.Entity.Injuries)
+		{
+			injury.name = _(injury.name);
+		}
+		return ret;
+	}
+});

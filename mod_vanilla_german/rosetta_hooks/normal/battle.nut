@@ -18,3 +18,18 @@ if (::Hooks.getMod("mod_rosetta").getVersion() <= ::Hooks.SQClass.ModVersion("0.
 		}
 	});
 }
+
+// Fixed by the author of Rosetta: The dialog before a battle, with its enemy list and the button for falling back
+if (::Hooks.getMod("mod_rosetta").getVersion() <= ::Hooks.SQClass.ModVersion("0.6.0"))	// Merged but not released
+{
+	::VanillaGerman.HooksMod.hook("scripts/ui/screens/world/world_combat_dialog", function(q) {
+		q.show = @(__original) function( _entities, _allyBanners, _enemyBanners, _allowDisengage, _allowFormationPicking, _text, _image, _disengageText = "Cancel" )
+		{
+			foreach (entity in _entities)
+			{
+				entity.Name = _(entity.Name);
+			}
+			return __original(_entities, _allyBanners, _enemyBanners, _allowDisengage, _allowFormationPicking, _(_text), _image, _(_disengageText));
+		}
+	});
+}
