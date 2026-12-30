@@ -2476,7 +2476,7 @@ local pairs = [
 	}
 	{
 		en = "Thousand Gulls Sea"
-		de = "Tausendvogelmeer"
+		de = "Tausendmöwenmeer"
 	}
 	{
 		en = "Deep Depths"
@@ -2500,7 +2500,7 @@ local pairs = [
 	}
 	{
 		en = "Great Sea"
-		de = "Weites Meer"
+		de = "Großes Meer"
 	}
 	{
 		en = "Surging Sea"
@@ -2532,7 +2532,7 @@ local pairs = [
 	}
 	{
 		en = "Green Sea"
-		de = "Smaragdmeer"
+		de = "Grüne See"
 	}
 	{
 		en = "Sea of Turning Tides"
@@ -2612,7 +2612,7 @@ local pairs = [
 	}
 	{
 		en = "Fairdale"
-		de = "Wonnetal"
+		de = "Schöntal"
 	}
 	{
 		en = "Fleetfeet's Range"
@@ -2632,7 +2632,7 @@ local pairs = [
 	}
 	{
 		en = "Greenfold"
-		de = "Grasgrund"
+		de = "Grünengrund"
 	}
 	{
 		en = "Hogfolk"
@@ -2652,7 +2652,7 @@ local pairs = [
 	}
 	{
 		en = "Kingmill"
-		de = "Krongut"
+		de = "Königsmühle"
 	}
 	{
 		en = "Minceacre"
@@ -2672,7 +2672,7 @@ local pairs = [
 	}
 	{
 		en = "Greenmere"
-		de = "Wiesensee"
+		de = "Grünsee"
 	}
 	{
 		en = "Mooseridge"
@@ -2708,7 +2708,7 @@ local pairs = [
 	}
 	{
 		en = "Southbloom"
-		de = "Sommerflor"
+		de = "Südblüte"
 	}
 	{
 		en = "Dawnland"
@@ -2720,7 +2720,7 @@ local pairs = [
 	}
 	{
 		en = "Southwind Acres"
-		de = "Sommerwindfelder"
+		de = "Südwindfelder"
 	}
 	{
 		en = "Meadowcove"
@@ -2752,7 +2752,7 @@ local pairs = [
 	}
 	{
 		en = "Dead Ponds"
-		de = "Totenweiher"
+		de = "Totentümpel"
 	}
 	{
 		en = "Tar Fields"
@@ -2864,7 +2864,7 @@ local pairs = [
 	}
 	{
 		en = "Desolate Moor"
-		de = "Trostloses Moor"
+		de = "Ödmoor"
 	}
 	{
 		en = "Black Fumes Polder"
@@ -2884,7 +2884,7 @@ local pairs = [
 	}
 	{
 		en = "Southland Bowels"
-		de = "Moorschlund"
+		de = "Südschlund"
 	}
 	{
 		en = "Azure Marsh"
@@ -2916,7 +2916,7 @@ local pairs = [
 	}
 	{
 		en = "Forbidden Waters"
-		de = "Verbotene Wasser"
+		de = "Verbotene Gewässer"
 	}
 	{
 		en = "Dreadmoor"
@@ -2928,19 +2928,19 @@ local pairs = [
 	}
 	{
 		en = "Knight's Axe Hills"
-		de = "Ritteraxtkuppen"
+		de = "Ritteraxthügel"
 	}
 	{
 		en = "Skullsbreath Mound"
-		de = "Totenhauchkuppe"
+		de = "Totenhauchhügel"
 	}
 	{
 		en = "Ancient Knolls"
-		de = "Uralte Kuppen"
+		de = "Uralte Hügel"
 	}
 	{
 		en = "Oldlock Hills"
-		de = "Altschlosskuppen"
+		de = "Altschlosshügel"
 	}
 	{
 		en = "The Hummocks"
@@ -2948,7 +2948,7 @@ local pairs = [
 	}
 	{
 		en = "Knowesfold"
-		de = "Kuppengrund"
+		de = "Hügelgrund"
 	}
 	{
 		en = "Ancient Cairns"
@@ -2956,7 +2956,7 @@ local pairs = [
 	}
 	{
 		en = "Humming Hills"
-		de = "Summende Kuppen"
+		de = "Summende Hügel"
 	}
 	{
 		en = "Sharp Rocks"
@@ -2964,27 +2964,27 @@ local pairs = [
 	}
 	{
 		en = "Misty Barrows"
-		de = "Nebelkuppen"
+		de = "Nebelhügel"
 	}
 	{
 		en = "Boulderhills"
-		de = "Felskuppen"
+		de = "Felshügel"
 	}
 	{
 		en = "Scree Barrows"
-		de = "Schotterkuppen"
+		de = "Geröllhügel"
 	}
 	{
 		en = "Bed Load Knolls"
-		de = "Kiesbettkuppen"
+		de = "Kiesbetthügel"
 	}
 	{
 		en = "Ghost Hills"
-		de = "Geisterkuppen"
+		de = "Geisterhügel"
 	}
 	{
 		en = "Banshee Mounds"
-		de = "Bansheekuppen"
+		de = "Bansheehügel"
 	}
 	{
 		en = "Shinglehumps"
@@ -2992,7 +2992,7 @@ local pairs = [
 	}
 	{
 		en = "Earthwatch Hills"
-		de = "Erdwachtkuppen"
+		de = "Erdwachthügel"
 	}
 	{
 		en = "Giant's Pebbles"
@@ -3000,27 +3000,27 @@ local pairs = [
 	}
 	{
 		en = "Buried Snake Hills"
-		de = "Schlangengrabkuppen"
+		de = "Schlangengrabhügel"
 	}
 	{
 		en = "Skullslide Hills"
-		de = "Totenkopfhalden"
+		de = "Schädelhalden"
 	}
 	{
 		en = "Rustcave Hills"
-		de = "Rostgrottenkuppen"
+		de = "Rosthöhlenhügel"
 	}
 	{
 		en = "Witchmount Hills"
-		de = "Hexenberge"
+		de = "Hexenhügel"
 	}
 	{
 		en = "Juniper Hills"
-		de = "Wacholderkuppen"
+		de = "Wacholderhügel"
 	}
 	{
 		en = "White Goat Mounds"
-		de = "Schneeziegenkuppen"
+		de = "Weißziegenhügel"
 	}
 	{
 		en = "Barum"
@@ -3032,11 +3032,11 @@ local pairs = [
 	}
 	{
 		en = "Whispering Hills"
-		de = "Wispernde Kuppen"
+		de = "Wisperhügel"
 	}
 	{
 		en = "The Bronze Hills"
-		de = "Bronzekuppen"
+		de = "Bronzehügel"
 	}
 	{
 		en = "Willowshire Hillside"
@@ -3044,19 +3044,19 @@ local pairs = [
 	}
 	{
 		en = "The Scarlet Hills"
-		de = "Scharlachkuppen"
+		de = "Scharlachhügel"
 	}
 	{
 		en = "Giant's Slopes"
-		de = "Riesenhang"
+		de = "Riesenhänge"
 	}
 	{
 		en = "The Gloomy Hills"
-		de = "Finstere Kuppen"
+		de = "Düsterhügel"
 	}
 	{
 		en = "The Collapsing Hills"
-		de = "Wankende Kuppen"
+		de = "Bröckelnde Hügel"
 	}
 	{
 		en = "Bleak Forest"
@@ -3072,7 +3072,7 @@ local pairs = [
 	}
 	{
 		en = "Dusky Forest"
-		de = "Zwielichtwald"
+		de = "Dämmerwald"
 	}
 	{
 		en = "Scoundrels' Forest"
@@ -3108,7 +3108,7 @@ local pairs = [
 	}
 	{
 		en = "White Wolf's Home"
-		de = "Schneewolfrevier"
+		de = "Weißwolfrevier"
 	}
 	{
 		en = "Ravenhold"
@@ -3128,7 +3128,7 @@ local pairs = [
 	}
 	{
 		en = "Crows Nest"
-		de = "Rabennest"
+		de = "Krähennest"
 	}
 	{
 		en = "Black Forest"
@@ -3140,7 +3140,7 @@ local pairs = [
 	}
 	{
 		en = "Gloomy Woods"
-		de = "Finsterwald"
+		de = "Düsterwald"
 	}
 	{
 		en = "Wolfwood"
@@ -3200,7 +3200,7 @@ local pairs = [
 	}
 	{
 		en = "Ranger's Rest"
-		de = "Waidmannsrast"
+		de = "Waldläuferrast"
 	}
 	{
 		en = "Valley of the Deer"
@@ -3220,11 +3220,11 @@ local pairs = [
 	}
 	{
 		en = "Hunter's Bosk"
-		de = "Waidmannshain"
+		de = "Jägerhain"
 	}
 	{
 		en = "Royal Grounds"
-		de = "Kronforst"
+		de = "Königsforst"
 	}
 	{
 		en = "Sylvan Woods"
@@ -3248,7 +3248,7 @@ local pairs = [
 	}
 	{
 		en = "Greenwood Forest"
-		de = "Maiwald"
+		de = "Grünwald"
 	}
 	{
 		en = "Mossy Woods"
@@ -3296,11 +3296,11 @@ local pairs = [
 	}
 	{
 		en = "Gray Toad Woodlands"
-		de = "Unkenwald"
+		de = "Graukrötenwald"
 	}
 	{
 		en = "Treewalker Woodlands"
-		de = "Baumwandererwald"
+		de = "Baumläuferwald"
 	}
 	{
 		en = "Jagged Woods"
@@ -3424,7 +3424,7 @@ local pairs = [
 	}
 	{
 		en = "Beatroot Wilds"
-		de = "Knollenwildnis"
+		de = "Rübenwildnis"
 	}
 	{
 		en = "Bogwood Grove"
@@ -3436,7 +3436,7 @@ local pairs = [
 	}
 	{
 		en = "Bloodbloom Woods"
-		de = "Blutblumenwald"
+		de = "Blutblütenwald"
 	}
 	{
 		en = "Redbark Forest"
@@ -3448,11 +3448,11 @@ local pairs = [
 	}
 	{
 		en = "Spine of the World"
-		de = "Grat der Welt"
+		de = "Rückgrat der Welt"
 	}
 	{
 		en = "Sleeping Giants Back"
-		de = "Schlafende Riesen"
+		de = "Riesenrücken"
 	}
 	{
 		en = "Jagged Spires"
@@ -3460,7 +3460,7 @@ local pairs = [
 	}
 	{
 		en = "Wall of the Gods"
-		de = "Himmelswall"
+		de = "Götterwall"
 	}
 	{
 		en = "Dreaded Rocks"
@@ -3492,7 +3492,7 @@ local pairs = [
 	}
 	{
 		en = "Dragonteeth"
-		de = "Drachengebiss"
+		de = "Drachenzähne"
 	}
 	{
 		en = "Highrise"
@@ -3528,11 +3528,11 @@ local pairs = [
 	}
 	{
 		en = "Cloddheads"
-		de = "Klotzkopf"
+		de = "Klotzköpfe"
 	}
 	{
 		en = "Browslopes"
-		de = "Stirnhang"
+		de = "Stirnhänge"
 	}
 	{
 		en = "Hero's Fall"
@@ -3540,7 +3540,7 @@ local pairs = [
 	}
 	{
 		en = "Yawning Gaps"
-		de = "Klaffende Schluchten"
+		de = "Gähnende Schluchten"
 	}
 	{
 		en = "Mammothshoulders"
@@ -3576,11 +3576,11 @@ local pairs = [
 	}
 	{
 		en = "Decayed Heights"
-		de = "Morsche Gipfel"
+		de = "Morsche Höhen"
 	}
 	{
 		en = "The Glistening Heights"
-		de = "Glitzernde Gipfel"
+		de = "Glitzernde Höhen"
 	}
 	{
 		en = "Deserted Rise"
@@ -3608,7 +3608,7 @@ local pairs = [
 	}
 	{
 		en = "Grimestone Peaks"
-		de = "Finstersteingipfel"
+		de = "Rußsteingipfel"
 	}
 	{
 		en = "Brimstone Shoulders"
@@ -3620,7 +3620,7 @@ local pairs = [
 	}
 	{
 		en = "White Waste"
-		de = "Schneeland"
+		de = "Schneeöde"
 	}
 	{
 		en = "Frozen Plains"
@@ -3640,7 +3640,7 @@ local pairs = [
 	}
 	{
 		en = "Howling Wastes"
-		de = "Sturmwildnis"
+		de = "Sturmöde"
 	}
 	{
 		en = "Silver Flats"
@@ -3692,7 +3692,7 @@ local pairs = [
 	}
 	{
 		en = "Frozen Burrows"
-		de = "Frostgrotten"
+		de = "Frosthöhlen"
 	}
 	{
 		en = "Aurora Flats"
@@ -3712,7 +3712,7 @@ local pairs = [
 	}
 	{
 		en = "Desert of Mirrors"
-		de = "Eisspiegel"
+		de = "Spiegelwüste"
 	}
 	{
 		en = "The Ghostly Plains"
@@ -3728,7 +3728,7 @@ local pairs = [
 	}
 	{
 		en = "The Howling Desert"
-		de = "Windgeheul"
+		de = "Sturmwüste"
 	}
 	{
 		en = "The Powder Plains"
@@ -3788,7 +3788,7 @@ local pairs = [
 	}
 	{
 		en = "Barrens"
-		de = "Brachland"
+		de = "Ödland"
 	}
 	{
 		en = "Ragnar's Range"
@@ -3812,7 +3812,7 @@ local pairs = [
 	}
 	{
 		en = "Bleakwolds"
-		de = "Kahlkuppen"
+		de = "Kahlhügel"
 	}
 	{
 		en = "Nordlands"
@@ -3820,7 +3820,7 @@ local pairs = [
 	}
 	{
 		en = "Glenmore Barrows"
-		de = "Grabkuppen"
+		de = "Grabhügel"
 	}
 	{
 		en = "Woldwich"
@@ -3872,11 +3872,11 @@ local pairs = [
 	}
 	{
 		en = "Southern Steppe"
-		de = "Sonnensteppe"
+		de = "Südsteppe"
 	}
 	{
 		en = "Southmark"
-		de = "Sonnenmark"
+		de = "Südmark"
 	}
 	{
 		en = "The Scald"
@@ -3888,7 +3888,7 @@ local pairs = [
 	}
 	{
 		en = "Droughtshire"
-		de = "Trockenmark"
+		de = "Dürremark"
 	}
 	{
 		en = "Sunpan"
@@ -3912,7 +3912,7 @@ local pairs = [
 	}
 	{
 		en = "Parcheim"
-		de = "Dorrheim"
+		de = "Dürrheim"
 	}
 	{
 		en = "Smallriver Hold"
@@ -3936,7 +3936,7 @@ local pairs = [
 	}
 	{
 		en = "Suderland"
-		de = "Suderland"
+		de = "Süderland"
 	}
 	{
 		en = "Solsweald"
@@ -3956,7 +3956,7 @@ local pairs = [
 	}
 	{
 		en = "Southwatch"
-		de = "Sonnenwacht"
+		de = "Südwacht"
 	}
 	{
 		en = "Sunreach"
@@ -4008,7 +4008,7 @@ local pairs = [
 	}
 	{
 		en = "Scorching Desert"
-		de = "Brennende Sande"
+		de = "Sengende Wüste"
 	}
 	{
 		en = "The Emptiness"
@@ -4016,15 +4016,15 @@ local pairs = [
 	}
 	{
 		en = "The Burning Barrens"
-		de = "Brennendes Brachland"
+		de = "Brennendes Ödland"
 	}
 	{
 		en = "Southern Sands"
-		de = "Sonnensande"
+		de = "Südsande"
 	}
 	{
 		en = "Dusty Desert"
-		de = "Staubige Weite"
+		de = "Staubwüste"
 	}
 	{
 		en = "Sea of Sand"
@@ -4036,7 +4036,7 @@ local pairs = [
 	}
 	{
 		en = "The Great Desert"
-		de = "Gewaltiges Sandmeer"
+		de = "Große Wüste"
 	}
 	{
 		en = "Neverending Sands"
@@ -4044,7 +4044,7 @@ local pairs = [
 	}
 	{
 		en = "Southern Reach"
-		de = "Mittagsland"
+		de = "Südweiten"
 	}
 	{
 		en = "Mumbling Sands"
@@ -4072,7 +4072,7 @@ local pairs = [
 	}
 	{
 		en = "Dry Wastes"
-		de = "Trockenes Brachland"
+		de = "Trockenöde"
 	}
 	{
 		en = "The Lost Oasis"
@@ -4080,7 +4080,7 @@ local pairs = [
 	}
 	{
 		en = "Green Shallows"
-		de = "Palmenufer"
+		de = "Grüne Ufer"
 	}
 	{
 		en = "Emerald Basin"
@@ -4088,7 +4088,7 @@ local pairs = [
 	}
 	{
 		en = "Pearl of the South"
-		de = "Sonnenperle"
+		de = "Perle des Südens"
 	}
 	{
 		en = "Fruitful Shallows"

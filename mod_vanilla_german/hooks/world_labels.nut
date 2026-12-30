@@ -9,19 +9,24 @@ local replacements = [
 	["ß", "\xDF"],
 ];
 
+// Also used by region_names.nut
+::VanillaGerman.convertMapText <- function( _text )
+{
+	if (_text.find("\xC3") == null) return _text;	// All of the above start with this byte in UTF-8, so there is nothing to convert
+
+	foreach (entry in replacements)
+	{
+		_text = ::std.Str.replace(_text, entry[0], entry[1]);
+	}
+	return _text;
+}
+
 local convertLabel = function( _entity )
 {
 	if (!_entity.hasLabel("name")) return;
 
 	local label = _entity.getLabel("name");
-	local text = label.Text;
-	if (text.find("\xC3") == null) return;	// All of the above start with this byte in UTF-8, so there is nothing to convert
-
-	foreach (entry in replacements)
-	{
-		text = ::std.Str.replace(text, entry[0], entry[1]);
-	}
-	label.Text = text;
+	label.Text = ::VanillaGerman.convertMapText(label.Text);
 }
 
 // These are all the places where vanilla writes the text of this label
