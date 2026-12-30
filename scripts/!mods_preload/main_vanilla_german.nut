@@ -1,7 +1,7 @@
 ::VanillaGerman <- {
 	ID = "mod_vanilla_german",
 	Name = "Vanilla Deutsch",
-	Version = "1.0.0",
+	Version = "1.1.0",
 	GitHubURL = "https://github.com/Darxo/bb-vanilla-german",
 	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
 		mod = {id = "vanilla", version = "1.5.2-3"},

@@ -11,6 +11,7 @@ Die Texte wurden von einer KI übersetzt, über die schwierigen Fälle habe ich 
 # Installation
 
 1. Installiere die benötigten Mods:
+	- [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685) ab Version 0.7.0
 	- [MSU](https://www.nexusmods.com/battlebrothers/mods/479) ab Version 1.6.0
 	- [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) ab Version 0.6.0
 2. Lade `mod_vanilla_german.zip` aus dem [neuesten Release](https://github.com/Darxo/bb-vanilla-german/releases/latest) herunter, nicht "Source code"
@@ -20,9 +21,15 @@ Die DLCs werden nicht benötigt.
 
 # Was ist nicht übersetzt?
 
-- **Viele Knöpfe und einige Überschriften**, zum Beispiel im Hauptmenü und in den Optionen. Sie stehen in den Dateien der Benutzeroberfläche, die Rosetta noch nicht übersetzen kann
-- **Einige Texte, die Rosetta noch nicht erreicht**, zum Beispiel die Stufen von Moral und Beziehungen, die Taverne und der Hafen. Die meisten davon sind schon übersetzt und erscheinen auf Deutsch, sobald Rosetta sie unterstützt
+- **Einige wenige Knöpfe, Überschriften und Beschriftungen.** Sie stehen in den Dateien der Benutzeroberfläche, die Rosetta noch nicht übersetzen kann. Diese Mod hat dafür eine eigene Lösung, die aber nicht alles abdeckt
+- **Einige Texte, die Rosetta noch nicht erreicht**, zum Beispiel die Stufen von Moral und Beziehungen. Die meisten davon sind schon übersetzt und erscheinen auf Deutsch, sobald Rosetta sie unterstützt
 - **Namen von Personen und Städten.** Sie bleiben absichtlich, wie sie sind
+
+## Bekannte Probleme
+
+- **Selbst gewählte Namen und Titel werden manchmal mitübersetzt.** Dieser Fehler tritt nur mit der Übersetzung auf, und zwar wenn der Name oder Titel eines Söldners genau einem englischen Text aus dem Spiel entspricht. Aus "Lucky" wird zum Beispiel "Glückspilz". Bis das behoben ist, wähle am besten deutsche Namen oder eine leicht abweichende Schreibweise
+- **Lange Titel werden beim Umbenennen abgeschnitten.** Das Eingabefeld des Spiels fasst nur 16 Zeichen, und viele deutsche Titel sind länger. Sobald du das Fenster bestätigst, wird der gekürzte Titel gespeichert, auch wenn du nur den Namen geändert hast
+- **Todesursachen im Nachruf sind teils englisch, teils deutsch**, zum Beispiel "Beheaded by Düsterwolf". Das Spiel speichert sie so ab
 
 ## Wie viel ist übersetzt?
 
@@ -33,7 +40,7 @@ Die Skripte von Battle Brothers 1.5.2.3 enthalten rund 550.000 Wörter.
 | Ereignisse | ~220.000 | vollständig |
 | Aufträge | ~200.000 | vollständig |
 | Alle übrigen Texte in den Skripten | ~125.000 | fast vollständig, [siehe oben](#was-ist-nicht-übersetzt) |
-| Beschriftungen in den Dateien der Benutzeroberfläche | ~700 | noch nicht, Rosetta erreicht sie bisher nicht |
+| Beschriftungen in den Dateien der Benutzeroberfläche | ~700 | größtenteils |
 
 Die Zahlen sind Schätzungen. Sie beruhen auf einem Vergleich der Spielskripte mit unseren Übersetzungsdateien.
 
@@ -42,7 +49,7 @@ Die Zahlen sind Schätzungen. Sie beruhen auf einem Vergleich der Spielskripte m
 - **Klare statt wörtlicher Begriffe:** Spielbegriffe sollen kurz und leicht zu unterscheiden sein. "Maximum Fatigue" heißt deshalb "Ausdauer", und aus "Melee Skill" und "Melee Defense" werden "Nahkampf" und "Nahabwehr"
 - **Einheitliche Begriffe:** Derselbe Spielbegriff heißt überall gleich. Die Regeln und das Glossar sind öffentlich, siehe [TRANSLATING.md](TRANSLATING.md) (auf Englisch)
 - **Passende Anrede:** Bauern sprechen dich mit "Ihr" an, Adlige duzen dich von oben herab
-- **Umlaute auf der Weltkarte:** Das Spiel kann sie dort von sich aus nicht darstellen. Diese Mod behebt das. Ausnahme sind Regionennamen
+- **Umlaute auf der Weltkarte:** Das Spiel kann sie dort von sich aus nicht darstellen. Diese Mod behebt das
 
 # Vergleich mit anderen Übersetzungen
 
@@ -56,7 +63,8 @@ Vanilla Deutsch ist nicht die erste deutsche Übersetzung von Battle Brothers. W
 | **Mods, die dieselbe Datei ersetzen** | Nur eine der beiden Versionen wird geladen | Kein Konflikt |
 | **Mods, die nach englischen Wörtern suchen** | Können ohne Fehlermeldung kaputtgehen, siehe unten | Funktionieren größtenteils weiter, weil die Texte in den Spieldateien englisch bleiben |
 | **Texte aus anderen Mods** | Erfordern bearbeitete Kopien der Dateien dieser Mod, die nur zu einer bestimmten Version passen | Texte, die mit dem Grundspiel übereinstimmen, werden automatisch übersetzt. Der Rest lässt sich durch eine eigene Rosetta-Übersetzung ergänzen |
-| **Knöpfe und Menüs** | Übersetzt | Vorerst größtenteils auf Englisch |
+| **Knöpfe und Menüs** | Übersetzt | Größtenteils übersetzt |
+| **Neue Versionen der Übersetzung** | Danach musst du in der Regel selbst suchen | MSU prüft beim Spielstart, ob es eine gibt, und weist dich darauf hin |
 | **Weitere benötigte Mods** | Wenige oder keine | Rosetta und die wenigen Mods, die es voraussetzt |
 
 ### Warum englische Wörter für andere Mods wichtig sind
@@ -67,13 +75,13 @@ Mit Rosetta bleibt die Kategorie im Spiel intern englisch, und Tooltips werden e
 
 ### Welche Variante ist besser?
 
-Dateien zu ersetzen hat einen echten Vorteil: So lässt sich jeder Knopf und jedes Menü übersetzen. Dafür bist du an eine bestimmte Version des Spiels und jeder übersetzten Mod gebunden. Wir halten das für den schlechteren Tausch, vor allem, wenn du mit weiteren Mods spielst.
+Dateien zu ersetzen hat einen echten Vorteil: So lässt sich auch der letzte Knopf und die letzte Beschriftung übersetzen. Dafür bist du an eine bestimmte Version des Spiels und jeder übersetzten Mod gebunden. Wir halten das für den schlechteren Tausch, vor allem, wenn du mit weiteren Mods spielst.
 
 # Kompatibilität
 
 - **Spielversion:** Die Mod ist für 1.5.2.3 gemacht. In anderen Versionen bleiben abweichende Texte auf Englisch
 - **Spielstände:** Du kannst die Mod jederzeit zu bestehenden Spielständen hinzufügen und wieder entfernen. Die meisten Texte wechseln sofort die Sprache. Einige speichert das Spiel aber fest ab, und sie bleiben in der Sprache, in der sie erstellt wurden:
-	- **Dauerhaft:** Hintergrundgeschichten vorhandener Charaktere, Titel, Regionen, die Wahlsprüche der Adelshäuser und Einträge im Nachruf
+	- **Dauerhaft:** Hintergrundgeschichten vorhandener Charaktere, Titel, die Namen der Regionen auf der Weltkarte, die Wahlsprüche der Adelshäuser und Einträge im Nachruf
 	- **Vorübergehend:** Ziele und Bezahlung bereits angenommener Aufträge
 	- Um möglichst alles auf Deutsch zu sehen, musst du eine neue Kampagne beginnen
 - **Andere Mods:** Da keine Spieldateien ersetzt werden, sind Konflikte unwahrscheinlich. Neue Texte aus anderen Mods bleiben auf Englisch, außer es gibt eine Rosetta-Übersetzung dafür

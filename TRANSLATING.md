@@ -221,6 +221,13 @@ In rules text, the meaning decides:
 Names are decided one by one: "Kampfrhythmus", but "Schlachterprobt". Lore, events and dialogue are free to use either.
 Fixed contract phrases such as "Nach dem Kampf ..." and "In den Kampf!" stay as they are.
 
+### The player's characters: "Männer" or "Brüder"
+
+- **"Männer" is the default.** The English rules texts say "men" too, even where only the player's own characters can be meant: "Deine Männer erhalten mehr Erfahrung", "Habe 20 Männer in deiner Kompanie".
+- **"Brüder" in rules text** is only an option if the English says "brothers" and means the player's own characters: "3 zufällige Brüder".
+- **"Brüder" in speech and flavor text** where the bond between them matters: "Als Brüder kämpfen wir, als Brüder sterben wir!" If a narrator just says "a few brothers", "ein paar Männer" is fine.
+- **Never "Brüder" for anyone else**, such as soldiers, militia or caravan hands. Exceptions are real siblings, brothers in faith and people who call each other that.
+
 ### Renown, reputation and relations
 
 | English | German | Levels, from worst to best |
@@ -315,7 +322,7 @@ If a perk unlocks a skill of the same name, such as Taunt or Footwork, both get 
 | Pathfinder | Pfadfinder |
 | Quick Hands | Flinke Hände |
 | Rally the Troops (skill: Rally) | Eint die Mannen |
-| Reach Advantage | Schlagweitenvorteil |
+| Reach Advantage | Reichweitenvorteil |
 | Recover | Erholung |
 | Relentless | Beständig |
 | Resilient | Abgehärtet |
@@ -333,7 +340,8 @@ If a perk unlocks a skill of the same name, such as Taunt or Footwork, both get 
 | Weaponmaster | Waffenkünstler |
 | Zweihander | Zweihänder |
 
-"Reach" is "Schlagweite", because it is a central stat in Reforged ("Reach Disadvantage" is "Schlagweitennachteil"). "Reichweite" is only for the range of skills and weapons in tiles.
+"Reach" is "Schlagweite" where it means the central stat in Reforged. "Reichweite" is the range of skills and weapons in tiles.
+The perk "Reach Advantage" is still "Reichweitenvorteil", because it has nothing to do with that stat, and Reforged needs "Schlagweiten-Vorteil" for a concept of its own.
 
 Two names are kept free for perks from the mod Reforged: "Volltreffer", and "Waffen-Meister" for its perk "Weapon Master".
 
@@ -631,7 +639,7 @@ Names of the large regions on the world map:
 
 - **Never an article at the front**, even if the English name starts with "The": "The Marshlands" → "Marschland". Contracts insert these names into sentences like "in der Region %region%" and "König von %region%".
 - **One compound word where possible**, because endings of adjectives would be wrong in such sentences: "Frozen Plains" → "Frostebene", not "Gefrorene Ebene".
-- **No umlauts and no ß**, because the map font can't show them without a conversion. So "hills" are "Kuppen", not "Hügel".
+- **Umlauts and ß are fine**, the mod converts them for the map. So use the obvious word: "hills" are "Hügel", "deserts" are "Wüsten", "Southern ..." is "Süd...".
 - **Each name only once**, so that no map has two regions with the same name.
 
 ## Settlements
@@ -1964,7 +1972,16 @@ Geisterträne and Höllenhundknochen.
 | Ironman | Ironman | |
 | Map Seed | Karten-Seed | |
 | Late Game Crisis | Krise | |
-| War | Krieg der Adelshäuser | |
+| War / Nobles at War | Krieg der Adelshäuser | |
+| Economic / Combat Difficulty | Schwierigkeit: Wirtschaft / Kampf | |
+| Resume / Continue, Next / Previous | Fortsetzen / Weiter / Zurück | |
+| Retire (button) | Abdanken | As in "Beenden & Abdanken" |
+| Accept / Apply | Bestätigen / Anwenden | |
+| Tutorial Videos / Credits | Einführungsvideos / Mitwirkende | |
+| Controls / Gameplay (options) | Steuerung / Spiel | |
+| Costs: Up Front / Daily | Kosten: Im Voraus / Täglich | |
+| Requirements / Components Required | Voraussetzungen / Benötigte Bestandteile | |
+| Shop (the merchant's goods) | Laden | |
 | Greenskin Invasion | Invasion der Grünhäute | |
 | Undead Scourge | Plage der Untoten | |
 | Holy War | Heiliger Krieg | |

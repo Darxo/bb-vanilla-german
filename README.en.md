@@ -11,6 +11,7 @@ The text was translated by AI, while the difficult cases were decided by me, a n
 # Installation
 
 1. Install the required mods:
+	- [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685) >= 0.7.0
 	- [MSU](https://www.nexusmods.com/battlebrothers/mods/479) >= 1.6.0
 	- [Rosetta](https://www.nexusmods.com/battlebrothers/mods/802) >= 0.6.0
 2. Download `mod_vanilla_german.zip` from the [latest release](https://github.com/Darxo/bb-vanilla-german/releases/latest), not "Source code"
@@ -20,9 +21,15 @@ The DLCs are not required.
 
 # What is not translated?
 
-- **Many buttons and some headings**, such as the main menu and the options. They are in the interface files, which Rosetta can't translate yet
-- **A few texts that Rosetta doesn't reach yet**, such as the morale and relation labels, the tavern and the harbor. Most of them are already translated and will show up in German once Rosetta supports them
+- **A few buttons, headings and labels.** They are in the interface files, which Rosetta can't translate yet. This mod has its own solution for them, but it doesn't cover everything
+- **A few texts that Rosetta doesn't reach yet**, such as the morale and relation labels. Most of them are already translated and will show up in German once Rosetta supports them
 - **Names of people and towns.** They stay as they are on purpose
+
+## Known issues
+
+- **Names and titles you choose yourself can get translated.** Rosetta can't tell them apart from the game's own texts yet. So if the name or title of a mercenary is exactly the same as an English text from the game, it gets translated too: "Lucky" turns into "Glückspilz", for example. Until this is fixed, use German names or a slightly different spelling
+- **Long titles are cut off when renaming.** The game's input field is limited to 16 characters, and many German titles are longer. Confirming the window saves the shortened title, even if you only changed the name
+- **Causes of death in the obituary are partly English and partly German**, such as "Beheaded by Düsterwolf". The game saves them this way
 
 ## How much is translated?
 
@@ -33,7 +40,7 @@ The scripts of Battle Brothers 1.5.2.3 contain roughly 550,000 words.
 | Events | ~220,000 | complete |
 | Contracts | ~200,000 | complete |
 | Everything else in the scripts | ~125,000 | almost complete, [see above](#what-is-not-translated) |
-| Labels in the interface files | ~700 | not yet, Rosetta can't reach them so far |
+| Labels in the interface files | ~700 | mostly |
 
 These are estimates, based on comparing the game's scripts with our translation files.
 
@@ -42,7 +49,7 @@ These are estimates, based on comparing the game's scripts with our translation 
 - **Clear terms instead of literal ones:** game terms are chosen to be short and easy to tell apart. "Maximum Fatigue" is "Ausdauer" (stamina), and "Melee Skill" and "Melee Defense" are "Nahkampf" and "Nahabwehr"
 - **Consistent wording:** the same game term has the same German name everywhere. The rules and the glossary are public, see [TRANSLATING.md](TRANSLATING.md)
 - **Fitting forms of address:** peasants address you with "Ihr", nobles talk down to you with "du"
-- **Umlauts on the world map:** the game can't display them there by itself, so this mod fixes that. Region names are the exception
+- **Umlauts on the world map:** the game can't display them there by itself, so this mod fixes that
 
 # Comparison with other translations
 
@@ -56,7 +63,8 @@ Vanilla Deutsch is not the first German translation of Battle Brothers. We know 
 | **Mods that replace the same file** | Only one of the two versions is loaded | No conflict |
 | **Mods that look for English words** | Can break without an error message, see below | Mostly keep working, because the text in the game files stays English |
 | **Text from other mods** | Needs edited copies of that mod's files, made for one specific version | Text that is identical to the base game is translated automatically. The rest can be added by a separate Rosetta translation |
-| **Buttons and menus** | Translated | Mostly in English for now |
+| **Buttons and menus** | Translated | Mostly translated |
+| **New versions of the translation** | You usually have to look for them yourself | MSU checks for them when the game starts and tells you about them |
 | **Other mods required** | Few or none | Rosetta and the few mods it needs |
 
 ### Why English words matter to other mods
@@ -67,13 +75,13 @@ With Rosetta, the category text stays English inside the game, and tooltips are 
 
 ### Which one to choose
 
-Replacing files has one real advantage: it reaches every button and menu. In return, it ties you to one version of the game and of each translated mod. We think that is the worse deal, especially if you play with other mods.
+Replacing files has one real advantage: it reaches every last button and label. In return, it ties you to one version of the game and of each translated mod. We think that is the worse deal, especially if you play with other mods.
 
 # Compatibility
 
 - **Game version:** made for 1.5.2.3. On other versions, text that differs stays in English
 - **Savegames:** you can add the mod to existing savegames and remove it again at any time. Most text switches language immediately. Some of it is stored in the savegame, though, and keeps the language it was created in:
-	- **Permanently:** backstories of existing characters, titles, regions, the mottos of noble houses and obituary entries
+	- **Permanently:** backstories of existing characters, titles, the region names on the world map, the mottos of noble houses and obituary entries
 	- **Temporarily:** objectives and payment of contracts you have already accepted
 	- To see as much as possible in German, start a new campaign
 - **Other mods:** no game files are replaced, so conflicts are unlikely. New text from other mods stays in English, unless there is a Rosetta translation for it
