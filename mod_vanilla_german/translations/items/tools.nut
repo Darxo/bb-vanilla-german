@@ -103,10 +103,7 @@ local pairs = [
 		en = "A company standard to take into battle. Held high, allies will rally around it with renewed resolve, and enemies will know well who is about to crush them."
 		de = "Eine Standarte der Kompanie für die Schlacht. Hoch erhoben schart sie Verbündete mit neuem Mut um sich, und die Feinde wissen genau, wer sie gleich zermalmen wird."
 	}
-	{
-		en = "Polearm, Two-Handed"
-		de = "Stangenwaffe, Zweihändig"
-	}
+	// en = "Polearm, Two-Handed" // Covered by custom/weapon_types.nut
 	{
 		// text = "Allies at a range of 4 tiles or less receive [color=" + this.Const.UI.Color.PositiveValue + "]10%[/color] of the Resolve of the character holding this standard as a bonus, up to a maximum of the standard bearer\'s Resolve."
 		mode = "pattern"

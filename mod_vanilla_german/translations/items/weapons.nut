@@ -10,10 +10,7 @@ local pairs = [
 		en = "An ancient wooden spear of simple design. Time has taken its toll on this weapon."
 		de = "Ein antiker Holzspeer von schlichter Machart. Die Zeit hat an dieser Waffe ihre Spuren hinterlassen."
 	}
-	{
-		en = "Spear, One-Handed"
-		de = "Speer, Einhändig"
-	}
+	// en = "Spear, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/ancient_sword.nut
 	{
 		en = "Ancient Sword"
@@ -23,10 +20,7 @@ local pairs = [
 		en = "A straight blade of ancient origin. The grip is covered with strange ornamentations, which may make it valuable to historians and other scholarly-minded individuals."
 		de = "Eine gerade Klinge aus uralter Zeit. Der Griff ist mit seltsamen Verzierungen bedeckt, die sie für Historiker und andere Gelehrte wertvoll machen könnten."
 	}
-	{
-		en = "Sword, One-Handed"
-		de = "Schwert, Einhändig"
-	}
+	// en = "Sword, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/bladed_pike.nut
 	{
 		en = "Ancient Bladed Pike"
@@ -36,10 +30,7 @@ local pairs = [
 		en = "A long, ancient pike used to attack over some distance and keeping the enemy at bay."
 		de = "Eine lange, antike Pike, mit der man aus einiger Entfernung angreift und sich den Feind vom Leib hält."
 	}
-	{
-		en = "Polearm, Two-Handed"
-		de = "Stangenwaffe, Zweihändig"
-	}
+	// en = "Polearm, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/broken_ancient_sword.nut
 	{
 		en = "Broken Ancient Sword"
@@ -67,10 +58,7 @@ local pairs = [
 		en = "A heavy blade with an oddly curved end, combining the qualities of sword and axe into a devastating two-handed cleaver."
 		de = "Eine schwere Klinge mit seltsam gebogenem Ende, die die Vorzüge von Schwert und Axt zu einem verheerenden zweihändigen Hackmesser vereint."
 	}
-	{
-		en = "Cleaver, Two-Handed"
-		de = "Hackmesser, Zweihändig"
-	}
+	// en = "Cleaver, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/falx.nut
 	{
 		en = "Falx"
@@ -80,10 +68,7 @@ local pairs = [
 		en = "A short and heavy blade with a curved edge designed for hacking and ripping bleeding wounds. Dulled over the years."
 		de = "Eine kurze, schwere Klinge mit gebogener Schneide, gemacht zum Hacken und Reißen blutender Wunden. Mit den Jahren stumpf geworden."
 	}
-	{
-		en = "Cleaver, One-Handed"
-		de = "Hackmesser, Einhändig"
-	}
+	// en = "Cleaver, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/khopesh.nut
 	{
 		en = "Khopesh"
@@ -102,10 +87,7 @@ local pairs = [
 		en = "A long and curved blade, sharpened only on one side, on a large handle. Can be used both for quick slashes and sweeping strikes."
 		de = "Eine lange, gebogene und nur einseitig geschliffene Klinge an einem großen Griff. Taugt für schnelle Hiebe ebenso wie für weit ausholende Schläge."
 	}
-	{
-		en = "Sword, Two-Handed"
-		de = "Schwert, Zweihändig"
-	}
+	// en = "Sword, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/ancient/warscythe.nut
 	{
 		en = "Warscythe"
@@ -142,10 +124,7 @@ local pairs = [
 		en = "A massive, rusty hybrid of hammer and axe. Due to its blunt edge more of the former than the latter."
 		de = "Eine wuchtige, rostige Mischung aus Hammer und Axt. Wegen der stumpfen Schneide eher Ersteres als Letzteres."
 	}
-	{
-		en = "Hammer/Axe, One-Handed"
-		de = "Hammer/Axt, Einhändig"
-	}
+	// en = "Hammer/Axe, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/barbarians/blunt_cleaver.nut
 	{
 		en = "Blunt Cleaver"
@@ -164,10 +143,7 @@ local pairs = [
 		en = "The massive claws of some wild animal are fixed to this large club"
 		de = "An dieser großen Keule sind die gewaltigen Klauen eines wilden Tieres befestigt"
 	}
-	{
-		en = "Mace, One-Handed"
-		de = "Kolben, Einhändig"
-	}
+	// en = "Mace, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/barbarians/crude_axe.nut
 	{
 		en = "Crude Axe"
@@ -177,10 +153,7 @@ local pairs = [
 		en = "This axe is crudely made, but heavy and jagged."
 		de = "Diese Axt ist grob gefertigt, aber schwer und schartig."
 	}
-	{
-		en = "Axe, One-Handed"
-		de = "Axt, Einhändig"
-	}
+	// en = "Axe, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/barbarians/drum_item.nut
 	{
 		en = "Drum"
@@ -195,10 +168,7 @@ local pairs = [
 		en = "A set of heavy, rugged-looking javelins. Harder to throw and hit with, but more impactful."
 		de = "Ein Satz schwerer, robuster Wurfspeere. Damit zu werfen und zu treffen, ist schwieriger, dafür schlagen sie umso härter ein."
 	}
-	{
-		en = "Throwing Weapon, One-Handed"
-		de = "Wurfwaffe, Einhändig"
-	}
+	// en = "Throwing Weapon, One-Handed" // Covered by custom/weapon_types.nut
 	{
 		en = "Bundle of Heavy Javelins (Empty)"
 		de = "Bündel schwerer Wurfspeere (Leer)"
@@ -212,10 +182,7 @@ local pairs = [
 		en = "This heavy rusty axe works more by its weight than its sharpness, but it gets the job done nevertheless."
 		de = "Diese schwere, rostige Axt wirkt eher durch ihr Gewicht als durch ihre Schärfe, erfüllt aber trotzdem ihren Zweck."
 	}
-	{
-		en = "Axe, Two-Handed"
-		de = "Axt, Zweihändig"
-	}
+	// en = "Axe, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/barbarians/heavy_throwing_axe.nut
 	{
 		en = "Bundle of Heavy Throwing Axes"
@@ -247,10 +214,7 @@ local pairs = [
 		en = "A crude metal hammer used with two hands to crush both armor and its wearer alike."
 		de = "Ein grober Metallhammer, der mit beiden Händen geführt wird und die Rüstung mitsamt ihrem Träger zermalmt."
 	}
-	{
-		en = "Hammer, Two-Handed"
-		de = "Hammer, Zweihändig"
-	}
+	// en = "Hammer, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/barbarians/thorned_whip.nut
 	{
 		en = "Thorned Whip"
@@ -269,10 +233,7 @@ local pairs = [
 		en = "A huge club fitted with a skull for good measure. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor."
 		de = "Eine riesige Keule, die zu allem Überfluss mit einem Schädel bestückt ist. Wer von dieser Waffe getroffen wird, ist benommen und ringt nach Luft, ganz gleich, welche Rüstung er trägt."
 	}
-	{
-		en = "Mace, Two-Handed"
-		de = "Kolben, Zweihändig"
-	}
+	// en = "Mace, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/bardiche.nut
 	{
 		en = "Bardiche"
@@ -336,10 +297,7 @@ local pairs = [
 		en = "A pull-lever crossbow that can propel bolts over medium distances. Effective even in the hands of laymen, but requires almost a full turn to reload."
 		de = "Eine Armbrust mit Spannhebel, die Bolzen über mittlere Entfernung verschießt. Selbst in den Händen von Laien wirksam, das Nachladen dauert aber fast einen ganzen Zug."
 	}
-	{
-		en = "Crossbow, Two-Handed"
-		de = "Armbrust, Zweihändig"
-	}
+	// en = "Crossbow, Two-Handed" // Covered by custom/weapon_types.nut
 	{
 		// text = "[color=" + this.Const.UI.Color.NegativeValue + "]Must be reloaded before firing again[/color]"
 		mode = "pattern"
@@ -355,10 +313,7 @@ local pairs = [
 		en = "A pointy dagger made for close quarter combat."
 		de = "Ein spitzer Dolch für den Kampf auf engstem Raum."
 	}
-	{
-		en = "Dagger, One-Handed"
-		de = "Dolch, Einhändig"
-	}
+	// en = "Dagger, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/estoc.nut
 	{
 		en = "Estoc"
@@ -368,10 +323,7 @@ local pairs = [
 		en = "A long, edgeless blade ending in a sharpened point designed to pierce through gaps in armor."
 		de = "Eine lange Klinge ohne Schneide, die spitz zuläuft und dafür gemacht ist, in die Lücken einer Rüstung zu stoßen."
 	}
-	{
-		en = "Dagger, Two-Handed"
-		de = "Dolch, Zweihändig"
-	}
+	// en = "Dagger, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/exesword.nut
 	{
 		en = "Executioner's Sword"
@@ -426,10 +378,7 @@ local pairs = [
 		en = "A separate striking head attached to a handle by a chain. A rather unpredictable weapon, but useful to strike over or around shield cover."
 		de = "Ein Schlagkopf, der mit einer Kette am Griff befestigt ist. Eine recht unberechenbare Waffe, aber nützlich, um über Schilde hinweg oder um sie herum zu schlagen."
 	}
-	{
-		en = "Flail, One-Handed"
-		de = "Flegel, Einhändig"
-	}
+	// en = "Flail, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/goedendag.nut
 	{
 		en = "Goedendag"
@@ -439,10 +388,7 @@ local pairs = [
 		en = "A metal-reinforced club with a spike at the top. Can be used to thrust at the enemy, or pummel them into submission."
 		de = "Eine metallverstärkte Keule mit einem Stachel am oberen Ende. Damit kann man den Feind aufspießen oder ihn windelweich prügeln."
 	}
-	{
-		en = "Spear/Mace, Two-Handed"
-		de = "Speer/Kolben, Zweihändig"
-	}
+	// en = "Spear/Mace, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/golems/golem_cleaver_hammer.nut
 	{
 		en = "Cleaver and Hammer"
@@ -490,10 +436,7 @@ local pairs = [
 		en = "A very light short bow used by Goblins."
 		de = "Ein sehr leichter Kurzbogen der Goblins."
 	}
-	{
-		en = "Bow, Two-Handed"
-		de = "Bogen, Zweihändig"
-	}
+	// en = "Bow, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/greenskins/goblin_crossbow.nut
 	{
 		en = "Spiked Impaler"
@@ -530,10 +473,7 @@ local pairs = [
 		en = "A long curved knife with a one sided blade used for slashing, hacking and stabbing at weak spots."
 		de = "Ein langes, gebogenes Messer mit einseitiger Klinge, um auf Schwachstellen einzuhauen, zu hacken und zu stechen."
 	}
-	{
-		en = "Sword/Dagger, One-Handed"
-		de = "Schwert/Dolch, Einhändig"
-	}
+	// en = "Sword/Dagger, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/greenskins/goblin_pike.nut
 	{
 		en = "Jagged Pike"
@@ -606,10 +546,7 @@ local pairs = [
 		en = "A massive iron chain with a spiked full metal head at the end. Too heavy to be used effectively by the average human."
 		de = "Eine massive Eisenkette mit einem stachelbesetzten Metallkopf am Ende. Zu schwer, als dass ein gewöhnlicher Mensch sie wirksam führen könnte."
 	}
-	{
-		en = "Flail, Two-Handed"
-		de = "Flegel, Zweihändig"
-	}
+	// en = "Flail, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/greenskins/orc_javelin.nut
 	{
 		en = "Bundle of Crude Javelins"
@@ -781,10 +718,7 @@ local pairs = [
 		en = "A musical instrument that, if in the right hands, is capable of producing pleasant sounds with its vibrating strings."
 		de = "Ein Musikinstrument, dessen schwingende Saiten in den richtigen Händen angenehme Klänge erzeugen können."
 	}
-	{
-		en = "Musical Instrument, Two-Handed"
-		de = "Musikinstrument, Zweihändig"
-	}
+	// en = "Musical Instrument, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/masterwork_bow.nut
 	{
 		en = "Masterwork Bow"
@@ -812,10 +746,7 @@ local pairs = [
 		en = "A wooden shaft with a long and pointy metal head designed to puncture the sturdiest of armors."
 		de = "Ein Holzschaft mit langem, spitzem Metallkopf, der selbst die robustesten Rüstungen durchbohrt."
 	}
-	{
-		en = "Hammer, One-Handed"
-		de = "Hammer, Einhändig"
-	}
+	// en = "Hammer, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/militia_spear.nut
 	{
 		en = "Militia Spear"
@@ -865,10 +796,7 @@ local pairs = [
 		en = "Fire Lance (Spent)"
 		de = "Feuerlanze (Verbraucht)"
 	}
-	{
-		en = "Spear/Firearm, One-Handed"
-		de = "Speer/Feuerwaffe, Einhändig"
-	}
+	// en = "Spear/Firearm, One-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/oriental/handgonne.nut
 	{
 		en = "Handgonne"
@@ -878,10 +806,7 @@ local pairs = [
 		en = "An iron barrel with a long wooden handle. It fires shrapnel in a cone and can hit multiple targets with one shot. Can not be used while engaged in melee."
 		de = "Ein Eisenrohr mit langem Holzgriff. Es verschießt Schrot in einem Kegel und kann mit einem Schuss mehrere Ziele treffen. Nicht einsetzbar, solange der Charakter in einen Nahkampf verwickelt ist."
 	}
-	{
-		en = "Firearm, Two-Handed"
-		de = "Feuerwaffe, Zweihändig"
-	}
+	// en = "Firearm, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/oriental/heavy_southern_mace.nut
 	{
 		en = "Heavy Southern Mace"
@@ -918,10 +843,7 @@ local pairs = [
 		en = "A leather sling on a metal-reinforced staff, used to hurl stones at the enemy. With stones abundant everywhere, it will never run out of ammunition."
 		de = "Eine Lederschleuder an einem metallverstärkten Stab, mit der man Steine auf den Feind schleudert. Steine gibt es überall in Hülle und Fülle, die Munition geht ihr also nie aus."
 	}
-	{
-		en = "Throwing Weapon, Two-Handed"
-		de = "Wurfwaffe, Zweihändig"
-	}
+	// en = "Throwing Weapon, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/oriental/polemace.nut
 	{
 		en = "Polemace"
@@ -1089,10 +1011,7 @@ local pairs = [
 		en = "A cross between a spear and a pike, making for a good defensive weapon. Used for thrusting over some distance and keeping the enemy at bay."
 		de = "Eine Mischung aus Speer und Pike und eine gute Waffe zur Verteidigung. Damit stößt man aus einiger Entfernung zu und hält sich den Feind vom Leib."
 	}
-	{
-		en = "Spear, Two-Handed"
-		de = "Speer, Zweihändig"
-	}
+	// en = "Spear, Two-Handed" // Covered by custom/weapon_types.nut
 	// FILE: weapons.zip/data_001/scripts/items/weapons/staff_sling.nut
 	{
 		en = "Staff Sling"
