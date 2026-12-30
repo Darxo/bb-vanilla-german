@@ -15,3 +15,17 @@ if (::Hooks.getMod("mod_rosetta").getVersion() <= ::Hooks.SQClass.ModVersion("0.
 		}
 	});
 }
+
+// Rosetta PR #29: The game looks for a free number for a new army by comparing its English name with getName() of the others.
+// That one returns the German name, so they would never match, and every army would be the "1. Kompanie von ...".
+// So Rosetta translates nothing during that call
+::VanillaGerman.HooksMod.hook("scripts/factions/faction", function(q) {
+	q.getUniqueName = @(__original) function( _name )
+	{
+		local active = ::Rosetta.active;
+		::Rosetta.active = null;
+		local ret = __original(_name);
+		::Rosetta.active = active;
+		return ret;
+	}
+});
