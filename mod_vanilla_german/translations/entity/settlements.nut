@@ -104,11 +104,37 @@ local pairs = [
 		en = "The patrons talk about this and that.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
 		de = "Die Gäste reden über dies und das.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
 	}
+	// The same for a paid rumor. These are the intros from rumors.nut, each with its own pattern,
+	// because Rosetta 0.6.0 never finds a pattern that starts with "<intro:str>" and has no other word
 	{
-		// rumor = rumor + "The patrons talk about this and that.";
+		skip_unmatched = true
 		mode = "pattern"
-		en = "<intro:str>\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
-		de = "<intro:t>\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
+		en = "The patrons shout your name as they clink their cups. The drink loosens their tongues.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
+		de = "Die Gäste rufen deinen Namen und stoßen mit ihren Bechern an. Der Trunk löst ihnen die Zunge.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
+	}
+	{
+		skip_unmatched = true
+		mode = "pattern"
+		en = "The patrons nod approvingly.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
+		de = "Die Gäste nicken anerkennend.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
+	}
+	{
+		skip_unmatched = true
+		mode = "pattern"
+		en = "People raise their mugs in appreciation.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
+		de = "Die Leute heben dankbar ihre Krüge.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
+	}
+	{
+		skip_unmatched = true
+		mode = "pattern"
+		en = "The people murmur approvingly.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
+		de = "Die Leute murmeln anerkennend.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
+	}
+	{
+		skip_unmatched = true
+		mode = "pattern"
+		en = "The innkeeper rings a bell to let everyone know the next round is on you.\n\n[color=#bcad8c]\"<rumor:str>\"[/color]\n\n"
+		de = "Der Wirt läutet eine Glocke, damit jeder weiß, dass die nächste Runde auf dich geht.\n\n[color=#bcad8c]\"<rumor:t>\"[/color]\n\n"
 	}
 	{
 		// Text = b.getName() + " is now drunk."
